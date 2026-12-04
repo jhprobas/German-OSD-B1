@@ -127,7 +127,7 @@ h2{font-size:18px;font-weight:600;margin:0}
 .bub small{display:block;font-size:11px;font-weight:600;opacity:.7}
 .say{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--card);display:inline-flex;align-items:center;justify-content:center;flex:none}
 
-.wlist{max-width:760px}
+.wlist{max-width:760px}.vt{display:flex;align-items:center;gap:8px;margin:10px 0 0}.vt .hint{margin-right:2px}
 .wa{border-bottom:1px solid var(--line2)}
 .wh{display:flex;gap:8px;align-items:center}
 .wt{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;border:none;background:none;padding:12px 0;min-height:56px;color:inherit;-webkit-tap-highlight-color:transparent}
@@ -511,6 +511,8 @@ function sp1(){const TT=D.sprechen1.tasks||[D.sprechen1];const ti=Math.min(S.sp1
  view.onclick=e=>{const t1=e.target.closest('[data-t1]');if(t1){S.sp1i=+t1.dataset.t1;save();sp1();scrollTo(0,0);setTimeout(wrapUI,0);return;}const o=e.target.closest('[data-o]');if(o){const c=cur.o[+o.dataset.o];if(st.step===P.script.length-1){S.sp1done=S.sp1done||{};S.sp1done[ti]=1;save();}st.chat.push({t:cur.p},{t:c[1],me:1});st.plan[st.step]=c[2];st.step++;st.spoke=0;speak(c[1]);sp1();const nx=P.script[st.step];if(nx){st.spoke=1;setTimeout(()=>speak(nx.p),3600);}return;}
   if(e.target.id==='rep')speak(cur.p);if(e.target.id==='re'){sp1.st=null;sp1();}sayBtn(e);};}
 function phrases(list){return `<div>${list.map(p=>`<div class="phr"><div class="tx"><div class="de">${W(p[0])}</div>${p[1]?`<div class="en">${esc(p[1])}</div>`:''}</div><button class="say" data-say="${esc(p[0])}" aria-label="Anhören">${SAY}</button></div>`).join('')}</div>`;}
+function vtoggle(){const g=S.set.gender||'m';return `<div class="vt" role="group" aria-label="Stimme"><span class="hint">Stimme</span>${[['m','Männlich'],['f','Weiblich']].map(([k,l])=>`<button class="chip ${g===k?'on':''}" data-vg="${k}">${l}</button>`).join('')}</div>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-vg]');if(!b)return;S.set.gender=b.dataset.vg;S.set.voice='';save();document.querySelectorAll('.vt').forEach(v=>{v.outerHTML=vtoggle();});speak('Guten Tag. So klingt meine Stimme.');});
 function sayBtn(e){const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say);}
 function sp2(){const P=D.sprechen2;const st=S.sp2=S.sp2||{t:P.topics[0].t,i:0};const notes=S.notes[st.t]=S.notes[st.t]||{};const sl=P.slides[st.i];
  const all=[...P.topics.map(t=>t.t),...P.more];
@@ -549,7 +551,7 @@ function woerter(){const st=woerter.st=woerter.st||{q:'',lv:'B1',n:40};const key
   ${ex.length?`<div class="wex"><div class="hint">${E?'Übungssätze':'So benutzt man es'}</div>${ex.map(p=>`<div class="phr"><div class="tx"><div class="de">${W(p[0])}</div>${p[1]?`<div class="en">${esc(p[1])}</div>`:''}</div><button class="say" data-say="${esc(p[0])}" aria-label="Satz anhören">${SAY}</button></div>`).join('')}</div>`:''}
   <div class="row wact"><button class="btn" data-slow="${esc((x[1]?x[1]+' ':'')+x[0])}">Langsam</button><button class="btn ${S.srs[k]?'':'pri'}" data-keep="${esc(k)}">${S.srs[k]?'Gespeichert':'In Karteikarten speichern'}</button></div></div>`;};
  view.innerHTML=`<h1>Wortschatz</h1><p class="sub">${keys.length.toLocaleString('de-DE')} Grundformen aus Netzwerk, telc, Kontext und B1-Listen</p>
- <div class="wlist mt"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><input id="q" value="${esc(st.q)}" placeholder="Deutsch oder Englisch suchen" aria-label="Suchen"></label>
+ <div class="wlist mt">${vtoggle()}<label class="search mt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><input id="q" value="${esc(st.q)}" placeholder="Deutsch oder Englisch suchen" aria-label="Suchen"></label>
   <div class="row mt" id="chips">${['A1','A2','B1','Alle','Gespeichert'].map(l=>`<button class="chip ${st.lv===l?'on':''}" data-lv="${l}">${l}</button>`).join('')}<a class="btn pri" href="#karten" style="margin-left:auto">Karteikarten</a></div>
   <p class="hint mt" id="cnt"></p><div id="wl"></div><div id="mw"></div></div>`;
  const fill=()=>{filt();$('#cnt').textContent=list.length.toLocaleString('de-DE')+(list.length===1?' Wort':' Wörter')+(st.q.trim()?' · Suche in allen Niveaus':'')+' · Wort antippen für Bedeutung und Beispiele';
@@ -574,7 +576,7 @@ function karten(){const st=karten.st=karten.st||{lv:'B1',back:false,cur:null};
  if(!st.cur){const due=Object.entries(S.srs).filter(([k,v])=>v.due<=Date.now()&&DICT[k]).sort((a,b)=>a[1].due-b[1].due);if(due.length)st.cur=due[0][0];else{const pool=Object.keys(DICT).filter(k=>DICT[k][3]===st.lv&&!S.srs[k]);st.cur=pool[Math.floor(Math.random()*pool.length)];}}
  const k=st.cur,e=DICT[k];const due=Object.values(S.srs).filter(v=>v.due<=Date.now()).length,known=Object.values(S.srs).filter(v=>v.box>=2).length;
  view.innerHTML=`<div class="top">${BACK('woerter')}<div class="t"><b>Karteikarten</b><span>${due} fällig · ${known} sicher · neue Wörter aus ${st.lv}</span></div></div>
- <div class="row">${['A1','A2','B1'].map(l=>`<button class="chip ${st.lv===l?'on':''}" data-lv="${l}">${l}</button>`).join('')}</div>
+ <div class="row">${['A1','A2','B1'].map(l=>`<button class="chip ${st.lv===l?'on':''}" data-lv="${l}">${l}</button>`).join('')}</div>${vtoggle()}
  <div style="max-width:560px;margin:18px auto 0"><button class="flash ${st.back?'back':''}" id="flip" aria-label="Karte umdrehen"><span class="hint">${esc(e[1]||'')}</span><span class="serif" style="font-size:clamp(34px,6vw,48px);line-height:1.1">${esc(e[0])}</span><span class="hint">${e[3]}</span>
   ${st.back?`<span style="display:block;width:60px;height:1px;background:var(--line);margin:16px auto"></span>${e[2].slice(0,3).map((m,i)=>`<span style="display:block;font-size:19px;line-height:1.5"><b>${i+1}</b>  ${esc(m)}</span>`).join('')}`:'<span class="hint" style="margin-top:24px">Tippen zum Umdrehen</span>'}</button>
  <div class="row mt" style="justify-content:center"><button class="btn" data-say="${esc((e[1]?e[1]+' ':'')+e[0])}">Anhören</button></div>
@@ -589,7 +591,7 @@ function redemittel(){const st=redemittel.st=redemittel.st||{t:'s1',q:''};const 
  let body='';if(st.t==='wend'){const q=st.q.toLowerCase();const L=D.wendungen.filter(w=>!q||w[0].toLowerCase().includes(q)||w[1].toLowerCase().includes(q)).slice(0,150);
   body=`<label class="search mt"><input id="wq" value="${esc(st.q)}" placeholder="Wendung suchen (Deutsch oder Englisch)" aria-label="Suchen"></label><p class="hint">Spektrum B1+ · Wörter und Wendungen</p>${phrases(L.map(w=>[w[0],w[1]]))}`;}
  else{const R=D.redemittel.find(r=>r.id===st.t);body=`<p class="de mt" style="color:var(--ink2)">${W(R.intro)}</p><div class="grid2">${R.groups.map(g=>`<section class="mt"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>${esc(g[0])}</h2><span class="hint">${esc(g[1])}</span></div>${phrases(g[2])}</section>`).join('')}</div>`;}
- view.innerHTML=`<h1>Redemittel</h1><p class="sub">Fertige Sätze für jeden Prüfungsteil · 🔊 hören, laut nachsprechen</p><div class="tabs mt">${tabs.map(t=>`<button class="${st.t===t[0]?'on':''}" data-t="${t[0]}">${esc(t[1])}</button>`).join('')}</div>${body}`;
+ view.innerHTML=`<h1>Redemittel</h1><p class="sub">Fertige Sätze für jeden Prüfungsteil · 🔊 hören, laut nachsprechen</p>${vtoggle()}<div class="tabs mt">${tabs.map(t=>`<button class="${st.t===t[0]?'on':''}" data-t="${t[0]}">${esc(t[1])}</button>`).join('')}</div>${body}`;
  const wq=$('#wq');if(wq)wq.oninput=()=>{st.q=wq.value;clearTimeout(redemittel.h);redemittel.h=setTimeout(()=>{redemittel();const x=$('#wq');x.focus();x.setSelectionRange(x.value.length,x.value.length);},250);};
  view.onclick=e=>{const t=e.target.closest('[data-t]');if(t){st.t=t.dataset.t;redemittel();return;}sayBtn(e);};}
 /* FORTSCHRITT */
