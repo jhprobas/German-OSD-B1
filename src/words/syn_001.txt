@@ -1,0 +1,80 @@
+faulenzen|nichts tun; bummeln; sich ausruhen
+giftig|toxisch; schädlich; gefährlich
+himmel|Firmament; Luft; Wolkendecke
+insekt|Kerbtier; Käfer; Mücke
+pilz|Schwamm; Champignon; Giftpilz
+schutz|Sicherheit; Obhut; Deckung
+zelten|campen; im Zelt schlafen; kampieren
+angenehm|nett; gemütlich; bequem
+erlebnis|Abenteuer; Ereignis; Begebenheit
+genuss|Vergnügen; Freude; Wohlgefühl
+küste|Strand; Ufer; Meeresufer
+reif|erwachsen; vernünftig; fertig
+sand|Strand; Kies; Staub
+traube|Weintraube; Beere; Fruchtbüschel
+urlaubsgruß|Postkarte; Reisegruß; Feriengruß
+derselbe|der gleiche; identisch; derselbige
+entfernung|Abstand; Strecke; Distanz
+ferienhaus|Ferienwohnung; Hütte; Landhaus
+gründlich|sorgfältig; genau; ausführlich
+rechtzeitig|pünktlich; früh genug; zeitig
+typ|Art; Sorte; Mensch
+urlaubstyp|Reisetyp; Urlauber; Ferientyp
+urlaubsziel|Reiseziel; Ferienort; Urlaubsort
+chat|Gespräch; Unterhaltung; Nachrichtenaustausch
+erholen|ausruhen; entspannen; regenerieren
+kompromiss|Einigung; Mittelweg; Übereinkunft
+meinetwegen|von mir aus; gern; ruhig
+sorry|Entschuldigung; Verzeihung; Pardon
+urlaubsplanung|Reiseplanung; Ferienplanung; Reisevorbereitung
+wieso|warum; weshalb; weswegen
+entspannend|beruhigend; erholsam; wohltuend
+fahrtzeit|Reisedauer; Fahrdauer; Fahrzeit
+höchstens|maximal; allerhöchstens; bestenfalls
+skigebiet|Skiort; Wintersportgebiet; Skiregion
+skilift|Schlepplift; Sessellift; Bergbahn
+gdstehaus|Pension; Herberge; Gasthof
+halbpension|Frühstück und Abendessen; HP; Teilverpflegung
+reisebüro-mitarbeiter|Reiseberater; Reisekaufmann; Touristikberater
+reisebüro-mitarbeiterin|Reiseberaterin; Reisekauffrau; Touristikberaterin
+skibus|Pistenbus; Shuttlebus; Winterbus
+vollpension|Verpflegung inklusive; VP; alle Mahlzeiten
+wellness-bereich|Spa; Saunabereich; Erholungsbereich
+winterurlaub|Skiurlaub; Winterferien; Schneeurlaub
+badewanne|Wanne; Badebecken; Bad
+boot|Kahn; Schiff; Ruderboot
+einfall|Idee; Gedanke; Geistesblitz
+enttäuscht|unzufrieden; frustriert; betrübt
+forumstext|Beitrag; Kommentar; Diskussionstext
+jedenfalls|auf jeden Fall; immerhin; sowieso
+obwohl|trotzdem; obgleich; wenngleich
+offenbar|anscheinend; offensichtlich; augenscheinlich
+solche|derartige; diese; solcherlei
+stadtatmosphäre|Großstadtflair; Stadtleben; Stadtstimmung
+strandpromenade|Uferpromenade; Seepromenade; Strandweg
+strandurlaub|Badeurlaub; Meerurlaub; Sommerurlaub am Meer
+abenteuer|Erlebnis; Wagnis; Unternehmung
+auflbauen|aufstellen; errichten; montieren
+bild-geschichte|Bilderfolge; Comic; Bildergeschichte
+bock|Lust; Laune; Ziegenbock
+kofferraum|Heckklappe; Gepäckraum; Stauraum
+mehrfach|mehrmals; wiederholt; öfter
+schiefgehen|misslingen; scheitern; danebengehen
+diktieren|ansagen; vorsprechen; durchgeben
+ice|Schnellzug; Hochgeschwindigkeitszug; Fernzug
+zugnummer|Zugkennung; Linie; Zugbezeichnung
+bushaltestelle|Haltestelle; Bushalt; Busstation
+gepäckband|Kofferband; Förderband; Gepäckausgabe
+tiergarten|Zoo; Tierpark; Wildpark
+hauptbahnhof|Hbf; Zentralbahnhof; Bahnhof
+alm|Bergwiese; Hochweide; Almwiese
+almsommer|Bergsommer; Almzeit; Sommer in den Bergen
+almurlaub|Bergurlaub; Hüttenurlaub; Urlaub auf dem Bauernhof
+begeistert|begeisternd; fasziniert; angetan
+beinahe|fast; nahezu; knapp
+eher|lieber; früher; vielmehr
+einsamkeit|Alleinsein; Abgeschiedenheit; Verlassenheit
+empfang|Rezeption; Begrüßung; Anmeldung
+entschließen|beschließen; sich entscheiden; sich festlegen
+erholt|ausgeruht; entspannt; frisch
+erkälten|sich verkühlen; krank werden; Schnupfen bekommen
