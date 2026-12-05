@@ -1,6 +1,8 @@
 import os;os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import json,glob,sys
 SY={}
+# batches written before synonyms carried English meanings
+OLD={'words/b1_%03d.txt'%i for i in range(1,6)}
 D=json.load(open('dict.json'));out={};bad=0
 for fn in sorted(glob.glob('words/*.txt')):
     for ln in open(fn,encoding='utf-8'):
@@ -12,6 +14,10 @@ for fn in sorted(glob.glob('words/*.txt')):
             SY[p[0]]=[a.strip() for a in p[1].split(';') if a.strip()];continue
         syn=None
         if len(p)==6:syn=[a.strip() for a in p[5].split(';') if a.strip()];p=p[:5]
+        if fn not in OLD:
+            q=[[a.strip() for a in x.split('=',1)] for x in syn or []]
+            if not 3<=len(q)<=4 or any(len(x)!=2 or not all(x) for x in q):print('BADSYN',fn,ln[:60]);bad+=1;continue
+            syn=q
         if len(p)!=5 or p[0] not in D:print('BAD',fn,ln[:60]);bad+=1;continue
         m=[a.strip() for a in p[1].split(';') if a.strip()]
         s=[[a.strip() for a in q.split('=',1)] for q in p[2:]]
