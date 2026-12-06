@@ -1,8 +1,8 @@
 # Daily update routine (B1 Praxis)
 
-Goal: every day add 500 words, each with 3 meanings, 3 practice sentences with English translation and 3-4 German synonyms with English meaning, rebuild the app, push.
+Goal: every day add 1000 words, each with 3 meanings, 3 practice sentences with English translation and 3-4 German synonyms with English meaning, rebuild the app, push.
 
-Work in 10 groups of 50. Finish steps 1-3, 5 and 6 for one group before starting the next, so a run that stops early keeps its finished groups. Do step 4 once, after the last group. If fewer than 500 words are left, add all that remain.
+Work in 20 groups of 50. Finish steps 1-3, 5 and 6 for one group before starting the next, so a run that stops early keeps its finished groups. Do step 4 once, after the last group. If fewer than 1000 words are left, add all that remain.
 
 1. `cd src && python3 next.py 50` lists the next words (B1 first, then A2, then A1).
 2. Write `src/words/<NNN>.txt` (next free number, e.g. `b1_005.txt`), one line per word:
