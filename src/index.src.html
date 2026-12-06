@@ -90,6 +90,19 @@ h2{font-size:18px;font-weight:600;margin:0}
 .paper .src{font-size:13px;color:var(--mute);margin:2px 0 10px}
 .paper p{margin:0 0 12px;font-size:17px;line-height:1.7}
 .ev{background:var(--mk);color:var(--mkink);border-radius:3px}
+/* highlighter (Lesen / Hören) */
+#hlbar{position:fixed;right:14px;bottom:88px;z-index:40;display:flex;gap:8px}
+#hlbar[hidden]{display:none}
+@media(min-width:900px){#hlbar{bottom:24px;right:24px}}
+#hlbar button{min-height:46px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+#hlbar button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#hlbar button.on{background:var(--mk);color:var(--mkink)}
+.hlon [data-hl],.hlon .read .paper p .w{cursor:cell}
+.w.hl,.card.hl{background:var(--mk);color:var(--mkink)}
+.qt.hl{background:var(--mk);color:var(--mkink);border-radius:6px;padding:2px 6px;margin:-2px -6px}
+.opt.hl:not(.sel):not(.ok):not(.bad){background:var(--mk);color:var(--mkink);border-color:var(--ink)}
+.opt.hl.sel,.opt.hl.ok,.opt.hl.bad{box-shadow:0 0 0 3px var(--mk)}
+.opt.hl{border-width:2px}
 .q{padding:14px 0;border-bottom:1px solid var(--line2)}
 .q .qh{display:flex;gap:12px;align-items:flex-start}
 .q .n{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:19px;width:26px;flex:none;line-height:1.3}
@@ -222,6 +235,7 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 <nav class="tabbar" id="nav2" aria-label="Hauptmenü"></nav>
 <div id="tip" role="dialog" aria-label="Wortbedeutung"></div>
 <div id="toast" role="status"></div>
+<div id="hlbar" hidden><button id="hlclr" hidden>Löschen</button><button id="hlbtn" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 20h6M14.5 4.5l5 5L10 19l-5 1 1-5z"/></svg><span id="hlbt">Markieren</span></button></div>
 <!--DATA-->
 <script>
 {
@@ -232,7 +246,7 @@ let D=null, XD=window.__X||{}, DICT={};window.dbg=()=>D;window.dbgAK=(m,n)=>AK(m
 /* ---------- storage ---------- */
 let S={};
 try{S=JSON.parse(localStorage.getItem('b1praxis')||'{}')}catch(e){S={}}
-S.ans=S.ans||{};S.res=S.res||[];S.srs=S.srs||{};S.notes=S.notes||{};S.texts=S.texts||{};S.set=Object.assign({en:true,dark:false,rate:0.95,voice:'',gender:'m'},S.set||{});S.days=S.days||[];
+S.ans=S.ans||{};S.res=S.res||[];S.srs=S.srs||{};S.notes=S.notes||{};S.texts=S.texts||{};S.set=Object.assign({en:true,dark:false,rate:0.95,voice:'',gender:'m'},S.set||{});S.days=S.days||[];S.hl=S.hl||{};
 const save=()=>{try{localStorage.setItem('b1praxis',JSON.stringify(S))}catch(e){}};
 const today=new Date().toISOString().slice(0,10); if(!S.days.includes(today)){S.days.push(today);save();}
 const applySet=()=>{document.documentElement.dataset.theme=S.set.dark?'dark':'light';document.body.classList.toggle('hideen',!S.set.en);};
@@ -297,6 +311,7 @@ function showTip(el){const w=el.textContent.replace(/^-+|-+$/g,'');tipWord=w;con
  speak(w,0.85);}
 const hideTip=()=>{tip.classList.remove('show');$$('.w.hit').forEach(x=>x.classList.remove('hit'));};
 document.addEventListener('click',e=>{
+ if(markClick(e))return;
  const tb=e.target.closest('[data-tip]');if(tb){speak(tipWord,tb.dataset.tip==='s'?0.7:0.95);return;}
  if(e.target.closest('#tip'))return;
  const w=e.target.closest('.w');if(w&&w.closest('a,button,label,summary')){return;}
@@ -385,7 +400,7 @@ V.pruefung=()=>{const pr=(mod,n)=>{const a=S.ans[AK(mod,n)];if(!a||!a._done)retu
  ${sec(4,'Sprechen','15 Min. + 15 Min. Vorbereitung',[['sprechen-1',1,'Gemeinsam etwas planen','21 Aufgaben · mit Übungspartner',''],['sprechen-2',2,'Ein Thema präsentieren','36 Themen · 5 Folien · ca. 3 Min.',''],['sprechen-3',3,'Rückmeldung und Frage','zu jedem Thema · ca. 2 Min.','']])}
  <div class="list mt3"><a href="#ergebnis-lesen"><span class="k">∑</span><span class="tx"><b>Ergebnis Lesen</b><span>alle Teile zusammen, umgerechnet in Punkte</span></span></a><a href="#ergebnis-hoeren"><span class="k">∑</span><span class="tx"><b>Ergebnis Hören</b><span>alle Teile zusammen, umgerechnet in Punkte</span></span></a></div>`;
  $$('[data-set]',view).forEach(b=>b.addEventListener('click',()=>{useSet(+b.dataset.set);V.pruefung();setTimeout(wrapUI,0);const on=$('.settab.on');on&&on.scrollIntoView({inline:'center',block:'nearest'});}));
- $$('[data-full]',view).forEach(a=>a.addEventListener('click',()=>{const m=a.dataset.full;S.full={mod:m,end:Date.now()+(m==='lesen'?65:40)*60000};['1','2','3','4','5'].forEach(n=>delete S.ans[AK(m,n)]);save();}));};
+ $$('[data-full]',view).forEach(a=>a.addEventListener('click',()=>{const m=a.dataset.full;S.full={mod:m,end:Date.now()+(m==='lesen'?65:40)*60000};['1','2','3','4','5'].forEach(n=>{delete S.ans[AK(m,n)];delete S.hl[AK(m,n)];});save();}));};
 function fullClock(mod){if(S.full&&S.full.mod===mod&&S.full.end>Date.now()){startTimer(Math.round((S.full.end-Date.now())/1000),'clk',()=>toast('Die Zeit ist um.'));return true;}return false;}
 /* LESEN */
 function lesen(n){const P=D.lesen[n-1];if(!P){location.hash='pruefung';return;}const key=AK('lesen',n);const A=S.ans[key]=S.ans[key]||{};const done=!!A._done;
@@ -398,14 +413,14 @@ function lesen(n){const P=D.lesen[n-1];if(!P){location.hash='pruefung';return;}c
  let q='';
  if(P.type==='rf'||P.type==='jn'){const vals=P.type==='rf'?[['R','Richtig'],['F','Falsch']]:[['J','Ja'],['N','Nein']];
   const ex=P.example;q+=`<div class="q"><div class="qh"><span class="n">0</span><div class="qt de">${ex.who?'<b>'+esc(ex.who)+'</b><br>':''}${W(ex.q)}</div><div class="pair">${vals.map(v=>`<span class="${v[0]===ex.a?'opt okx':'opt'}">${v[1].slice(0,v[0]==='J'||v[0]==='N'?4:1)}</span>`).join('')}</div></div><div class="res g">Beispiel</div></div>`;
-  q+=P.items.map(it=>`<div class="q"><div class="qh"><span class="n">${it.n}</span><div class="qt de">${it.who?'<b>'+esc(it.who)+'</b><br>':''}${W(it.q)}</div><div class="pair">${vals.map(v=>`<button class="${cls(it,v[0])}" data-i="${it.n}" data-v="${v[0]}">${P.type==='rf'?v[0]:v[1]}</button>`).join('')}</div></div>${resLine(it)}</div>`).join('');}
- if(P.type==='abc'){q+=P.items.map(it=>`<div class="q"><div class="qh"><span class="n">${it.n}</span><div class="qt de">${W(it.q)}</div></div><div class="opts">${it.o.map((o,k)=>{const v='abc'[k];return `<button class="${cls(it,v)}" data-i="${it.n}" data-v="${v}"><b>${v}</b>${esc(o)}</button>`;}).join('')}</div>${resLine(it)}</div>`).join('');}
+  q+=P.items.map(it=>`<div class="q"><div class="qh"><span class="n">${it.n}</span><div class="qt de" data-hl="q:${it.n}">${it.who?'<b>'+esc(it.who)+'</b><br>':''}${W(it.q)}</div><div class="pair">${vals.map(v=>`<button class="${cls(it,v[0])}" data-i="${it.n}" data-v="${v[0]}" data-hl="o:${it.n}:${v[0]}">${P.type==='rf'?v[0]:v[1]}</button>`).join('')}</div></div>${resLine(it)}</div>`).join('');}
+ if(P.type==='abc'){q+=P.items.map(it=>`<div class="q"><div class="qh"><span class="n">${it.n}</span><div class="qt de" data-hl="q:${it.n}">${W(it.q)}</div></div><div class="opts">${it.o.map((o,k)=>{const v='abc'[k];return `<button class="${cls(it,v)}" data-i="${it.n}" data-v="${v}" data-hl="o:${it.n}:${v}"><b>${v}</b>${esc(o)}</button>`;}).join('')}</div>${resLine(it)}</div>`).join('');}
  if(P.type==='match'){const used=P.items.map(it=>A[it.n]).filter(x=>x&&x!=='0');const act=A._act||P.items.find(it=>!A[it.n])?.n||P.items[0].n;
   q+=`<div class="q"><div class="qh"><span class="n">0</span><div class="qt de">${W(P.example.q)}</div><span class="opt okx" style="min-width:44px;text-align:center">i</span></div></div>`;
   q+=P.items.map(it=>{const a=A[it.n];const ok=done&&a===it.a;const style=it.n===act&&!done?'background:var(--soft);border-radius:12px;padding-left:8px;padding-right:8px':'';
-   return `<div class="q" style="${style}"><div class="qh"><button class="n" data-act="${it.n}" style="border:none;background:none;padding:0;text-align:left;min-height:44px;min-width:36px" aria-label="Situation ${it.n} wählen">${it.n}</button><div class="qt de">${W(it.q)}</div><button class="opt ${done?(ok?'ok':'bad'):(a?'sel':'')}" data-act="${it.n}" style="min-width:52px;text-align:center;font-weight:600">${a||'–'}</button></div>${done&&!ok?`<div class="res r">Lösung: ${it.a}</div>`:''}</div>`;}).join('');
+   return `<div class="q" style="${style}"><div class="qh"><button class="n" data-act="${it.n}" style="border:none;background:none;padding:0;text-align:left;min-height:44px;min-width:36px" aria-label="Situation ${it.n} wählen">${it.n}</button><div class="qt de" data-hl="q:${it.n}">${W(it.q)}</div><button class="opt ${done?(ok?'ok':'bad'):(a?'sel':'')}" data-act="${it.n}" style="min-width:52px;text-align:center;font-weight:600">${a||'–'}</button></div>${done&&!ok?`<div class="res r">Lösung: ${it.a}</div>`:''}</div>`;}).join('');
   q+=`<p class="hint mt">Situation ${act}: Anzeige antippen. Keine passende Anzeige?</p><button class="chip" data-i="${act}" data-v="0">0 · keine Anzeige</button>`;
-  var ads=`${done?'':`<div style="position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0"><div class="card de" style="background:var(--soft);border-color:var(--ink)"><span class="hint">Situation ${act}</span><div style="font-weight:500">${W(P.items.find(i=>i.n===act).q)}</div><div class="row mt" style="margin-top:8px"><button class="chip" data-i="${act}" data-v="0">0 · keine Anzeige</button><span class="hint">oder Anzeige wählen</span></div></div></div>`}<div class="grid2 mt">${P.ads.map(ad=>{const u=used.includes(ad[0]),ex=ad[0]==='i';return `<div class="card de" style="${ex?'opacity:.5':''}${u?';background:var(--fog)':''}"><div class="row" style="justify-content:space-between"><span class="serif" style="font-size:24px">${ad[0]}</span>${ex?'<span class="hint">Beispiel</span>':(done?'':`<button class="chip ${u?'on':''}" data-i="${act}" data-v="${ad[0]}">${u?'vergeben':'für '+act+' wählen'}</button>`)}</div><b style="display:block;margin-top:4px">${W(ad[1])}</b><div style="font-size:14px;color:var(--ink2);margin-top:4px">${W(ad[2])}</div></div>`;}).join('')}</div>`;}
+  var ads=`${done?'':`<div style="position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0"><div class="card de" style="background:var(--soft);border-color:var(--ink)"><span class="hint">Situation ${act}</span><div style="font-weight:500">${W(P.items.find(i=>i.n===act).q)}</div><div class="row mt" style="margin-top:8px"><button class="chip" data-i="${act}" data-v="0">0 · keine Anzeige</button><span class="hint">oder Anzeige wählen</span></div></div></div>`}<div class="grid2 mt">${P.ads.map(ad=>{const u=used.includes(ad[0]),ex=ad[0]==='i';return `<div class="card de" data-hl="a:${ad[0]}" style="${ex?'opacity:.5':''}${u?';background:var(--fog)':''}"><div class="row" style="justify-content:space-between"><span class="serif" style="font-size:24px">${ad[0]}</span>${ex?'<span class="hint">Beispiel</span>':(done?'':`<button class="chip ${u?'on':''}" data-i="${act}" data-v="${ad[0]}">${u?'vergeben':'für '+act+' wählen'}</button>`)}</div><b style="display:block;margin-top:4px">${W(ad[1])}</b><div style="font-size:14px;color:var(--ink2);margin-top:4px">${W(ad[2])}</div></div>`;}).join('')}</div>`;}
  const s=partScore('lesen',n);const answered=P.items.filter(i=>A[i.n]).length;
  const left=`<div class="read">${P.type==='match'?ads:texts}</div>`;
  const right=`<div>${P.type==='match'||!P.texts?'':''}<div class="q" style="border:none;padding-top:0"><div class="de hint" style="font-size:15px;color:var(--ink2)">${W(P.intro)}</div></div>${q}
@@ -414,12 +429,12 @@ function lesen(n){const P=D.lesen[n-1];if(!P){location.hash='pruefung';return;}c
  view.innerHTML=`<div class="top">${BACK('pruefung')}<div class="t"><b>Lesen · Teil ${n}</b><span>${esc(P.title)} · ${P.time} Min.</span></div><span class="clock" id="clk"></span></div>
   <div class="row jump" style="margin:-6px 0 12px"><button class="chip" data-jump="read">${P.type==='match'?'Anzeigen':'Text'}</button><button class="chip" data-jump="qs">${P.type==='match'?'Situationen':'Aufgaben'}</button></div>
   ${P.type==='match'?`<div class="task"><div id="qs">${right}</div>${left}</div>`:`<div class="task">${left}<div id="qs">${right}</div></div>`}`;
- if(!fullClock('lesen'))partTimer(key,P.time*60,()=>toast('Die Zeit für diesen Teil ist um.'));
+ hlInit(key);if(!fullClock('lesen'))partTimer(key,P.time*60,()=>toast('Die Zeit für diesen Teil ist um.'));
  view.onclick=e=>{const b=e.target.closest('[data-i]');if(b&&!done){A[b.dataset.i]=b.dataset.v;save();if(P.type==='match'){const nx=P.items.find(it=>!A[it.n]);A._act=nx?nx.n:+b.dataset.i;save();lesen(n);if(innerWidth<900){const r=$('.read',view);if(r)r.scrollIntoView({block:'start'});}return;}inPlace(b,P.items);return;}
   const j=e.target.closest('[data-jump]');if(j){(j.dataset.jump==='read'?$('.read',view):$('#qs')).scrollIntoView({behavior:'smooth',block:'start'});return;}
   const ac=e.target.closest('[data-act]');if(ac&&!done){A._act=+ac.dataset.act;save();lesen(n);if(innerWidth<900)$('.read',view).scrollIntoView({behavior:'smooth'});return;}
   if(e.target.id==='chk'){A._done=1;const r=partScore('lesen',n);record('lesen',n,r.c,r.max);save();lesen(n);scrollTo(0,0);}
-  if(e.target.id==='again'){S.ans[key]={};save();lesen(n);}};}
+  if(e.target.id==='again'){S.ans[key]={};delete S.hl[key];save();lesen(n);}};}
 function inPlace(b,items){const i=b.dataset.i;$$(`[data-i="${i}"]`,view).forEach(x=>x.classList.toggle('sel',x===b));const A=S.ans[(location.hash.slice(1).split('-')[0])+(location.hash.split('-')[1]||'1')]||{};const c=items.filter(it=>A[it.n]).length;const k=$('#chk');if(k){k.disabled=!c;k.textContent='Prüfen · '+c+' von '+items.length;}}
 function lab(P,a){return {R:'Richtig',F:'Falsch',J:'Ja',N:'Nein'}[a]||a;}
 /* HÖREN */
@@ -429,11 +444,11 @@ function hoeren(n){const P=D.hoeren[n-1];if(!P){location.hash='pruefung';return;
  const cls=(it,v)=>{const sel=A[it.n]===v;if(done){if(v===it.a)return sel?'opt ok':'opt okx';if(sel)return'opt bad';}return sel?'opt sel':'opt';};
  let g='';const items=P.items.map(it=>{const head=it.g&&it.g!==g?(g=it.g,`<h2 class="mt2">${it.g}</h2>`):'';
   const vals=it.type==='rf'?['R','F']:['a','b','c'];
-  const body=it.type==='rf'?`<div class="opts" style="flex-direction:row">${vals.map(v=>`<button class="${cls(it,v)}" style="flex:1;text-align:center;font-weight:600" data-i="${it.n}" data-v="${v}">${lb(it,v)}</button>`).join('')}</div>`
-   :it.type==='who'?`<div class="opts" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr))">${vals.map(v=>`<button class="${cls(it,v)}" style="text-align:center;font-size:13px;font-weight:600" data-i="${it.n}" data-v="${v}">${lb(it,v)}</button>`).join('')}</div>`
-   :`<div class="opts">${it.o.map((o,k)=>{const v='abc'[k];return `<button class="${cls(it,v)}" data-i="${it.n}" data-v="${v}"><b>${v}</b>${esc(o)}</button>`;}).join('')}</div>`;
+  const body=it.type==='rf'?`<div class="opts" style="flex-direction:row">${vals.map(v=>`<button class="${cls(it,v)}" style="flex:1;text-align:center;font-weight:600" data-i="${it.n}" data-v="${v}" data-hl="o:${it.n}:${v}">${lb(it,v)}</button>`).join('')}</div>`
+   :it.type==='who'?`<div class="opts" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr))">${vals.map(v=>`<button class="${cls(it,v)}" style="text-align:center;font-size:13px;font-weight:600" data-i="${it.n}" data-v="${v}" data-hl="o:${it.n}:${v}">${lb(it,v)}</button>`).join('')}</div>`
+   :`<div class="opts">${it.o.map((o,k)=>{const v='abc'[k];return `<button class="${cls(it,v)}" data-i="${it.n}" data-v="${v}" data-hl="o:${it.n}:${v}"><b>${v}</b>${esc(o)}</button>`;}).join('')}</div>`;
   const res=done?`<div class="res ${A[it.n]===it.a?'g':'r'}">${A[it.n]===it.a?'Richtig':'Lösung: '+lb(it,it.a)}</div>`:'';
-  return head+`<div class="q"><div class="qh"><span class="n">${it.n}</span><div class="qt de">${W(it.q)}</div></div>${body}${res}</div>`;}).join('');
+  return head+`<div class="q"><div class="qh"><span class="n">${it.n}</span><div class="qt de" data-hl="q:${it.n}">${W(it.q)}</div></div>${body}${res}</div>`;}).join('');
  const s=partScore('hoeren',n);const answered=P.items.filter(i=>A[i.n]).length;
  view.innerHTML=`<div class="top">${BACK('pruefung')}<div class="t"><b>Hören · Teil ${n}</b><span>${esc(P.title)} · ${esc(P.plays)}</span></div><span class="clock" id="clk"></span></div>
  <div class="hg"><div class="hp"><div class="player"><div class="row" style="justify-content:space-between;font-size:13px;color:#c9c9c4"><span>${P.audio?'Originalaufnahme':'Computerstimme'} · Teil ${n}</span><span id="plays">Wiedergabe ${(A._plays||0)+1}</span></div>
@@ -444,7 +459,7 @@ function hoeren(n){const P=D.hoeren[n-1];if(!P){location.hash='pruefung';return;
   <div class="hq">${items}${done?`<div class="score"><div><div class="big">${s.c} / ${s.max}</div><div class="hint">Offizieller Schlüssel · Transkript ist jetzt offen</div></div><button class="btn" id="again">Nochmal</button></div>`:`<button class="btn pri wide mt" id="chk" ${answered?'':'disabled'}>Prüfen · ${answered} von ${P.items.length}</button>`}
   <div class="row mt">${n>1?`<a class="btn" href="#hoeren-${n-1}">Teil ${n-1}</a>`:''}${n<4?`<a class="btn" href="#hoeren-${n+1}">Weiter zu Teil ${n+1}</a>`:`<a class="btn" href="#ergebnis-hoeren">Ergebnis Hören</a>`}</div></div>
   <div class="ht"><details class="mt2 card" ${done?'open':''}><summary>Transkript ${done?'':'(erst nach dem Prüfen ehrlich lesen)'}</summary><div class="trans de mt">${P.transcript.map(p=>`<p>${W(p)}</p>`).join('')}</div></details></div></div>`;
- if(!fullClock('hoeren'))$('#clk').textContent='';
+ hlInit(key);if(!fullClock('hoeren'))$('#clk').textContent='';
  if(AUD){AUD.pause();}AUD=P.audio?new Audio(P.audio):new TTSPlayer(P.tts||[]);AUD.preload='metadata';const fmt=t=>isFinite(t)?Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'):'–:–';
  AUD.addEventListener('loadedmetadata',()=>{$('#dur')&&($('#dur').textContent=fmt(AUD.duration));});
  AUD.addEventListener('timeupdate',()=>{if(!$('#fill'))return;$('#fill').style.width=(AUD.currentTime/AUD.duration*100||0)+'%';$('#cur').textContent=fmt(AUD.currentTime);});
@@ -456,7 +471,7 @@ function hoeren(n){const P=D.hoeren[n-1];if(!P){location.hash='pruefung';return;
  $('#bar').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(AUD.duration)AUD.currentTime=(e.clientX-r.left)/r.width*AUD.duration;};
  view.onclick=e=>{const b=e.target.closest('[data-i]');if(b&&!done){A[b.dataset.i]=b.dataset.v;save();inPlace(b,P.items);return;}
   if(e.target.id==='chk'){A._done=1;const r=partScore('hoeren',n);record('hoeren',n,r.c,r.max);save();hoerenKeep(n,AUD.currentTime,!AUD.paused);}
-  if(e.target.id==='again'){S.ans[key]={};save();hoeren(n);}};}
+  if(e.target.id==='again'){S.ans[key]={};delete S.hl[key];save();hoeren(n);}};}
 function hoerenKeep(n,t,pl){const old=AUD;old.pause();const y=scrollY;hoeren(n);AUD.currentTime=t||0;if(pl)AUD.play().then(()=>{const i=$('#ppi');if(i)i.innerHTML='<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>';}).catch(()=>{});scrollTo(0,y);}
 /* ERGEBNIS */
 function ergebnis(mod){const P=mod==='lesen'?D.lesen:D.hoeren;let c=0,max=0,parts=[];P.forEach(p=>{const s=partScore(mod,p.n);const d=(S.ans[AK(mod,p.n)]||{})._done;c+=d?s.c:0;max+=p.items.length;parts.push([p.n,p.title,d?s.c:null,p.items.length]);});
@@ -623,8 +638,23 @@ function einstellungen(){loadV();const sw=(id,on)=>`<button class="sw ${on?'on':
   if(id==='test')speak('Guten Tag! Ich bereite mich auf die B1-Prüfung vor.');
   if(id==='reset'){if(e.target.dataset.sure){S.ans={};S.res=[];S.texts={};save();toast('Antworten gelöscht.');einstellungen();}else{e.target.dataset.sure=1;e.target.textContent='Wirklich löschen? Nochmal tippen';}}};
  $('#voice').onchange=e=>{S.set.voice=e.target.value;save();speak('Das ist meine Stimme.');};}
+/* ---------- highlighter (Lesen / Hören): mark options, questions and text without answering ---------- */
+const HL={key:null,on:false};
+const hlList=()=>(S.hl[HL.key]=S.hl[HL.key]||[]);
+const hlWords=()=>$$('.read .paper p .w',view);
+function hlTarget(id){if(id.startsWith('t:'))return hlWords()[+id.slice(2)];return view.querySelector('[data-hl="'+id+'"]');}
+function hlBar(){const b=$('#hlbtn'),c=$('#hlclr');if(!b)return;b.classList.toggle('on',HL.on);b.setAttribute('aria-pressed',HL.on);$('#hlbt').textContent=HL.on?'Markieren: an':'Markieren';c.hidden=!(HL.key&&hlList().length);document.body.classList.toggle('hlon',HL.on);}
+function hlApply(){$$('.hl',view).forEach(x=>x.classList.remove('hl'));hlList().forEach(id=>{const el=hlTarget(id);if(el)el.classList.add('hl');});hlBar();}
+function hlInit(key){if(HL.key!==key)HL.on=false;HL.key=key;$('#hlbar').hidden=false;hlApply();}
+function hlOff(){HL.key=null;HL.on=false;const f=$('#hlbar');if(f)f.hidden=true;document.body.classList.remove('hlon');}
+function markClick(e){if(!HL.key||!HL.on||!view.contains(e.target))return false;let id=null;const w=e.target.closest('.read .paper p .w');
+ if(w)id='t:'+hlWords().indexOf(w);else{const h=e.target.closest('[data-hl]');if(h)id=h.dataset.hl;}
+ if(!id||id==='t:-1')return false;e.preventDefault();e.stopPropagation();hideTip();taps=null;
+ const L=hlList(),i=L.indexOf(id);if(i>-1)L.splice(i,1);else L.push(id);save();hlApply();return true;}
+$('#hlbtn').onclick=()=>{HL.on=!HL.on;hlBar();toast(HL.on?'Markieren an: Antwort, Frage oder Text antippen.':'Markieren aus: Antippen wählt wieder die Antwort.');};
+$('#hlclr').onclick=()=>{S.hl[HL.key]=[];save();hlApply();};
 /* ---------- router ---------- */
-function route(){hideTip();clearInterval(TIMER);if(AUD){AUD.pause();}view.onclick=null;
+function route(){hideTip();clearInterval(TIMER);if(AUD){AUD.pause();}view.onclick=null;hlOff();
  const h=(location.hash||'#start').slice(1);const [a,b]=h.split('-');const n=+b;
  const k=a==='lesen'||a==='hoeren'||a==='schreiben'||a==='sprechen'||a==='ergebnis'?'pruefung':a;
  $$('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===k));
