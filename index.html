@@ -380,7 +380,7 @@ V.start=()=>{const L=lastRes('lesen-all'),H=lastRes('hoeren-all'),Sc=lastRes('sc
   return `<a class="mod" href="#${href}"><div class="row" style="justify-content:space-between"><span class="num">${n}</span><span class="hint">${time}</span></div><b style="font-size:17px">${name}</b><span style="font-size:14px;color:${col}">${note}</span><div class="meter"><i style="width:${w}%;background:${bar}"></i><b></b></div></a>`;};
  const due=Object.values(S.srs).filter(x=>x.due<=Date.now()).length;
  view.innerHTML=`<div class="row" style="justify-content:space-between;align-items:flex-end;gap:20px"><div><div class="row mob" style="justify-content:flex-end;gap:8px;margin-bottom:6px"><a class="iconbtn" href="#karten" aria-label="Karteikarten">${svg('karten',18)}</a><a class="iconbtn" href="#einstellungen" aria-label="Einstellungen">${svg('einstellungen',18)}</a></div><div class="sub">ÖSD Zertifikat B1 · Jupiter, Dhaka · 15.–25. Januar 2027</div><h1 class="mt" style="margin-top:6px">Guten Tag, Jahid.</h1></div><div class="row" style="gap:10px;align-items:baseline"><span class="serif" style="font-size:64px;line-height:.9">${daysLeft()}</span><span style="font-size:15px">Tage bis<br>zur Prüfung</span></div></div>
- <div class="mods mt2">${tile(1,'Lesen','65 Min.','lesen-1',L)}${tile(2,'Hören','40 Min.','hoeren-1',H)}${tile(3,'Schreiben','60 Min.','schreiben-1',Sc)}${tile(4,'Sprechen','15 Min.','sprechen-2',Sp)}</div>
+ <div class="mods mt2">${tile(1,'Lesen','65 Min.','lesen-1',L)}${tile(2,'Hören','40 Min.','hoeren-1',H)}${tile(3,'Schreiben','60 Min.','schreiben-1',Sc)}${tile(4,'Sprechen','15 Min.','sprechen-1',Sp)}</div>
  <div class="grid2 mt2"><section><div class="row" style="justify-content:space-between"><h2>Heute üben</h2><span class="hint">ca. 35 Min.</span></div><div class="list mt">
  <a href="#sprechen-2"><span class="k">4</span><span class="tx"><b><span class="mk">Sprechen Teil 2</span> · Präsentation</b><span>Eine Folie laut üben · 12 Min.</span></span></a>
  <a href="#lesen-1"><span class="k">1</span><span class="tx"><b>Lesen · ein Teil mit Zeit</b><span>Danach die gelben Belege lesen · 10 Min.</span></span></a>
@@ -658,7 +658,7 @@ function route(){hideTip();clearInterval(TIMER);if(AUD){AUD.pause();}view.onclic
  const h=(location.hash||'#start').slice(1);const [a,b]=h.split('-');const n=+b;
  const k=a==='lesen'||a==='hoeren'||a==='schreiben'||a==='sprechen'||a==='ergebnis'?'pruefung':a;
  $$('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===k));
- if(a==='lesen')lesen(n||1);else if(a==='hoeren')hoeren(n||1);else if(a==='schreiben')schreiben(n||1);else if(a==='sprechen')sprechen(n||2);else if(a==='ergebnis')ergebnis(b==='hoeren'?'hoeren':'lesen');
+ if(a==='lesen')lesen(n||1);else if(a==='hoeren')hoeren(n||1);else if(a==='schreiben')schreiben(n||1);else if(a==='sprechen')sprechen(n||1);else if(a==='ergebnis')ergebnis(b==='hoeren'?'hoeren':'lesen');
  else if(a==='woerter')woerter();else if(a==='karten')karten();else if(a==='redemittel')redemittel();else if(a==='fortschritt')fortschritt();else if(a==='einstellungen')einstellungen();else if(a==='pruefung')V.pruefung();else V.start();
  document.title=(a==='start'||!a?'B1 Praxis':'B1 Praxis · '+a.charAt(0).toUpperCase()+a.slice(1));}
 const wrapUI=()=>{wrapAll(view);wrapAll($('#nav1'));wrapAll($('#nav2'));wrapAll($('.railfoot'));};
