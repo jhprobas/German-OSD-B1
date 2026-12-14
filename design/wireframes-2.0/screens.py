@@ -29,30 +29,36 @@ S['Main.dc.html']=desktop('Heute (Desktop, Richtung B)',f'''<div style="display:
 </div>
 {card(f'<div style="display: flex; justify-content: space-between; align-items: center">{t("Dein Weg",18,600)}<a href="Lernpfad-Desktop.dc.html" style="font-size: 14px; font-weight: 600">Lernpfad öffnen</a></div><div style="display: flex; gap: 24px">{strip}</div>',24,16)}
 <div style="display: flex; align-items: center; justify-content: space-between; padding: 4px 4px; font-size: 14px; color: {MUTE}"><span>Letzte Probeprüfung: Satz 3 · Lesen 58 / 100</span><a href="Ergebnis.dc.html" style="font-weight: 600; color: {INK}">Auswertung ansehen</a></div>''','heute')
-# ---------- ONBOARDING
+# ---------- ONBOARDING (German with a small English line under each text)
+def en(s,size=13,extra=''):
+    return f'<div lang="en" style="font-size: {size}px; font-weight: 400; color: {MUTE}; line-height: 1.35; margin-top: 2px{extra}">{s}</div>'
+def bi(de,e):
+    return f'<span style="display: flex; flex-direction: column; align-items: center; line-height: 1.2">{de}<span lang="en" style="font-size: 12px; font-weight: 400; opacity: .8">{e}</span></span>'
+def bil(de,e):
+    return f'<span style="display: flex; flex-direction: column; line-height: 1.25">{de}<span lang="en" style="font-size: 12px; font-weight: 400; color: {MUTE}">{e}</span></span>'
 S['Onboarding-1.dc.html']=phone('Onboarding: Willkommen',f'''<div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 16px">
-{ph("Illustration (Lernpfad)",220)}
-{t("Bestehe das ÖSD B1, Schritt für Schritt",28,700)}
-{t("Jeden Tag eine kurze Einheit. Die App sagt dir, was als Nächstes kommt.",16,400,MUTE)}</div>
-{btn("Los geht’s",True,True,"Onboarding-2.dc.html",52)}
-<a href="Heute.dc.html" style="text-align: center; font-size: 14px; color: {MUTE}; padding: 8px">Ich habe schon ein Konto · Anmelden</a>''')
-opts=''.join(f'<button style="min-height: 56px; border-radius: 14px; border: 1.5px solid {INK if on else LINE}; background: {FILL if on else "#FFFFFF"}; font: inherit; font-size: 16px; font-weight: {600 if on else 500}; text-align: left; padding: 0 18px; display: flex; align-items: center; justify-content: space-between">{l}{ico("check",18) if on else ""}</button>' for l,on in [('15 Minuten am Tag',False),('30 Minuten am Tag',True),('45 Minuten am Tag',False)])
+{ph("Illustration (Lernpfad)",200)}
+<div>{t("Bestehe das ÖSD B1, Schritt für Schritt",28,700)}{en("Pass the ÖSD B1, step by step",15)}</div>
+<div>{t("Jeden Tag eine kurze Einheit. Die App sagt dir, was als Nächstes kommt.",16,400,MUTE)}{en("A short session every day. The app tells you what comes next.")}</div></div>
+{btn(bi("Los geht’s","Let’s start"),True,True,"Onboarding-2.dc.html",56)}
+<a href="Heute.dc.html" style="display: flex; flex-direction: column; align-items: center; min-height: 44px; justify-content: center; font-size: 14px; color: {MUTE}; padding: 4px">Ich habe schon ein Konto · Anmelden<span lang="en" style="font-size: 12px">I already have an account · Sign in</span></a>''')
+opts=''.join(f'<button style="min-height: 60px; border-radius: 14px; border: 1.5px solid {INK if on else LINE}; background: {FILL if on else "#FFFFFF"}; font: inherit; font-size: 16px; font-weight: {600 if on else 500}; text-align: left; padding: 6px 18px; display: flex; align-items: center; justify-content: space-between">{bil(l,e)}{ico("check",18) if on else ""}</button>' for l,e,on in [('15 Minuten am Tag','15 minutes a day',False),('30 Minuten am Tag','30 minutes a day',True),('45 Minuten am Tag','45 minutes a day',False)])
 S['Onboarding-2.dc.html']=phone('Onboarding: Zeit und Termin',f'''<div style="display: flex; gap: 6px">{"".join(f'<span style="flex: 1; height: 4px; border-radius: 999px; background: {INK if i<2 else FILL2}"></span>' for i in range(4))}</div>
-<div style="font-size: 13px; color: {MUTE}">Schritt 2 von 4</div>
-{t("Wie viel Zeit hast du pro Tag?",24,700)}
+<div style="font-size: 13px; color: {MUTE}">Schritt 2 von 4 · <span lang="en">Step 2 of 4</span></div>
+<div>{t("Wie viel Zeit hast du pro Tag?",24,700)}{en("How much time do you have each day?",14)}</div>
 <div style="display: flex; flex-direction: column; gap: 10px">{opts}</div>
-{t("Prüfungstermin",16,600," ; margin-top: 8px")}
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: {MUTE}">Datum<input value="15.01.2027" style="min-height: 48px; border-radius: 12px; border: 1px solid {LINE}; padding: 0 14px; font: inherit; font-size: 16px; color: {INK}"></label>
-<div style="display: flex; gap: 8px">{chip("Jupiter GSD, Dhaka",True)}{chip("Noch nicht gebucht")}</div>
-<div style="margin-top: auto; display: flex; gap: 10px">{btn("Zurück",False,False,"Onboarding-1.dc.html",52)}<div style="flex: 1">{btn("Weiter",True,True,"Onboarding-3.dc.html",52)}</div></div>''')
-res=''.join(f'<div style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid {LINE}"><span style="flex: 1; font-size: 16px; font-weight: 500">{m}</span><span style="font-size: 14px; color: {MUTE}">Start: Stufe {s}</span></div>' for m,s in [('Lesen',2),('Hören',2),('Schreiben',1),('Sprechen',1)])
+<div style="margin-top: 4px">{t("Prüfungstermin",16,600)}{en("Exam date")}</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: {MUTE}"><span>Datum · <span lang="en">Date</span></span><input value="15.01.2027" style="min-height: 48px; border-radius: 12px; border: 1px solid {LINE}; padding: 0 14px; font: inherit; font-size: 16px; color: {INK}"></label>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">{chip("Jupiter GSD, Dhaka",True)}{chip("Noch nicht gebucht · <span lang='en'>Not booked yet</span>")}</div>
+<div style="margin-top: auto; display: flex; gap: 10px">{btn(bi("Zurück","Back"),False,False,"Onboarding-1.dc.html",56)}<div style="flex: 1">{btn(bi("Weiter","Next"),True,True,"Onboarding-3.dc.html",56)}</div></div>''')
+res=''.join(f'<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid {LINE}"><span style="flex: 1; font-size: 16px; font-weight: 500">{bil(m,e)}</span><span style="font-size: 14px; color: {MUTE}; text-align: right">{bil(f"Start: Stufe {s}",f"Start: level {s}")}</span></div>' for m,e,s in [('Lesen','Reading',2),('Hören','Listening',2),('Schreiben','Writing',1),('Sprechen','Speaking',1)])
 S['Onboarding-3.dc.html']=phone('Onboarding: Einstufung',f'''<div style="display: flex; gap: 6px">{"".join(f'<span style="flex: 1; height: 4px; border-radius: 999px; background: {INK if i<4 else FILL2}"></span>' for i in range(4))}</div>
-<div style="font-size: 13px; color: {MUTE}">Schritt 4 von 4 · Einstufung</div>
-{t("Wo fängst du an?",24,700)}
-{card(f'{t("Kurzer Check · 12 Minuten",17,600)}{t("6 Lese- und 6 Höraufgaben, ein kurzer Text, eine Antwort laut sprechen. Danach weiß die App, wo du in jedem Modul startest.",14,400,MUTE)}{btn("Check starten",True,True,None,48)}',18,10,FILL,False)}
-{t("Ergebnis (Beispiel)",14,600,MUTE," ; margin-top: 4px")}
+<div style="font-size: 13px; color: {MUTE}">Schritt 4 von 4 · Einstufung · <span lang="en">Step 4 of 4 · Placement</span></div>
+<div>{t("Wo fängst du an?",24,700)}{en("Where do you start?",14)}</div>
+{card(f'<div>{t("Kurzer Check · 12 Minuten",17,600)}{en("Quick check · 12 minutes")}</div><div>{t("6 Lese- und 6 Höraufgaben, ein kurzer Text, eine Antwort laut sprechen. Danach weiß die App, wo du in jedem Modul startest.",14,400,MUTE)}{en("6 reading and 6 listening tasks, one short text, one spoken answer. Then the app knows where you start in each module.",12)}</div>{btn(bi("Check starten","Start the check"),True,True,None,52)}',18,10,FILL,False)}
+<div>{t("Ergebnis (Beispiel)",14,600,MUTE)}{en("Result (example)",12)}</div>
 <div>{res}</div>
-<a href="Heute.dc.html" style="margin-top: auto; text-align: center; font-size: 15px; font-weight: 600; padding: 12px; border-radius: 12px; border: 1.5px solid {INK}">Überspringen, bei Stufe 1 starten</a>''')
+<a href="Heute.dc.html" style="margin-top: auto; display: flex; flex-direction: column; align-items: center; text-align: center; font-size: 15px; font-weight: 600; padding: 8px 12px; min-height: 52px; justify-content: center; box-sizing: border-box; border-radius: 12px; border: 1.5px solid {INK}">Überspringen, bei Stufe 1 starten<span lang="en" style="font-size: 12px; font-weight: 400; color: {MUTE}">Skip, start at level 1</span></a>''')
 # ---------- LERNPFAD
 def node(title,sub,state):
     bg={'done':INK,'now':'#FFFFFF','lock':FILL}[state];fg={'done':'#FFFFFF','now':INK,'lock':MUTE}[state]
