@@ -39,7 +39,7 @@ Information architecture (target)
 Phases
 1. Wortschatz by level and lesson, lesson flashcards, "continue lesson" on Start, per-level progress on Fortschritt. **(done 14 Dec 2026)**
 2. Navigation: one consistent menu on desktop and phone; Karteikarten inside Wortschatz; Einstellungen icon everywhere. **(done 14 Dec 2026)**
-3. Prüfung page: simpler set picker (grid/list on phone), one start button per module, results inside each module.
+3. Prüfung page: simpler set picker (grid/list on phone), one start button per module, results inside each module. **(done 14 Dec 2026, 1.2.1)**
 4. Desktop layout pass: consistent content widths, two-column where it helps (Wortschatz lesson list + word detail).
 5. Polish: toasts cleared on navigation, empty states on Fortschritt, final phone and desktop check.
 
@@ -50,3 +50,6 @@ Phases
 - Next: phase 3, Prüfung page.
 - 14 Dec 2026: 2.0 wireframes v1 on the Design canvas "B1 Praxis 2.0 wireframes" (https://claude.ai/artifact/UDzuq1hnaS6mSCPmfCr7e1): 17 grey-box screens. Heute in 3 directions (A path-first, B today-first = recommended, C module cockpit) + Heute desktop; onboarding (welcome, time and exam date, placement); Lernpfad mobile + desktop; focus practice Lesen Teil 2 (desktop split, mobile Text/Fragen); Prüfungen, Hören pre-check, Ergebnis, Bibliothek, Profil. Each row has a sticky naming the UX laws applied (Hick, Fitts, goal-gradient, Jakob, Miller, Tesler, progressive disclosure, chunking, Zeigarnik, common region, cognitive load, Doherty, Von Restorff, peak-end, Postel, serial position). Screens link to each other for click-through. Generator: design/wireframes-2.0/screens.py.
 - Next for 2.0: test the 3 Heute directions with learners (interview kit doc), pick one, then mid-fidelity with the 1.x look, then build.
+- 14 Dec 2026: JH chose Heute direction **B (today first)** for 2.0. Mid-fidelity Heute B (phone + desktop) added to the wireframe canvas in the 1.x look (Newsreader + Inter, ink on white, yellow only on the countdown). Generator: design/wireframes-2.0/midfi.py.
+- 14 Dec 2026: 1.2.1 phase 3 done. Prüfung: current set card with "Satz wechseln" opening a grid of all 20 sets (2 or 4 columns, numbered, practice count); four module cards (Lesen, Hören, Schreiben, Sprechen), each with one main start button and "Einzelne Teile"; results show inside the Lesen and Hören cards once a part is done. Removed: set carousel, "Nächster", separate komplett cards, result links at the bottom. Also fixed: the phone gear icon showed at the bottom left on desktop.
+- Next: 1.2.1 phases 4 and 5; 2.0 mid-fidelity of the other screens.
