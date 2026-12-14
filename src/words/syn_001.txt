@@ -55,7 +55,6 @@ strandpromenade|Uferpromenade; Seepromenade; Strandweg
 strandurlaub|Badeurlaub; Meerurlaub; Sommerurlaub am Meer
 abenteuer|Erlebnis; Wagnis; Unternehmung
 aufbauen|aufstellen; errichten; montieren
-bild-geschichte|Bilderfolge; Comic; Bildergeschichte
 bock|Lust; Laune; Ziegenbock
 kofferraum|Heckklappe; Gepäckraum; Stauraum
 mehrfach|mehrmals; wiederholt; öfter

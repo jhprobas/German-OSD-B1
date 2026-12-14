@@ -1,17 +1,26 @@
-# Daily update routine (B1 Praxis)
+# Daily routine (B1 Praxis)
 
-Goal: every day add 1000 words, each with 3 meanings, 3 practice sentences with English translation and 3-4 German synonyms with English meaning, rebuild the app, push.
+The word list is complete (5544 words, all with 3 meanings, 3 sentences and synonyms). Each day: (A) check quality, (B) add one new ÖSD B1 practice set. Finish A before B. Never rewrite history or force-push. Never write phone, email or birth date into any file.
 
-Work in 20 groups of 50. Finish steps 1-3, 5 and 6 for one group before starting the next, so a run that stops early keeps its finished groups. Do step 4 once, after the last group. If fewer than 1000 words are left, add all that remain.
+Commit with author `JH Probas <jhprobas@users.noreply.github.com>` (`git config user.name "JH Probas"; git config user.email jhprobas@users.noreply.github.com`), then `git push`.
 
-1. `cd src && python3 next.py 50` lists the next words (B1 first, then A2, then A1).
-2. Write `src/words/<NNN>.txt` (next free number, e.g. `b1_005.txt`), one line per word:
-   `key|meaning1;meaning2;meaning3|German sentence=English translation|sentence 2=translation|sentence 3=translation|synonym1=meaning;synonym2=meaning;synonym3=meaning`
-   - `key` is the first field printed by next.py (lowercase base form, copy exactly).
-   - Exactly 3 meanings, exactly 3 sentences (B1 level, short, using the word), 3 or 4 German synonyms, each followed by `=` and its short English meaning (closest related words if no real synonym).
-   - Write the lines yourself; do not generate them with a script.
-3. `cd src && python3 ex_build.py && ./build.sh` must print `bad 0`. This writes `ex.json` and `../index.html`.
-4. Quick check: open `../index.html#woerter` in headless Chromium (Playwright), search one new word, tap it, confirm no page errors.
-5. Append a line to `PROGRESS.md`: date, words added, total done.
-6. Commit with author `JH Probas <jhprobas@users.noreply.github.com>` (`git config user.name "JH Probas"; git config user.email jhprobas@users.noreply.github.com`) and message `Daily update YYYY-MM-DD: +N words (X/5605)`, then `git push`. Never rewrite history or force-push.
-7. Never write phone, email or birth date into any file.
+## A. Quality check
+
+1. `cd src && python3 check_words.py` lists problems and ends with `problems N`.
+2. If `problems 0`: nothing to do in A.
+3. Otherwise fix what is clearly wrong:
+   - Misspelled headword: add a line `old<TAB>new` to `fixes.tsv`, then `python3 fix_words.py` (renames the key, or drops it if the correct word already exists).
+   - Bad meanings, sentences or synonyms: edit that word's line in `words/*.txt` by hand.
+   - A real word the check wrongly flags: add it to `OK` in `check_words.py`.
+   - Anything you are not sure about: leave it and report it.
+4. `python3 ex_build.py && ./build.sh` must print `bad 0`, and `check_words.py` must print `problems 0` (or only the problems you are reporting).
+5. Append to `PROGRESS.md`: `- YYYY-MM-DD: quality check, fixed N` and commit `Quality check YYYY-MM-DD: fixed N`. Skip the commit if nothing changed.
+
+## B. One new practice set
+
+1. Next file is `sets/sNN.json` (one higher than the newest). Read the newest set in full and copy its structure exactly: same keys, same shapes, same item counts (L1 6, L2 6 with 2 texts, L3 7 items + 10 ads, L4 7, L5 4, H1 5 texts with 2 tasks each, H2 5, H3 7, H4 8; S1, S2, S3 with a model answer).
+2. Pick a new everyday theme not yet used (see the `name` of each set), e.g. Wohnungssuche, Behörden, Bank und Post, Hotel und Urlaub, Arzt und Apotheke, Schule und Kinder, Feste in Österreich, Sport im Verein, Auto und Werkstatt, Freundschaft.
+3. Write all texts yourself at B1 level in the ÖSD style (Austrian and Swiss places welcome). Every answer must follow from the text. Mix the answers: roughly half R/F and J/N each, a/b/c spread out, exactly one L3 situation with answer 0.
+4. `python3 build_sets.py && ./build.sh && python3 check_words.py` must run without errors and end with `problems 0`.
+5. Check in headless Chromium (Playwright): open `../index.html`, choose the new set, open Lesen Teil 1 and Hören Teil 1, answer one question each, confirm no page errors.
+6. Append to `PROGRESS.md`: `- YYYY-MM-DD: new practice set NN „<name>“` and commit `Practice set NN: <name>`, then push.
