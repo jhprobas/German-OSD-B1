@@ -40,8 +40,8 @@ Phases
 1. Wortschatz by level and lesson, lesson flashcards, "continue lesson" on Start, per-level progress on Fortschritt. **(done 14 Dec 2026)**
 2. Navigation: one consistent menu on desktop and phone; Karteikarten inside Wortschatz; Einstellungen icon everywhere. **(done 14 Dec 2026)**
 3. Prüfung page: simpler set picker (grid/list on phone), one start button per module, results inside each module. **(done 14 Dec 2026, 1.2.1)**
-4. Desktop layout pass: consistent content widths, two-column where it helps (Wortschatz lesson list + word detail).
-5. Polish: toasts cleared on navigation, empty states on Fortschritt, final phone and desktop check.
+4. Desktop layout pass: consistent content widths, two-column where it helps (Wortschatz lesson list + word detail). **(done 14 Dec 2026, 1.2.1)**
+5. Polish: toasts cleared on navigation, empty states on Fortschritt, final phone and desktop check. **(done 14 Dec 2026, 1.2.1)**
 
 ## Status log
 - 14 Dec 2026: audit written. Phase 1 built.
@@ -53,3 +53,4 @@ Phases
 - 14 Dec 2026: JH chose Heute direction **B (today first)** for 2.0. Mid-fidelity Heute B (phone + desktop) added to the wireframe canvas in the 1.x look (Newsreader + Inter, ink on white, yellow only on the countdown). Generator: design/wireframes-2.0/midfi.py.
 - 14 Dec 2026: 1.2.1 phase 3 done. Prüfung: current set card with "Satz wechseln" opening a grid of all 20 sets (2 or 4 columns, numbered, practice count); four module cards (Lesen, Hören, Schreiben, Sprechen), each with one main start button and "Einzelne Teile"; results show inside the Lesen and Hören cards once a part is done. Removed: set carousel, "Nächster", separate komplett cards, result links at the bottom. Also fixed: the phone gear icon showed at the bottom left on desktop.
 - Next: 1.2.1 phases 4 and 5; 2.0 mid-fidelity of the other screens.
+- 14 Dec 2026: 1.2.1 phases 4–5 done, tagged v1.2.1. Desktop: Einstellungen capped at 760 px; other pages keep the full column. Ergebnis badge fixed (words ran together and repeated "nicht bestanden"; chips now space their words). Fortschritt empty module cards link to "Teil 1 üben". Exam task pages (Lesen, Hören, Schreiben, Sprechen, Ergebnis) hide the phone tab bar, like the 2.0 focus mode; the back button stays. Highlighter "Löschen" button now hidden when nothing is marked. Checked all main screens at 390 and 1440 px; word tooltips still open (2 taps phone, 3 clicks desktop).

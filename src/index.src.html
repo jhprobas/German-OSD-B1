@@ -32,6 +32,7 @@ a{color:inherit}
 .nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}
 .navfoot{margin-top:auto;border-top:1px solid var(--line);padding-top:10px}
 .app>.mset{display:none}
+#view.narrow>*{max-width:760px}
 .railfoot{font-size:13px;color:var(--mute);padding:12px}
 .main{padding:28px clamp(16px,4vw,48px) 120px;max-width:1240px;width:100%}
 .tabbar{display:none}
@@ -62,7 +63,7 @@ h2{font-size:18px;font-weight:600;margin:0}
 .btn.pri{background:var(--ink);color:var(--bg)}
 .btn.wide{width:100%}
 .btn:disabled{opacity:.45;cursor:default}
-.chip{min-height:38px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:500}
+.chip{gap:.28em;min-height:38px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:500}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .card{border:1px solid var(--line);border-radius:18px;padding:16px;background:var(--card)}
@@ -101,6 +102,9 @@ h2{font-size:18px;font-weight:600;margin:0}
 #hlbar[hidden]{display:none}
 @media(min-width:900px){#hlbar{bottom:24px;right:24px}}
 #hlbar button{min-height:46px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+#hlbar button[hidden]{display:none}
+body.task .tabbar{display:none}
+body.task #hlbar{bottom:max(20px,env(safe-area-inset-bottom))}
 #hlbar button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #hlbar button.on{background:var(--mk);color:var(--mkink)}
 .hlon [data-hl],.hlon .read .paper p .w{cursor:cell}
@@ -544,7 +548,7 @@ function ergebnis(mod){const P=mod==='lesen'?D.lesen:D.hoeren;let c=0,max=0,part
  const pts=conv(c),pass=pts>=60;const grade=pts>=90?'sehr gut':pts>=80?'gut':pts>=70?'befriedigend':pts>=60?'ausreichend':'nicht bestanden';
  const all=parts.every(p=>p[2]!==null);
  view.innerHTML=`<div class="top">${BACK('pruefung')}<div class="t"><b>Ergebnis ${mod==='lesen'?'Lesen':'Hören'}</b><span>${esc(setName())}</span></div></div>
- <div style="text-align:center" class="mt2"><span class="chip" style="display:inline-flex;align-items:center;border-color:${pass?'var(--ok)':'var(--red)'};color:${pass?'var(--ok)':'var(--redt)'};font-weight:600">${pass?'Bestanden':'Noch nicht bestanden'} · ${grade}</span>
+ <div style="text-align:center" class="mt2"><span class="chip" style="display:inline-flex;align-items:center;border-color:${pass?'var(--ok)':'var(--red)'};color:${pass?'var(--ok)':'var(--redt)'};font-weight:600">${pass?'Bestanden · '+grade:'Noch nicht bestanden'}</span>
  <div class="serif" style="font-size:clamp(80px,14vw,120px);line-height:1;margin-top:12px">${pts}</div><div>von 100 Punkten · <b>${c} von 30</b> richtig</div></div>
  <div class="meter mt2" style="height:12px;max-width:640px;margin-left:auto;margin-right:auto"><i style="height:12px;width:${pts}%;background:${pass?'var(--ink)':'var(--red)'}"></i><b style="top:-6px;height:24px"></b></div>
  <p class="hint" style="text-align:center">Grüne Linie: 60 Punkte = 18 von 30 richtig</p>
@@ -715,7 +719,7 @@ function fortschritt(){const mods=[['lesen','Lesen'],['hoeren','Hören'],['schre
  view.innerHTML=`<h1>Fortschritt</h1><p class="sub">Jedes Modul braucht 60 von 100 Punkten.</p>
  <div class="mods mt" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))"><div class="fog"><div class="serif" style="font-size:32px;line-height:1">${daysLeft()}</div><div class="hint">Tage bis zur Prüfung</div></div><div class="fog"><div class="serif" style="font-size:32px;line-height:1">${S.days.length}</div><div class="hint">Lerntage</div></div><div class="fog"><div class="serif" style="font-size:32px;line-height:1">${Object.values(S.srs).filter(v=>v.box>=2).length}</div><div class="hint">Wörter sicher</div></div><div class="fog"><div class="serif" style="font-size:32px;line-height:1">${S.res.length}</div><div class="hint">Übungen geprüft</div></div></div>
  <div class="grid2 mt2">${mods.map(([m,l])=>{const h=hist(m);const last=h[h.length-1];return `<section class="card"><div class="row" style="justify-content:space-between"><h2>${l}</h2><b style="color:${last==null?'var(--mute)':last>=60?'var(--ok)':'var(--redt)'}">${last==null?'–':last+' %'}</b></div>
-  <div style="display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:12px;position:relative;border-bottom:1px solid var(--line)"><div style="position:absolute;left:0;right:0;bottom:54px;border-top:1.5px dashed var(--ok)"></div>${h.length?h.map((v,i)=>`<div style="flex:1;height:${Math.max(4,v*0.9)}px;border-radius:6px 6px 0 0;background:${i===h.length-1?(v>=60?'var(--ink)':'var(--red)'):'var(--line)'}" title="${v} %"></div>`).join(''):'<p class="hint" style="margin:auto">Noch keine Übung</p>'}</div></section>`;}).join('')}</div>
+  <div style="display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:12px;position:relative;border-bottom:1px solid var(--line)"><div style="position:absolute;left:0;right:0;bottom:54px;border-top:1.5px dashed var(--ok)"></div>${h.length?h.map((v,i)=>`<div style="flex:1;height:${Math.max(4,v*0.9)}px;border-radius:6px 6px 0 0;background:${i===h.length-1?(v>=60?'var(--ink)':'var(--red)'):'var(--line)'}" title="${v} %"></div>`).join(''):`<a class="hint" href="#${m}-1" style="margin:auto;text-decoration:underline;text-underline-offset:3px">Noch keine Übung · Teil 1 üben</a>`}</div></section>`;}).join('')}</div>
  <h2 class="mt3">Wortschatz nach Niveau</h2><div class="grid2 mt" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">${['A1','A2','B1'].map(l=>{const L=lessons(l),s=lstat(L.flat()),d=L.filter(ks=>lstat(ks).k===ks.length).length;return `<a class="card" href="#woerter" data-flv="${l}" style="text-decoration:none;display:flex;flex-direction:column;gap:8px"><span class="row" style="justify-content:space-between;align-items:baseline"><b class="serif" style="font-size:26px">${l}</b><span class="hint">${d} / ${L.length} Lektionen</span></span>${meter(s.k,s.n)}<span class="hint">${s.k.toLocaleString('de-DE')} von ${s.n.toLocaleString('de-DE')} Wörtern sicher</span></a>`;}).join('')}</div>
  <h2 class="mt3">Plan bis zur Prüfung</h2><div class="slides mt" style="grid-template-columns:repeat(7,minmax(0,1fr))">${['Teile','Teile','Teile','Tests','Tests','Tests','Ruhe'].map((t,i)=>`<button class="${i+1===wk?'on':(i+1<wk?'done':'')}"><b>${i+1}</b>${t}</button>`).join('')}</div>
  <p class="hint mt">Woche 1–3: jeden Teil einzeln üben · Woche 4–6: ganze Module mit Uhr · Woche 7: ruhig wiederholen, Redemittel laut sprechen.</p>`;}
@@ -761,7 +765,7 @@ $('#hlclr').onclick=()=>{S.hl[HL.key]=[];save();hlApply();};
 function route(){hideTip();clearInterval(TIMER);if(AUD){AUD.pause();}view.onclick=null;hlOff();
  const h=(location.hash||'#start').slice(1);const [a,b]=h.split('-');const n=+b;
  const task=a==='lesen'||a==='hoeren'||a==='schreiben'||a==='sprechen'||a==='ergebnis';const k=task?'pruefung':a==='karten'?'woerter':a||'start';
- const tt=$('#toast');if(tt){tt.style.display='none';clearTimeout(toast.h);}$('.app').classList.toggle('focus',task||a==='einstellungen');
+ const tt=$('#toast');if(tt){tt.style.display='none';clearTimeout(toast.h);}$('.app').classList.toggle('focus',task||a==='einstellungen');view.classList.toggle('narrow',a==='einstellungen');document.body.classList.toggle('task',task);
  $$('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===k));
  if(a==='lesen')lesen(n||1);else if(a==='hoeren')hoeren(n||1);else if(a==='schreiben')schreiben(n||1);else if(a==='sprechen')sprechen(n||1);else if(a==='ergebnis')ergebnis(b==='hoeren'?'hoeren':'lesen');
  else if(a==='woerter')woerter(b);else if(a==='karten')karten(b);else if(a==='redemittel')redemittel();else if(a==='fortschritt')fortschritt();else if(a==='einstellungen')einstellungen();else if(a==='pruefung')V.pruefung();else V.start();
