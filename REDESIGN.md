@@ -1,5 +1,9 @@
 # B1 Praxis redesign: audit and plan
 
+## Versions
+- **1.2.1**: cleanup of the current app (this file's phases 2–5). Stays the live app until the exam (15–25 Jan 2027).
+- **2.0**: the new app from the doc "B1 Praxis redesign plan" (four places Heute, Lernpfad, Prüfungen, Bibliothek; Stufen; Next.js). Wireframes first, on the Design canvas "B1 Praxis 2.0 wireframes".
+
 Goal (from JH, Dec 2026): turn the MVP into a full responsive web app (desktop + mobile). Testers say it feels unorganised and should be structured level by level.
 
 Keep this file up to date after each change, so a later session can continue without the chat history.

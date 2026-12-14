@@ -269,7 +269,7 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
   <a class="brand" href="#start">B1 Praxis</a>
   <nav class="nav" id="nav1"></nav>
   <nav class="nav navfoot" id="nav3" aria-label="Einstellungen"></nav>
-  <div class="railfoot">ÖSD Zertifikat B1 · Jupiter, Dhaka<br>Computer: Wort 3× klicken</div>
+  <div class="railfoot">ÖSD Zertifikat B1 · Jupiter, Dhaka<br>Computer: Wort 3× klicken<br>Version 1.2.1</div>
  </aside>
  <main class="main" id="view" aria-live="polite"></main>
  <a class="iconbtn mset" id="mset" href="#einstellungen" aria-label="Einstellungen"></a>
@@ -708,7 +708,7 @@ function fortschritt(){const mods=[['lesen','Lesen'],['hoeren','Hören'],['schre
 /* EINSTELLUNGEN */
 const vname=v=>v.name.replace(/^Microsoft\s+/,'').replace(/Multilingual/,'').replace(/\s+(Online|-).*$/,'').replace(/\s*\(.*$/,'').trim();
 function einstellungen(){loadV();const sw=(id,on)=>`<button class="sw ${on?'on':''}" id="${id}" role="switch" aria-checked="${on}"></button>`;
- view.innerHTML=`<h1>Einstellungen</h1><div class="card mt2" style="padding:0">
+ view.innerHTML=`<h1>Einstellungen</h1><p class="sub">B1 Praxis · Version 1.2.1</p><div class="card mt2" style="padding:0">
  <div class="set"><div class="tx"><b>Englisch unter dem Text</b><span>Übersetzungen bei Redemitteln</span></div>${sw('en',S.set.en)}</div>
  <div class="set"><div class="tx"><b>Dunkel</b><span>Dunkles Design</span></div>${sw('dark',S.set.dark)}</div>
  <div class="set"><div class="tx"><b>Tempo der Stimme</b><span>Normal 0,95 · langsam 0,75</span></div><div class="row">${[0.75,0.85,0.95].map(r=>`<button class="chip ${S.set.rate===r?'on':''}" data-rate="${r}">${String(r).replace('.',',')}</button>`).join('')}</div></div>
