@@ -113,3 +113,4 @@
 - 2026-12-11: +50 words (5605/5605).
 - 2026-12-14: fixed 128 misspelled headwords from PDF extraction (71 corrected, 57 duplicates merged); total now 5548 words.
 - 2026-12-14: merged 4 more hyphen duplicates (5544 words); daily routine is now a quality check plus one new practice set.
+- 2026-12-14: redesign phase 1: Wortschatz by level and 30-word lessons, lesson flashcards, progress per level (see REDESIGN.md).
