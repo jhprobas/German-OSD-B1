@@ -62,3 +62,4 @@ Phases
 - Daily GitHub task moved to 7:55 Dhaka (push lands by 8:00).
 - 14 Dec 2026: 2.0 moved to its own repo **jhprobas/German-OSD-B1-v2** (for Vercel). Self-contained: content in `data/` (copy of src/*.json from this repo + fw.json). `app2/` here stays as the earlier copy; new 2.0 work goes to the v2 repo. Supabase project ref: vehxteqgrgmwwhqmossj (anon key still needed).
 - 14 Dec: Onboarding boards (wireframe + mid-fi, 6 screens) now show a small English line under every German text, button and option. Text links on these screens raised to 44 px. Canvas version 1797235817-91e7.
+- 14 Dec: 2.0 app onboarding now shows English under German text; follows Profil > Englisch unter Texten (on by default). 36 tests pass.
