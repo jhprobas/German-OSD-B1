@@ -34,10 +34,13 @@ Information architecture (target)
 
 Phases
 1. Wortschatz by level and lesson, lesson flashcards, "continue lesson" on Start, per-level progress on Fortschritt. **(done 14 Dec 2026)**
-2. Navigation: one consistent menu on desktop and phone; Karteikarten inside Wortschatz; Einstellungen icon everywhere.
+2. Navigation: one consistent menu on desktop and phone; Karteikarten inside Wortschatz; Einstellungen icon everywhere. **(done 14 Dec 2026)**
 3. Prüfung page: simpler set picker (grid/list on phone), one start button per module, results inside each module.
 4. Desktop layout pass: consistent content widths, two-column where it helps (Wortschatz lesson list + word detail).
 5. Polish: toasts cleared on navigation, empty states on Fortschritt, final phone and desktop check.
 
 ## Status log
 - 14 Dec 2026: audit written. Phase 1 built.
+- 14 Dec 2026: re-audit after phase 1 (phone 390 px, desktop 1280 px). New findings: Einstellungen rows broke one word per line on phone (span rule hit the word-tap spans); toast stayed visible across pages; Karteikarten had no active menu item.
+- 14 Dec 2026: phase 2 built. Same five items on desktop and phone (Start, Prüfung, Wörter, Redemittel, Fortschritt). Karteikarten removed from the sidebar and counts as Wörter. Einstellungen: bottom of the sidebar on desktop, gear icon top right of every page on phone (hidden on exam task pages and on Einstellungen). Voice switch removed from Redemittel (kept on lesson and flashcard pages). Toast cleared on navigation. Einstellungen rows fixed on phone; summary text spacing fixed.
+- Next: phase 3, Prüfung page.
