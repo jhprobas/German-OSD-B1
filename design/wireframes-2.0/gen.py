@@ -64,7 +64,7 @@ def card(inner,pad=16,gap=10,bg='#FFFFFF',border=True,extra=''):
 def t(s,size=15,w=400,c=None,extra=''):
     return f'<div style="font-size: {size}px; font-weight: {w}; color: {c or INK}; line-height: 1.35{extra}">{s}</div>'
 def tabbar(active):
-    items=''.join(f'<a href="{f}.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 0; font-size: 11px; font-weight: {600 if k==active else 500}; color: {INK if k==active else MUTE}">{ico(k,22)}{l}</a>' for k,l,f in NAV)
+    items=''.join(f'<a href="{f}.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 0; font-size: 12px; font-weight: {600 if k==active else 500}; color: {INK if k==active else MUTE}">{ico(k,22)}{l}</a>' for k,l,f in NAV)
     return f'<nav aria-label="Hauptmenü" style="margin-top: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid {LINE}; padding: 6px 8px 22px; background: #FFFFFF">{items}</nav>'
 def phone(title,body,active=None,top=None,pad=20,gap=16):
     tb=tabbar(active) if active else ''
