@@ -266,7 +266,7 @@ let D=null, XD=window.__X||{}, DICT={};window.dbg=()=>D;window.dbgAK=(m,n)=>AK(m
 /* ---------- storage ---------- */
 let S={};
 try{S=JSON.parse(localStorage.getItem('b1praxis')||'{}')}catch(e){S={}}
-S.ans=S.ans||{};S.res=S.res||[];S.srs=S.srs||{};S.notes=S.notes||{};S.texts=S.texts||{};S.set=Object.assign({en:true,dark:false,rate:0.95,voice:'',gender:'m'},S.set||{});S.days=S.days||[];S.hl=S.hl||{};
+S.ans=S.ans||{};S.res=S.res||[];S.srs=S.srs||{};S.notes=S.notes||{};S.texts=S.texts||{};S.set=Object.assign({en:true,dark:false,rate:0.95,voice:'',gender:'m'},S.set||{});S.days=S.days||[];S.hl=S.hl||{};{const R=window.__R||{};for(const o of Object.keys(S.srs)){const n=R[o];if(n&&n!==o){if(!S.srs[n])S.srs[n]=S.srs[o];delete S.srs[o];}}}
 const save=()=>{try{localStorage.setItem('b1praxis',JSON.stringify(S))}catch(e){}};
 const today=new Date().toISOString().slice(0,10); if(!S.days.includes(today)){S.days.push(today);save();}
 const applySet=()=>{document.documentElement.dataset.theme=S.set.dark?'dark':'light';document.body.classList.toggle('hideen',!S.set.en);};

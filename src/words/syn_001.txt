@@ -33,7 +33,7 @@ fahrtzeit|Reisedauer; Fahrdauer; Fahrzeit
 höchstens|maximal; allerhöchstens; bestenfalls
 skigebiet|Skiort; Wintersportgebiet; Skiregion
 skilift|Schlepplift; Sessellift; Bergbahn
-gdstehaus|Pension; Herberge; Gasthof
+gästehaus|Pension; Herberge; Gasthof
 halbpension|Frühstück und Abendessen; HP; Teilverpflegung
 reisebüro-mitarbeiter|Reiseberater; Reisekaufmann; Touristikberater
 reisebüro-mitarbeiterin|Reiseberaterin; Reisekauffrau; Touristikberaterin
@@ -54,7 +54,7 @@ stadtatmosphäre|Großstadtflair; Stadtleben; Stadtstimmung
 strandpromenade|Uferpromenade; Seepromenade; Strandweg
 strandurlaub|Badeurlaub; Meerurlaub; Sommerurlaub am Meer
 abenteuer|Erlebnis; Wagnis; Unternehmung
-auflbauen|aufstellen; errichten; montieren
+aufbauen|aufstellen; errichten; montieren
 bild-geschichte|Bilderfolge; Comic; Bildergeschichte
 bock|Lust; Laune; Ziegenbock
 kofferraum|Heckklappe; Gepäckraum; Stauraum

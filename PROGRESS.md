@@ -111,3 +111,4 @@
 - 2026-12-11: +50 words (5505/5605).
 - 2026-12-11: +50 words (5555/5605).
 - 2026-12-11: +50 words (5605/5605).
+- 2026-12-14: fixed 128 misspelled headwords from PDF extraction (71 corrected, 57 duplicates merged); total now 5548 words.
