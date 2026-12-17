@@ -116,3 +116,4 @@
 - 2026-12-14: redesign phase 1: Wortschatz by level and 30-word lessons, lesson flashcards, progress per level (see REDESIGN.md).
 - 2026-12-15: new practice set 21 „Bank und Post“
 - 2026-12-16: new practice set 22 „Wohnungssuche und Umzug“
+- 2026-12-17: new practice set 23 „Behörden und Ämter“
