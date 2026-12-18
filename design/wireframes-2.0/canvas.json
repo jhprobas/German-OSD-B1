@@ -289,6 +289,41 @@
    "w": 390,
    "h": 844,
    "title": "Konjugation: Quiz"
+  },
+  "Generalprobe-MF.dc.html": {
+   "x": 0,
+   "y": 15576,
+   "w": 390,
+   "h": 844,
+   "title": "Generalprobe"
+  },
+  "Strategie-MF.dc.html": {
+   "x": 470,
+   "y": 15576,
+   "w": 390,
+   "h": 844,
+   "title": "Strategiekarte"
+  },
+  "Karteikarten-MF.dc.html": {
+   "x": 940,
+   "y": 15576,
+   "w": 390,
+   "h": 844,
+   "title": "Karteikarten"
+  },
+  "Zustaende-MF.dc.html": {
+   "x": 1410,
+   "y": 15576,
+   "w": 390,
+   "h": 844,
+   "title": "Leer, Fehler, Laden"
+  },
+  "Heute-Dunkel-MF.dc.html": {
+   "x": 1880,
+   "y": 15576,
+   "w": 390,
+   "h": 844,
+   "title": "Heute · Dunkles Design"
   }
  },
  "order": [
@@ -331,7 +366,12 @@
   "Sprechen-Plan-MF.dc.html",
   "Sprechen-Praesentation-MF.dc.html",
   "Konjugation-MF.dc.html",
-  "Konjugation-Quiz-MF.dc.html"
+  "Konjugation-Quiz-MF.dc.html",
+  "Generalprobe-MF.dc.html",
+  "Strategie-MF.dc.html",
+  "Karteikarten-MF.dc.html",
+  "Zustaende-MF.dc.html",
+  "Heute-Dunkel-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -501,6 +541,20 @@
    "text": "Mid-fidelity notes\n\n• Schreiben: task, content points and text live on one screen, so nothing needs remembering (Miller). Points are ticked by the learner, because only they know what they wrote; keyword checks add a second opinion.\n\n• Selbstcheck states its limit in one line (no grammar judgement) and offers the model text side by side: the learner learns by comparing (peak-end: finish on a clear result).\n\n• Sprechen: the partner speaks first and the learner picks a reply, so the exam rhythm is trained without pressure. Timers only guide, they never lock.\n\n• Konjugation: tap-rows on the phone (table on desktop), irregular forms highlighted, the rule shown after every quiz answer.",
    "kind": "text",
    "maxW": 520
+  },
+  "row12": {
+   "x": 0,
+   "y": 15276,
+   "text": "Generalprobe, Strategie, Karteikarten, Zustände, Dunkel · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 2350
+  },
+  "ux12": {
+   "x": 2350,
+   "y": 15576,
+   "text": "Mid-fidelity notes\n\n• Generalprobe: the four exam parts as one ordered list; the next step is yellow, finished ones are dark with a check (Zeigarnik, goal-gradient). The result needs only Lesen and Hören, because only these have ÖSD points.\n\n• Strategiekarte: one idea per card, one example, one quick test (chunking). Progress bar on top.\n\n• Karteikarten: three honest ratings that say when the card comes back (Doherty, trust).\n\n• States: empty says what to do, error says what happened, what to check and that progress is safe, loading keeps the layout still (no jumping).\n\n• Dark mode: same layout, colours swapped from tokens; the pass-line and yellow keep their meaning.",
+   "w": 380,
+   "size": "m"
   }
  },
  "designSystems": []

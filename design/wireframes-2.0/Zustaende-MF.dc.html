@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Leer, Fehler, Laden</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0D0D0D;text-decoration:none}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0D0D0D; position: relative; overflow: hidden; display: flex; flex-direction: column">
+<main style="flex: 1; min-height: 0; padding: 20px; display: flex; flex-direction: column; gap: 12px; justify-content: space-between">
+<section aria-label="Leer"><div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: 0 12px"><span style="width: 64px; height: 64px; border-radius: 999px; background: #F4F4F2; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 24px; font-weight: 600">Noch nichts geübt</h2><p style="margin: 0; font-size: 15px; line-height: 1.45; color: #3D3D3B">Starte mit Teil 1. Danach siehst du hier deine Punkte.</p><div style="width: 100%; margin-top: 8px"><a href="Ueben-Lesen-Mobil-MF.dc.html" style="min-height: 52px; border-radius: 14px; background: #0D0D0D; color: #FFFFFF; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 24px; box-sizing: border-box; width: 100%">Mit Teil 1 beginnen<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></a></div></div></section>
+<section aria-label="Fehler"><div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: 0 12px"><span style="width: 64px; height: 64px; border-radius: 999px; background: #F4F4F2; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg></span><h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 24px; font-weight: 600">Kein Ton</h2><p style="margin: 0; font-size: 15px; line-height: 1.45; color: #3D3D3B">Dein Gerät spielt gerade nichts ab. Prüfe Lautstärke und Stumm-Schalter, dann teste den Ton noch einmal. Dein Fortschritt ist gespeichert.</p><div style="width: 100%; margin-top: 8px"><a href="Hoeren-Start-MF.dc.html" style="min-height: 52px; border-radius: 14px; background: #0D0D0D; color: #FFFFFF; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 24px; box-sizing: border-box; width: 100%">Ton testen<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></a></div></div></section>
+<section aria-label="Laden"><div style="display: flex; flex-direction: column; gap: 10px"><div style="height: 24px; border-radius: 14px; background: #F4F4F2"></div><div style="height: 48px; border-radius: 14px; background: #F4F4F2"></div><div style="height: 48px; border-radius: 14px; background: #F4F4F2"></div><div style="font-size: 13px; color: #6B6B68; text-align: center">Aufgaben werden geladen …<span lang="en" style="display: block; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 400; color: #6B6B68; line-height: 1.35; margin-top: 2px">Loading tasks …</span></div></div></section></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
