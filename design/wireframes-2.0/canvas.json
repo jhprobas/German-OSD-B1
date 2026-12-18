@@ -1,0 +1,507 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-14T01:52:22Z"
+ },
+ "title": "B1 Praxis 2.0 wireframes",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Heute-A-Pfad.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A · Pfad zuerst"
+  },
+  "Heute.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "B · Heute zuerst (Empfehlung)"
+  },
+  "Heute-C-Cockpit.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "C · Modul-Cockpit"
+  },
+  "Main.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "B · Heute, Desktop"
+  },
+  "Onboarding-1.dc.html": {
+   "x": 0,
+   "y": 1320,
+   "w": 390,
+   "h": 844,
+   "title": "1 · Willkommen"
+  },
+  "Onboarding-2.dc.html": {
+   "x": 470,
+   "y": 1320,
+   "w": 390,
+   "h": 844,
+   "title": "2 · Zeit und Termin"
+  },
+  "Onboarding-3.dc.html": {
+   "x": 940,
+   "y": 1320,
+   "w": 390,
+   "h": 844,
+   "title": "4 · Einstufung"
+  },
+  "Lernpfad.dc.html": {
+   "x": 0,
+   "y": 2584,
+   "w": 390,
+   "h": 844,
+   "title": "Mobil"
+  },
+  "Lernpfad-Desktop.dc.html": {
+   "x": 470,
+   "y": 2584,
+   "w": 1440,
+   "h": 900,
+   "title": "Desktop"
+  },
+  "Ueben-Lesen-Desktop.dc.html": {
+   "x": 0,
+   "y": 3904,
+   "w": 1440,
+   "h": 900,
+   "title": "Lesen Teil 2 · Desktop"
+  },
+  "Ueben-Lesen-Mobil.dc.html": {
+   "x": 1520,
+   "y": 3904,
+   "w": 390,
+   "h": 844,
+   "title": "Mobil · Text"
+  },
+  "Ueben-Lesen-Mobil-Fragen.dc.html": {
+   "x": 1990,
+   "y": 3904,
+   "w": 390,
+   "h": 844,
+   "title": "Mobil · Fragen"
+  },
+  "Pruefungen.dc.html": {
+   "x": 0,
+   "y": 5224,
+   "w": 390,
+   "h": 844,
+   "title": "Prüfungen"
+  },
+  "Hoeren-Start.dc.html": {
+   "x": 470,
+   "y": 5224,
+   "w": 390,
+   "h": 844,
+   "title": "Hören · Vorab-Check"
+  },
+  "Ergebnis.dc.html": {
+   "x": 940,
+   "y": 5224,
+   "w": 390,
+   "h": 844,
+   "title": "Ergebnis"
+  },
+  "Bibliothek.dc.html": {
+   "x": 1410,
+   "y": 5224,
+   "w": 390,
+   "h": 844,
+   "title": "Bibliothek"
+  },
+  "Profil.dc.html": {
+   "x": 1880,
+   "y": 5224,
+   "w": 390,
+   "h": 844,
+   "title": "Profil"
+  },
+  "Heute-B-Mobil-MF.dc.html": {
+   "x": 0,
+   "y": 6488,
+   "w": 390,
+   "h": 844,
+   "title": "Heute B · Mobil"
+  },
+  "Heute-B-Desktop-MF.dc.html": {
+   "x": 470,
+   "y": 6488,
+   "w": 1440,
+   "h": 900,
+   "title": "Heute B · Desktop"
+  },
+  "Lernpfad-Mobil-MF.dc.html": {
+   "x": 0,
+   "y": 7808,
+   "w": 390,
+   "h": 844,
+   "title": "Lernpfad · Mobil"
+  },
+  "Lernpfad-Desktop-MF.dc.html": {
+   "x": 470,
+   "y": 7808,
+   "w": 1440,
+   "h": 900,
+   "title": "Lernpfad · Desktop"
+  },
+  "Ueben-Lesen-Desktop-MF.dc.html": {
+   "x": 0,
+   "y": 9128,
+   "w": 1440,
+   "h": 900,
+   "title": "Üben Lesen Teil 2 · Desktop"
+  },
+  "Ueben-Lesen-Mobil-MF.dc.html": {
+   "x": 1520,
+   "y": 9128,
+   "w": 390,
+   "h": 844,
+   "title": "Üben · Mobil, Fragen"
+  },
+  "Onboarding-1-MF.dc.html": {
+   "x": 0,
+   "y": 10448,
+   "w": 390,
+   "h": 844,
+   "title": "1 · Willkommen"
+  },
+  "Onboarding-2-MF.dc.html": {
+   "x": 470,
+   "y": 10448,
+   "w": 390,
+   "h": 844,
+   "title": "2 · Zeit und Prüfung"
+  },
+  "Onboarding-3-MF.dc.html": {
+   "x": 940,
+   "y": 10448,
+   "w": 390,
+   "h": 844,
+   "title": "4 · Startpunkt"
+  },
+  "Pruefungen-MF.dc.html": {
+   "x": 0,
+   "y": 11712,
+   "w": 390,
+   "h": 844,
+   "title": "Prüfungen"
+  },
+  "Hoeren-Player-MF.dc.html": {
+   "x": 470,
+   "y": 12976,
+   "w": 390,
+   "h": 844,
+   "title": "Läuft (Prüfungsmodus)"
+  },
+  "Ergebnis-MF.dc.html": {
+   "x": 940,
+   "y": 11712,
+   "w": 390,
+   "h": 844,
+   "title": "Ergebnis"
+  },
+  "Bibliothek-MF.dc.html": {
+   "x": 1410,
+   "y": 11712,
+   "w": 390,
+   "h": 844,
+   "title": "Bibliothek"
+  },
+  "Profil-MF.dc.html": {
+   "x": 1880,
+   "y": 11712,
+   "w": 390,
+   "h": 844,
+   "title": "Profil"
+  },
+  "Hoeren-Start-MF.dc.html": {
+   "x": 0,
+   "y": 12976,
+   "w": 390,
+   "h": 844,
+   "title": "Vor dem Abspielen"
+  },
+  "Hoeren-Review-MF.dc.html": {
+   "x": 940,
+   "y": 12976,
+   "w": 390,
+   "h": 844,
+   "title": "Auswertung"
+  },
+  "Hoeren-Player-Desktop-MF.dc.html": {
+   "x": 1410,
+   "y": 12976,
+   "w": 1440,
+   "h": 900,
+   "title": "Läuft (Desktop)"
+  },
+  "Schreiben-Schreiben-MF.dc.html": {
+   "x": 0,
+   "y": 14276,
+   "w": 390,
+   "h": 844,
+   "title": "Schreiben: Text schreiben"
+  },
+  "Schreiben-Check-MF.dc.html": {
+   "x": 470,
+   "y": 14276,
+   "w": 390,
+   "h": 844,
+   "title": "Schreiben: Selbstcheck"
+  },
+  "Sprechen-Plan-MF.dc.html": {
+   "x": 940,
+   "y": 14276,
+   "w": 390,
+   "h": 844,
+   "title": "Sprechen Teil 1"
+  },
+  "Sprechen-Praesentation-MF.dc.html": {
+   "x": 1410,
+   "y": 14276,
+   "w": 390,
+   "h": 844,
+   "title": "Sprechen Teil 2"
+  },
+  "Konjugation-MF.dc.html": {
+   "x": 1880,
+   "y": 14276,
+   "w": 390,
+   "h": 844,
+   "title": "Konjugation: Regeln und Verben"
+  },
+  "Konjugation-Quiz-MF.dc.html": {
+   "x": 2350,
+   "y": 14276,
+   "w": 390,
+   "h": 844,
+   "title": "Konjugation: Quiz"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Heute-A-Pfad.dc.html",
+  "Heute.dc.html",
+  "Heute-C-Cockpit.dc.html",
+  "Onboarding-1.dc.html",
+  "Onboarding-2.dc.html",
+  "Onboarding-3.dc.html",
+  "Lernpfad.dc.html",
+  "Lernpfad-Desktop.dc.html",
+  "Ueben-Lesen-Desktop.dc.html",
+  "Ueben-Lesen-Mobil.dc.html",
+  "Ueben-Lesen-Mobil-Fragen.dc.html",
+  "Pruefungen.dc.html",
+  "Hoeren-Start.dc.html",
+  "Ergebnis.dc.html",
+  "Bibliothek.dc.html",
+  "Profil.dc.html",
+  "Heute-B-Mobil-MF.dc.html",
+  "Heute-B-Desktop-MF.dc.html",
+  "Lernpfad-Mobil-MF.dc.html",
+  "Lernpfad-Desktop-MF.dc.html",
+  "Ueben-Lesen-Desktop-MF.dc.html",
+  "Ueben-Lesen-Mobil-MF.dc.html",
+  "Onboarding-1-MF.dc.html",
+  "Onboarding-2-MF.dc.html",
+  "Onboarding-3-MF.dc.html",
+  "Pruefungen-MF.dc.html",
+  "Hoeren-Player-MF.dc.html",
+  "Ergebnis-MF.dc.html",
+  "Bibliothek-MF.dc.html",
+  "Profil-MF.dc.html",
+  "Hoeren-Start-MF.dc.html",
+  "Hoeren-Review-MF.dc.html",
+  "Hoeren-Player-Desktop-MF.dc.html",
+  "Schreiben-Schreiben-MF.dc.html",
+  "Schreiben-Check-MF.dc.html",
+  "Sprechen-Plan-MF.dc.html",
+  "Sprechen-Praesentation-MF.dc.html",
+  "Konjugation-MF.dc.html",
+  "Konjugation-Quiz-MF.dc.html"
+ ],
+ "notes": {
+  "row0": {
+   "x": 0,
+   "y": -300,
+   "text": "Heute: drei Richtungen zum Testen",
+   "kind": "title1",
+   "maxW": 2850
+  },
+  "ux0": {
+   "x": 2930,
+   "y": 0,
+   "text": "UX laws on this row\n\n• Hick: one primary action (\"Starten\") instead of six kinds of content.\n\n• Fitts: the main button sits at thumb height on phone and is large on desktop.\n\n• Goal-gradient: readiness bars show the 60 % pass line, so the learner sees the gap.\n\n• Jakob + Miller: 4 tabs in the usual bottom bar and sidebar positions.",
+   "w": 380,
+   "size": "m"
+  },
+  "row1": {
+   "x": 0,
+   "y": 1020,
+   "text": "Onboarding",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "ux1": {
+   "x": 1410,
+   "y": 1320,
+   "text": "UX laws on this row\n\n• Tesler: the app takes the complexity; defaults pre-selected, one question per screen.\n\n• Progressive disclosure: only 4 short steps, the rest asked later in Profil.\n\n• Skip is always visible (\"Überspringen, bei Stufe 1 starten\").\n\n• Progress bar shows the end is near (goal-gradient).",
+   "w": 380,
+   "size": "m"
+  },
+  "row2": {
+   "x": 0,
+   "y": 2284,
+   "text": "Lernpfad",
+   "kind": "title1",
+   "maxW": 1910
+  },
+  "ux2": {
+   "x": 1990,
+   "y": 2584,
+   "text": "UX laws on this row\n\n• Chunking: 4 Stufen per module, 5 parts per Stufe.\n\n• Zeigarnik: the open unit is marked with a play icon, so the learner wants to finish it.\n\n• Common region + proximity: each module is one card with its own path.\n\n• Locked steps say why they are locked (60 %), no dead ends.",
+   "w": 380,
+   "size": "m"
+  },
+  "row3": {
+   "x": 0,
+   "y": 3604,
+   "text": "Üben im Fokusmodus",
+   "kind": "title1",
+   "maxW": 2380
+  },
+  "ux3": {
+   "x": 2460,
+   "y": 3904,
+   "text": "UX laws on this row\n\n• Cognitive load: no menu in focus mode, one question at a time.\n\n• Doherty threshold: the check answers at once (under 0.4 s).\n\n• Von Restorff: the evidence sentence is the only yellow on the screen.\n\n• Exit says \"Fortschritt wird gespeichert\" so leaving feels safe.",
+   "w": 380,
+   "size": "m"
+  },
+  "row4": {
+   "x": 0,
+   "y": 4924,
+   "text": "Prüfungen, Ergebnis, Bibliothek, Profil",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "ux4": {
+   "x": 2350,
+   "y": 5224,
+   "text": "UX laws on this row\n\n• Peak-end: the result opens with the score and a clear next step, not a list of mistakes.\n\n• Postel: the pre-check catches headphone and volume problems before the timer starts.\n\n• Serial position: Generalprobe first, then the sets.\n\n• Search first in Bibliothek; Karteikarten, Redemittel, Wendungen live here, not in the main menu.",
+   "w": 380,
+   "size": "m"
+  },
+  "row5": {
+   "x": 0,
+   "y": 6188,
+   "text": "Heute B · mittlere Detailstufe (gewählt)",
+   "kind": "title1",
+   "maxW": 1910
+  },
+  "ux5": {
+   "x": 1990,
+   "y": 6488,
+   "text": "Mid-fidelity, look of version 1.x\n\n• Type: Newsreader for headings and big numbers, Inter for text.\n\n• Colour: ink on white; yellow only for the countdown, so it stands out (Von Restorff).\n\n• The session card is the only dark block: one clear first action (Hick).\n\n• Readiness shows points against the 60 line plus one plain sentence on what to do (goal-gradient).\n\n• Words due show real words, so the task feels small (Zeigarnik, low effort).",
+   "w": 380,
+   "size": "m"
+  },
+  "row6": {
+   "x": 0,
+   "y": 7508,
+   "text": "Lernpfad · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 1910
+  },
+  "ux6": {
+   "x": 1990,
+   "y": 7808,
+   "text": "Mid-fidelity notes\n\n• The current step is the only yellow item and the only card with a button (Von Restorff, Hick).\n\n• Each step shows its three phases: Strategie, Geführt, Echt (chunking).\n\n• Locked steps say when they open, so no dead ends.\n\n• Desktop: four module columns side by side, each with one Weiter button (common region).",
+   "w": 380,
+   "size": "m"
+  },
+  "row7": {
+   "x": 0,
+   "y": 8828,
+   "text": "Üben im Fokusmodus · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 1910
+  },
+  "ux7": {
+   "x": 1990,
+   "y": 9128,
+   "text": "Mid-fidelity notes\n\n• No menu, only close, title, timer and highlighter (cognitive load).\n\n• Text in 18 px at about 65 characters per line on desktop.\n\n• Options are 58 px tall rows, the whole row is the target (Fitts).\n\n• Feedback appears at once with the evidence marked in yellow (Doherty, Von Restorff).\n\n• Phone: Weiter is fixed at the bottom, in thumb reach.",
+   "w": 380,
+   "size": "m"
+  },
+  "row8": {
+   "x": 0,
+   "y": 10148,
+   "text": "Onboarding · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "ux8": {
+   "x": 1410,
+   "y": 10448,
+   "text": "Mid-fidelity notes\n\n• One question per screen, a sensible default already picked (Tesler).\n\n• Progress bar and \"Schritt 2 von 4\" (goal-gradient).\n\n• The result names the first session, so the learner leaves onboarding with a next step (Zeigarnik).\n\n• Account comes last and is optional, so nobody is blocked at the door.",
+   "w": 380,
+   "size": "m"
+  },
+  "row9": {
+   "x": 0,
+   "y": 11412,
+   "text": "Prüfungen, Hören, Ergebnis, Bibliothek, Profil · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "ux9": {
+   "x": 2350,
+   "y": 11712,
+   "text": "Mid-fidelity notes\n\n• Prüfungen: Generalprobe first, then the 20 sets with scores (serial position).\n\n• Hören: plays left and \"no rewind\" are said up front, as in the real exam (Postel, trust).\n\n• Ergebnis: score first, pass line, then one next step (peak-end).\n\n• Bibliothek: search first, \"Weiter mit\" for the open lesson.\n\n• Profil holds every setting, so content pages stay free of them.",
+   "w": 380,
+   "size": "m"
+  },
+  "row10": {
+   "x": 0,
+   "y": 12676,
+   "text": "Hören · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 2850
+  },
+  "ux10": {
+   "x": 2950,
+   "y": 12976,
+   "text": "Mid-fidelity notes\n\n• Before playing: rules first (plays, duration, read the tasks), so nothing surprises the learner mid-audio (Postel, trust).\n\n• Two modes, one choice: Prüfungsmodus (no rewind) or Übungsmodus (10 s back, slower speed). Exam is the default (Jakob).\n\n• Sound test is offered before the first play, because a silent first play wastes a one-time recording.\n\n• Player and tasks share the screen: the tasks are readable while the audio runs, as on the real paper (Miller, chunking).\n\n• Transcript stays hidden until the review; the review plays and reads together so the learner finds why an answer was wrong (peak-end).\n\n• English line under German follows the Profil switch.",
+   "w": 380,
+   "size": "m"
+  },
+  "row11": {
+   "x": 0,
+   "y": 13976,
+   "text": "Schreiben, Sprechen, Konjugation · mittlere Detailstufe",
+   "kind": "title1",
+   "maxW": 2850
+  },
+  "ux11": {
+   "x": 2870,
+   "y": 14276,
+   "text": "Mid-fidelity notes\n\n• Schreiben: task, content points and text live on one screen, so nothing needs remembering (Miller). Points are ticked by the learner, because only they know what they wrote; keyword checks add a second opinion.\n\n• Selbstcheck states its limit in one line (no grammar judgement) and offers the model text side by side: the learner learns by comparing (peak-end: finish on a clear result).\n\n• Sprechen: the partner speaks first and the learner picks a reply, so the exam rhythm is trained without pressure. Timers only guide, they never lock.\n\n• Konjugation: tap-rows on the phone (table on desktop), irregular forms highlighted, the rule shown after every quiz answer.",
+   "kind": "text",
+   "maxW": 520
+  }
+ },
+ "designSystems": []
+}
