@@ -117,3 +117,4 @@
 - 2026-12-15: new practice set 21 „Bank und Post“
 - 2026-12-16: new practice set 22 „Wohnungssuche und Umzug“
 - 2026-12-17: new practice set 23 „Behörden und Ämter“
+- 2026-12-18: new practice set 24 „Schule und Kinder“

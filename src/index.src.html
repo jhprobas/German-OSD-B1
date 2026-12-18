@@ -424,7 +424,7 @@ function startTimer(sec,id,onEnd){clearInterval(TIMER);let left=sec;const f=()=>
 let PT={};function partTimer(key,sec,onEnd){if(PT.key!==key)PT={key,end:Date.now()+sec*1000};startTimer(Math.max(0,Math.round((PT.end-Date.now())/1000)),'clk',onEnd);}
 /* ---------- scoring ---------- */
 const daysLeft=()=>Math.max(0,Math.ceil((EXAM-new Date())/864e5));
-const SETIC=['🏛️','🏙️','💼','🏃','🚆','🌿','📱','🎉','🛒','📚','🍲','⚽','🏡','🤖','🎭','🐕','🤝','👗','⛅','🏘️'];
+const SETIC=['🏛️','🏙️','💼','🏃','🚆','🌿','📱','🎉','🛒','📚','🍲','⚽','🏡','🤖','🎭','🐕','🤝','👗','⛅','🏘️','🏦','🏠','🏢','🎒'];
 const AK=(m,n)=>(S.cur?'s'+S.cur+'_':'')+m+n;
 function useSet(i){i=Math.max(0,Math.min((D.sets||[]).length-1,i|0));S.cur=i;const x=D.sets&&D.sets[i];if(x){D.lesen=x.lesen;D.hoeren=x.hoeren;D.schreiben=x.schreiben;}save();}
 const setName=()=>{const x=D.sets&&D.sets[S.cur||0];return x?(S.cur?'Satz '+(S.cur+1)+' · '+x.name:'Satz 1 · Offizieller Modellsatz'):'Modellsatz';};
