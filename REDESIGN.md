@@ -74,3 +74,4 @@ Phases
 - 2026-12-19: Canvas row 12: Generalprobe, strategy card, Karteikarten, empty/error/loading states, dark Heute. Audit clean. Still open: desktop mid-fi for Prüfungen/Bibliothek/Profil, Lernpfad dark/desktop states.
 - 2026-12-19: Canvas row 13: desktop Prüfungen, Bibliothek, Profil + Einstufung board. App: Einstufung (15 questions) added to v2 (/einstufung/, entry from onboarding + Profil).
 - 2026-12-19: 2.0 dark-mode contrast fix + dark axe tests on 7 screens; Supabase client lazy-loaded (first load ~253 to 190 KB gz). 100 e2e tests pass.
+- 2026-12-19: Fehlerheft now also collects missed Konjugation forms (store kmiss, synced; rebuilt from verb + pronoun). Schreiben has no item-level answers, so not included. 102 e2e tests pass.
