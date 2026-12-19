@@ -73,3 +73,4 @@ Phases
 - 2026-12-18: Canvas row 11: Schreiben (write + check), Sprechen (Teil 1 plan, Teil 2 presentation), Konjugation (list + quiz). All ~34 dead "#" links now point to boards, tap targets ≥ 44 px, text ≥ 12 px, audit clean. Still missing on canvas: strategy cards, Karteikarten, dark mode, empty/error/loading states, desktop mid-fi for Prüfungen/Bibliothek/Profil.
 - 2026-12-19: Canvas row 12: Generalprobe, strategy card, Karteikarten, empty/error/loading states, dark Heute. Audit clean. Still open: desktop mid-fi for Prüfungen/Bibliothek/Profil, Lernpfad dark/desktop states.
 - 2026-12-19: Canvas row 13: desktop Prüfungen, Bibliothek, Profil + Einstufung board. App: Einstufung (15 questions) added to v2 (/einstufung/, entry from onboarding + Profil).
+- 2026-12-19: 2.0 dark-mode contrast fix + dark axe tests on 7 screens; Supabase client lazy-loaded (first load ~253 to 190 KB gz). 100 e2e tests pass.
