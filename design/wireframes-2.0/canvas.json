@@ -324,6 +324,34 @@
    "w": 390,
    "h": 844,
    "title": "Heute · Dunkles Design"
+  },
+  "Pruefungen-Desktop-MF.dc.html": {
+   "x": 0,
+   "y": 16876,
+   "w": 1440,
+   "h": 900,
+   "title": "Prüfungen · Desktop"
+  },
+  "Bibliothek-Desktop-MF.dc.html": {
+   "x": 1520,
+   "y": 16876,
+   "w": 1440,
+   "h": 900,
+   "title": "Bibliothek · Desktop"
+  },
+  "Profil-Desktop-MF.dc.html": {
+   "x": 3040,
+   "y": 16876,
+   "w": 1440,
+   "h": 900,
+   "title": "Profil · Desktop"
+  },
+  "Einstufung-MF.dc.html": {
+   "x": 4560,
+   "y": 16876,
+   "w": 390,
+   "h": 844,
+   "title": "Einstufung"
   }
  },
  "order": [
@@ -371,7 +399,11 @@
   "Strategie-MF.dc.html",
   "Karteikarten-MF.dc.html",
   "Zustaende-MF.dc.html",
-  "Heute-Dunkel-MF.dc.html"
+  "Heute-Dunkel-MF.dc.html",
+  "Pruefungen-Desktop-MF.dc.html",
+  "Bibliothek-Desktop-MF.dc.html",
+  "Profil-Desktop-MF.dc.html",
+  "Einstufung-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -553,6 +585,20 @@
    "x": 2350,
    "y": 15576,
    "text": "Mid-fidelity notes\n\n• Generalprobe: the four exam parts as one ordered list; the next step is yellow, finished ones are dark with a check (Zeigarnik, goal-gradient). The result needs only Lesen and Hören, because only these have ÖSD points.\n\n• Strategiekarte: one idea per card, one example, one quick test (chunking). Progress bar on top.\n\n• Karteikarten: three honest ratings that say when the card comes back (Doherty, trust).\n\n• States: empty says what to do, error says what happened, what to check and that progress is safe, loading keeps the layout still (no jumping).\n\n• Dark mode: same layout, colours swapped from tokens; the pass-line and yellow keep their meaning.",
+   "w": 380,
+   "size": "m"
+  },
+  "row13": {
+   "x": 0,
+   "y": 16576,
+   "text": "Desktop: Prüfungen, Bibliothek, Profil · Einstufung",
+   "kind": "title1",
+   "maxW": 4950
+  },
+  "ux13": {
+   "x": 5030,
+   "y": 16876,
+   "text": "Mid-fidelity notes\n\n• Desktop keeps the phone order and adds width, not new ideas: the sidebar replaces the tab bar, lists become two columns (Prüfungen) or a grid of tools (Bibliothek).\n\n• Generalprobe is the only dark band, so the one big exam action stands out (Von Restorff).\n\n• Profil rows are whole-row targets, 68 px high (Fitts); Einstufung sits next to the exam date, where learners plan.\n\n• Einstufung: one word per screen, an honest \"Ich weiß es nicht\" instead of guessing, result shows A1, A2, B1 and verbs apart so the learner sees where the gap is.",
    "w": 380,
    "size": "m"
   }
