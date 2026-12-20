@@ -120,3 +120,4 @@
 - 2026-12-18: new practice set 24 „Schule und Kinder“
 - 2026-12-19: new practice set 25 „Auto und Werkstatt“
 - 2026-12-20: new practice set 26 „Hotel und Urlaub“
+- 2026-12-20: layout: larger tap targets for empty-chart links (Fortschritt) and switches (Einstellungen)
