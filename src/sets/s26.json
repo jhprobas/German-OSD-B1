@@ -1,0 +1,580 @@
+{
+"name": "Hotel und Urlaub",
+"L1": {
+"head": "Lenas Blog · Urlaub am Wörthersee",
+"sub": "Donnerstag, 13. August",
+"body": [
+"Seit vier Tagen sind mein Mann Stefan und ich in Kärnten, und es gefällt uns sehr gut! Wir wohnen in einer kleinen Pension direkt am Wörthersee. Unser Zimmer ist nicht groß, aber es hat einen Balkon mit Blick auf den See. Das Frühstück ist im Preis inbegriffen, und es gibt jeden Morgen frisches Brot vom Bäcker im Dorf.",
+"Gebucht haben wir die Pension im Internet. Eigentlich wollten wir in einem Hotel in Velden wohnen, aber dort waren im August schon alle Zimmer weg. Die Pension gehört Frau Kofler und ihrer Familie. Gleich am ersten Abend hat sie uns einen Plan mit Wanderwegen gegeben und uns gesagt, wo man am besten schwimmen kann.",
+"Am Dienstag hat es leider den ganzen Tag geregnet. Deshalb sind wir mit dem Zug nach Klagenfurt gefahren und haben dort das Museum besucht. Das war eine gute Idee, denn mit der Gästekarte hat die Eintrittskarte nur die Hälfte gekostet.",
+"Morgen machen wir eine Schifffahrt über den See. Am Samstag müssen wir leider schon wieder nach Hause fahren. Nächstes Jahr kommen wir bestimmt wieder! Eure Lena"
+],
+"ex": [
+"Lena macht Urlaub in Kärnten.",
+"R"
+],
+"it": [
+[
+"Lena und Stefan wohnen in einer Pension am See.",
+"R"
+],
+[
+"Das Frühstück muss man extra bezahlen.",
+"F"
+],
+[
+"Das Hotel in Velden war im August schon ausgebucht.",
+"R"
+],
+[
+"Am Dienstag sind Lena und Stefan wegen des Regens in der Pension geblieben.",
+"F"
+],
+[
+"Mit der Gästekarte war der Eintritt ins Museum billiger.",
+"R"
+],
+[
+"Lena und Stefan bleiben noch zwei Wochen am Wörthersee.",
+"F"
+]
+]
+},
+"L2": {
+"texts": [
+{
+"head": "Urlaub auf dem Bauernhof",
+"sub": "aus einer österreichischen Zeitung",
+"body": [
+"Immer mehr Familien machen Urlaub auf dem Bauernhof. Im Salzburger Land gibt es viele Höfe, die Zimmer oder Ferienwohnungen vermieten. Die Kinder dürfen bei der Arbeit helfen: Sie füttern die Hühner, geben den Kälbern Milch und sammeln die Eier. Viele Eltern sagen, dass ihre Kinder dabei mehr lernen als in der Schule.",
+"Auch für Erwachsene hat dieser Urlaub Vorteile. Das Frühstück besteht oft aus Produkten vom eigenen Hof: Milch, Käse, Brot und Marmelade. Eine Ferienwohnung für vier Personen kostet meist weniger als ein Hotelzimmer. Dafür muss man die Wohnung am Ende selbst putzen.",
+"Wichtig ist, früh zu buchen. In den Sommerferien sind die beliebtesten Höfe oft schon im Winter ausgebucht. Viele Höfe verlangen außerdem, dass man mindestens eine Woche bleibt."
+]
+},
+{
+"head": "Hotel mit Hund",
+"sub": "aus einer Schweizer Zeitung",
+"body": [
+"Früher hatten Hundebesitzer im Urlaub ein Problem: In vielen Hotels waren Hunde nicht erlaubt. Das ändert sich langsam. In Graubünden gibt es heute mehrere Hotels, die ganz auf Hundefreunde eingestellt sind. Der Hund bekommt dort sogar ein eigenes Bett und einen Napf im Zimmer.",
+"Für den Hund bezahlt man meistens 15 Franken pro Nacht. Dafür kann man ihn fast überall mitnehmen, auch ins Restaurant. Nur im Schwimmbad und im Spa darf er nicht dabei sein. Manche Hotels bieten auch eine Betreuung an, wenn man zum Beispiel einen Ausflug ohne Hund machen möchte.",
+"Der Verband der Hoteliers meint, dass solche Angebote in Zukunft noch wichtiger werden, weil immer mehr Menschen einen Hund haben. Wer mit Hund verreisen möchte, sollte aber trotzdem beim Hotel anrufen und fragen, ob Hunde erlaubt sind."
+]
+}
+],
+"ex": [
+"Ein Hotel ist ein Ort, wo man …",
+[
+"übernachten kann.",
+"Medikamente kauft.",
+"Geld wechselt."
+],
+"a"
+],
+"it": [
+[
+"Auf dem Bauernhof dürfen die Kinder …",
+[
+"nur im Zimmer spielen.",
+"bei der Arbeit helfen.",
+"keine Tiere anfassen."
+],
+"b",
+0
+],
+[
+"Das Frühstück auf dem Hof …",
+[
+"muss man selbst kochen.",
+"gibt es nur gegen Aufpreis im Restaurant.",
+"besteht oft aus Produkten vom Hof."
+],
+"c",
+0
+],
+[
+"Am Ende des Urlaubs muss man …",
+[
+"die Ferienwohnung selbst putzen.",
+"eine Gebühr für die Tiere zahlen.",
+"bei der Ernte helfen."
+],
+"a",
+0
+],
+[
+"In den Hunde-Hotels in Graubünden …",
+[
+"dürfen Hunde nicht ins Zimmer.",
+"müssen Hunde im Auto bleiben.",
+"bekommt der Hund ein eigenes Bett."
+],
+"c",
+1
+],
+[
+"Im Schwimmbad und im Spa …",
+[
+"dürfen Hunde nicht mitkommen.",
+"müssen Hunde an der Leine sein.",
+"ist der Hund gratis."
+],
+"a",
+1
+],
+[
+"Wenn man mit dem Hund verreisen will, sollte man …",
+[
+"den Hund zu Hause lassen.",
+"im Hotel anrufen und fragen.",
+"immer ein eigenes Zimmer für den Hund buchen."
+],
+"b",
+1
+]
+]
+},
+"L3": {
+"intro": "Einige Bekannte von Ihnen haben Fragen rund um Urlaub und Reisen. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+"ex": [
+"Frau Berger möchte mit ihren Kindern in den Bergen Urlaub machen. Die Kinder sollen dort betreut werden.",
+"a"
+],
+"ads": [
+[
+"a",
+"Familienhotel Bergblick",
+"Kinderclub täglich von 9 bis 17 Uhr, Spielplatz im Garten, Familienzimmer mit zwei Räumen. Die Eltern können in Ruhe wandern."
+],
+[
+"b",
+"Campingplatz Seeblick",
+"Stellplätze für Zelte und Wohnmobile direkt am See. Duschen, Kiosk und Liegewiese. Ab 12 Euro pro Nacht."
+],
+[
+"c",
+"Jugendherberge Salzburg",
+"Betten ab 22 Euro, Frühstück inklusive. Mehrbettzimmer mitten in der Stadt. Gemeinsame Küche und Aufenthaltsraum für junge Gäste."
+],
+[
+"d",
+"Reisebüro Sonnenreisen",
+"Last-Minute-Angebote: eine Woche Mallorca mit Flug und Hotel ab 399 Euro. Beratung ohne Termin, auch am Samstag."
+],
+[
+"e",
+"Ferienwohnung Lindenhof",
+"Wohnung für vier Personen mit Küche, zwei Schlafzimmern und Garten. Haustiere sind erlaubt. Ab drei Nächten buchbar."
+],
+[
+"f",
+"Wellnesshotel Therme",
+"Schwimmbad, Sauna und Massagen. Wochenendpaket mit Frühstück und Abendessen ab 189 Euro pro Person."
+],
+[
+"g",
+"Radlmax Fahrradverleih",
+"Fahrräder und E-Bikes ab 15 Euro pro Tag. Wir bringen Ihr Gepäck am Abend zum nächsten Hotel."
+],
+[
+"h",
+"Gästeführungen Wien",
+"Stadtführung auf Deutsch und Englisch, täglich um 10 und 14 Uhr. Dauer zwei Stunden, Treffpunkt am Stephansplatz."
+],
+[
+"i",
+"Reiseversicherung Sicher",
+"Stornoversicherung und Schutz bei Krankheit im Ausland. Schon ab 25 Euro pro Reise. Abschluss online in fünf Minuten."
+],
+[
+"j",
+"Gasthof Post",
+"Gemütliche Zimmer mit Frühstück, Restaurant mit regionaler Küche. Montag Ruhetag."
+]
+],
+"it": [
+[
+"Herr Lang möchte nächste Woche kurzfristig und billig eine Reise ans Meer buchen.",
+"d"
+],
+[
+"Frau Horvat hat Angst, dass sie ihre Reise wegen einer Krankheit absagen muss, und will sich schützen.",
+"i"
+],
+[
+"Herr Kern möchte mit dem Rad von Hotel zu Hotel fahren, aber sein Gepäck nicht tragen.",
+"g"
+],
+[
+"Frau Maier sucht für den Sommer einen Sprachkurs in Italien.",
+"0"
+],
+[
+"Zwei Studentinnen suchen für ein Wochenende in Salzburg eine billige Übernachtung, wo sie andere junge Leute treffen können.",
+"c"
+],
+[
+"Frau Yilmaz möchte sich am Wochenende erholen und in die Sauna gehen.",
+"f"
+],
+[
+"Frau Pichler fährt mit ihrem Hund und ihrer Schwester zwei Wochen weg und möchte dort selbst kochen.",
+"e"
+]
+]
+},
+"L4": {
+"intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Urlaub im eigenen Land oder im Ausland?“. Ist die Person für einen Urlaub im eigenen Land?",
+"ex": [
+"Karin, 41, Linz",
+"Wir machen jeden Sommer Urlaub in Österreich. Die Anreise ist kurz, und wir müssen nicht fliegen. In den Bergen und an den Seen gibt es so viel zu sehen, dass wir nie alles schaffen.",
+"J"
+],
+"it": [
+[
+"Paul, 26, Graz",
+"Ich will andere Länder und Sprachen kennenlernen. Zu Hause bin ich das ganze Jahr, deshalb fahre ich im Urlaub lieber weit weg. Letzten Sommer war ich in Portugal, das war ein Traum.",
+"N"
+],
+[
+"Helga, 63, Innsbruck",
+"Ich mag das Fliegen nicht, und im Ausland verstehe ich die Leute oft nicht. In Tirol kenne ich jeden Weg, und die Pensionen sind sehr nett. Deshalb bleibe ich lieber im Land.",
+"J"
+],
+[
+"Nadia, 34, Basel",
+"Ich liebe das Meer, und das gibt es bei uns nicht. Mit dem Billigflieger bin ich in zwei Stunden in Italien. Das ist oft sogar billiger als eine Woche in der Schweiz.",
+"N"
+],
+[
+"Thomas, 48, Luzern",
+"In der Schweiz ist alles teuer, das stimmt. Aber das Geld bleibt im Land, und die Hotels und Bergbahnen brauchen unsere Gäste. Ich finde, wir sollten sie unterstützen.",
+"J"
+],
+[
+"Selin, 22, Wien",
+"Im Urlaub möchte ich Sonne, Strand und Wetter, auf das man sich verlassen kann. In Österreich regnet es im Sommer oft. Deshalb buche ich lieber im Süden.",
+"N"
+],
+[
+"Gerhard, 55, Salzburg",
+"Für uns mit drei Kindern ist das Ausland zu kompliziert und zu teuer: Flug, Mietauto, Hotel. Ein Urlaub auf dem Bauernhof ist viel einfacher, und die Kinder lieben ihn.",
+"J"
+],
+[
+"Anja, 31, Zürich",
+"Einmal im Jahr muss ich weg, richtig weit weg, ohne Handy und ohne Arbeit. Das geht nur im Ausland, weil man zu Hause immer irgendetwas erledigen muss.",
+"N"
+]
+]
+},
+"L5": {
+"intro": "Sie übernachten in einem Hotel und lesen die Informationen für Gäste. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+"head": "Informationen für Gäste",
+"sub": "Hotel Seeblick, Zell am See",
+"body": [
+"Frühstück: Das Frühstücksbuffet gibt es täglich von 7 bis 10 Uhr im Restaurant im Erdgeschoss. Am Wochenende können Sie bis 11 Uhr frühstücken.",
+"An- und Abreise: Ihr Zimmer ist ab 15 Uhr bereit. Am Abreisetag müssen Sie das Zimmer bis 11 Uhr verlassen. Ihr Gepäck können Sie danach gratis an der Rezeption lassen.",
+"WLAN: Das Internet im Hotel ist kostenlos. Das Passwort steht auf Ihrer Zimmerkarte.",
+"Parken: Die Tiefgarage kostet 12 Euro pro Nacht. Bitte melden Sie Ihr Auto an der Rezeption an.",
+"Sauna und Schwimmbad: Beide sind täglich von 14 bis 21 Uhr geöffnet. Kinder unter 14 Jahren dürfen nur mit ihren Eltern hinein.",
+"Probleme: Wenn im Zimmer etwas nicht in Ordnung ist, rufen Sie bitte die Rezeption an. Wir helfen Ihnen rund um die Uhr."
+],
+"it": [
+[
+"Am Wochenende kann man …",
+[
+"nur bis 7 Uhr frühstücken.",
+"im Zimmer frühstücken.",
+"bis 11 Uhr frühstücken."
+],
+"c"
+],
+[
+"Nach dem Auschecken …",
+[
+"muss man das Gepäck mitnehmen.",
+"kann man das Gepäck gratis an der Rezeption lassen.",
+"kostet die Gepäckaufbewahrung 5 Euro."
+],
+"b"
+],
+[
+"Das Passwort für das WLAN …",
+[
+"steht auf der Zimmerkarte.",
+"muss man an der Rezeption kaufen.",
+"gibt es nur im Restaurant."
+],
+"a"
+],
+[
+"Bei Problemen im Zimmer …",
+[
+"schreibt man eine E-Mail.",
+"geht man in die Tiefgarage.",
+"kann man die Rezeption anrufen."
+],
+"c"
+]
+]
+},
+"H1": [
+[
+"Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Frau Winkler, hier ist das Hotel Lindenhof in Meran. Wir haben Ihre Buchung für das Wochenende erhalten. Leider ist das Doppelzimmer mit Balkon schon besetzt. Wir können Ihnen aber ein Zimmer mit Blick auf den Garten anbieten. Es kostet zehn Euro weniger pro Nacht. Bitte rufen Sie uns bis morgen zurück.",
+[
+"Das Doppelzimmer mit Balkon ist nicht mehr frei.",
+"R"
+],
+[
+"Was bietet das Hotel Frau Winkler an?",
+[
+"Ein Zimmer mit Blick auf den Garten.",
+"Ein Zimmer im ersten Stock.",
+"Ein Zimmer für eine ganze Woche."
+],
+"a"
+]
+],
+[
+"Sie hören eine Durchsage am Bahnhof. Achtung an Gleis 5! Der Railjet nach Zürich hat voraussichtlich 25 Minuten Verspätung. Der Grund ist eine Störung bei Feldkirch. Reisende nach Bregenz nehmen bitte den Regionalzug auf Gleis 3, er fährt in zehn Minuten ab. Wir bitten um Entschuldigung.",
+[
+"Der Zug nach Zürich kommt pünktlich.",
+"F"
+],
+[
+"Was sollen Reisende nach Bregenz tun?",
+[
+"Auf Gleis 5 warten.",
+"Den Regionalzug auf Gleis 3 nehmen.",
+"Mit dem Bus fahren."
+],
+"b"
+]
+],
+[
+"Sie hören den Wetterbericht im Radio. Das Wetter für das Wochenende in Kärnten: Am Samstag scheint meistens die Sonne, es wird bis zu 30 Grad warm. Am Sonntag kommt am Nachmittag ein Gewitter, am Abend wird es kühler. Wer baden gehen möchte, sollte also am Samstag oder am Sonntagvormittag zum See fahren.",
+[
+"Am Sonntagnachmittag gibt es ein Gewitter.",
+"R"
+],
+[
+"Wann sollte man laut Wetterbericht zum See fahren?",
+[
+"Am Sonntagnachmittag.",
+"Nur am Abend.",
+"Am Samstag oder am Sonntagvormittag."
+],
+"c"
+]
+],
+[
+"Sie hören eine Durchsage in einem Hotel. Liebe Gäste! Heute Abend um 19 Uhr laden wir Sie zu einem Willkommensgetränk auf der Terrasse ein. Das Abendessen beginnt dann um 19.30 Uhr. Bei Regen findet das Getränk in der Bar statt. Wir freuen uns auf Sie!",
+[
+"Das Willkommensgetränk gibt es im Restaurant.",
+"F"
+],
+[
+"Wann beginnt das Abendessen?",
+[
+"Um 19.30 Uhr.",
+"Um 19 Uhr.",
+"Um 20 Uhr."
+],
+"a"
+]
+],
+[
+"Sie hören eine Radiowerbung. Urlaub zu Hause? Dann kommen Sie in die Therme Bad Ischl! Von Montag bis Donnerstag zahlen Erwachsene nur 14 Euro, Kinder bis sechs Jahre sind gratis. Unser Restaurant bietet jeden Tag ein günstiges Mittagsmenü an. Und jeden Freitagabend gibt es Sauna bei Kerzenlicht.",
+[
+"Kinder bis sechs Jahre zahlen keinen Eintritt.",
+"R"
+],
+[
+"Wie viel zahlen Erwachsene von Montag bis Donnerstag?",
+[
+"12 Euro.",
+"14 Euro.",
+"16 Euro."
+],
+"b"
+]
+]
+],
+"H2": {
+"intro": "Sie machen mit einer Gruppe einen Ausflug und hören die Begrüßung des Reiseleiters. Sie hören den Text einmal.",
+"g": "m",
+"t": "Guten Morgen, liebe Gäste, und herzlich willkommen im Bus! Mein Name ist Thomas Gruber, und ich bin heute Ihr Reiseleiter. Wir fahren heute von Salzburg nach Hallstatt. Die Fahrt dauert etwa eineinhalb Stunden, aber wir machen unterwegs eine Pause an einem See. Gegen elf Uhr kommen wir in Hallstatt an. Dort haben Sie zwei Stunden Zeit für ein Mittagessen oder einen Spaziergang. Wenn Sie möchten, können Sie auch das Salzbergwerk besichtigen, das kostet aber extra. Um 13 Uhr treffen wir uns wieder beim Bus, denn dann fahren wir mit dem Schiff über den See. Bitte denken Sie daran, dass es im Bus keine Toilette gibt. Wenn Sie Fragen haben, bin ich den ganzen Tag für Sie da.",
+"it": [
+[
+"Die Fahrt nach Hallstatt dauert …",
+[
+"eine halbe Stunde.",
+"drei Stunden.",
+"etwa eineinhalb Stunden."
+],
+"c"
+],
+[
+"In Hallstatt haben die Gäste …",
+[
+"zwei Stunden Zeit.",
+"den ganzen Tag Zeit.",
+"nur eine halbe Stunde Zeit."
+],
+"a"
+],
+[
+"Das Salzbergwerk …",
+[
+"ist heute geschlossen.",
+"kann man gegen Aufpreis besichtigen.",
+"ist im Preis der Reise inbegriffen."
+],
+"b"
+],
+[
+"Um 13 Uhr …",
+[
+"fährt der Bus zurück nach Salzburg.",
+"beginnt das Mittagessen.",
+"fährt die Gruppe mit dem Schiff."
+],
+"c"
+],
+[
+"Im Bus …",
+[
+"darf man nicht essen.",
+"gibt es keine Toilette.",
+"gibt es kostenloses WLAN."
+],
+"b"
+]
+]
+},
+"H3": {
+"intro": "Sie hören ein Gespräch an der Rezeption eines Hotels. Sie hören das Gespräch einmal.",
+"t": [
+"Herr Moser: Guten Abend und willkommen im Hotel Alpenrose. Wie kann ich Ihnen helfen?",
+"Frau Berisha: Guten Abend. Ich habe auf den Namen Berisha ein Zimmer reserviert, für drei Nächte.",
+"Herr Moser: Einen Moment, bitte … Ja, hier ist es: ein Einzelzimmer, Frühstück inklusive. Kann ich bitte Ihren Ausweis sehen?",
+"Frau Berisha: Natürlich, bitte sehr. Ich habe eine Frage: Ich möchte ein ruhiges Zimmer, nicht zur Straße. Ist das möglich?",
+"Herr Moser: Ja, Ihr Zimmer liegt im dritten Stock auf der Rückseite des Hauses. Dort hören Sie keinen Verkehr. Hier ist Ihre Zimmerkarte, der Lift ist gleich links.",
+"Frau Berisha: Danke. Bis wann gibt es Frühstück?",
+"Herr Moser: Bis zehn Uhr. Am Sonntag sogar bis elf.",
+"Frau Berisha: Sehr gut. Ich möchte morgen eine Wanderung machen. Können Sie mir ein Lunchpaket vorbereiten?",
+"Herr Moser: Selbstverständlich. Das Lunchpaket kostet acht Euro. Bitte bestellen Sie es heute bis 20 Uhr.",
+"Frau Berisha: Dann bestelle ich es gleich. Vielen Dank!",
+"Herr Moser: Gern geschehen. Ich wünsche Ihnen einen schönen Aufenthalt."
+],
+"it": [
+[
+"Frau Berisha hat für drei Nächte ein Zimmer reserviert.",
+"R"
+],
+[
+"Das Frühstück muss sie extra bezahlen.",
+"F"
+],
+[
+"Ihr Zimmer liegt zur Straße.",
+"F"
+],
+[
+"Am Sonntag gibt es bis elf Uhr Frühstück.",
+"R"
+],
+[
+"Frau Berisha will am nächsten Tag eine Wanderung machen.",
+"R"
+],
+[
+"Das Lunchpaket bekommt sie gratis.",
+"F"
+],
+[
+"Frau Berisha bestellt das Lunchpaket sofort.",
+"R"
+]
+]
+},
+"H4": {
+"intro": "Der Moderator der Radiosendung „Reisezeit“ diskutiert mit Frau Seidl, Mitarbeiterin in einem Reisebüro, und Herrn Dragan, der seine Urlaube immer selbst plant, über das Thema „Pauschalreise oder selbst organisieren?“.",
+"who": [
+"Moderator",
+"Frau Seidl",
+"Herr Dragan"
+],
+"t": [
+"Moderator: Guten Tag und willkommen bei „Reisezeit“. Heute fragen wir: Pauschalreise oder selbst organisieren? Bei mir sind Frau Seidl, die seit 15 Jahren in einem Reisebüro arbeitet, und Herr Dragan, der seine Urlaube immer selbst plant. Herr Dragan, warum buchen Sie nicht im Reisebüro?",
+"Herr Dragan: Weil ich gern frei bin. Ich buche nur den Flug und das erste Hotel, den Rest sehe ich vor Ort. Außerdem finde ich im Internet oft billigere Angebote.",
+"Frau Seidl: Das stimmt manchmal, aber nicht immer. Bei einer Pauschalreise sind Flug, Hotel und Transfer zusammen im Preis, und das ist häufig günstiger. Der größte Vorteil ist aber die Sicherheit: Wenn zum Beispiel der Flug ausfällt, kümmert sich das Reisebüro um alles.",
+"Herr Dragan: Da muss ich zugeben: Letztes Jahr wurde mein Flug gestrichen, und ich musste zwei Tage am Flughafen warten. Das war nicht lustig. Trotzdem möchte ich nicht mit einer Gruppe reisen.",
+"Moderator: Frau Seidl, fährt man bei einer Pauschalreise denn immer in der Gruppe?",
+"Frau Seidl: Nein, überhaupt nicht, das ist ein Missverständnis. Man reist allein oder mit der Familie, nur Flug und Hotel sind schon gebucht. Viele meiner Kunden sind Familien mit kleinen Kindern, denn die brauchen einen festen Plan.",
+"Herr Dragan: Mit Kindern kann ich das verstehen. Ich fahre aber meistens allein, da ist es einfacher.",
+"Frau Seidl: Mein Tipp: Probieren Sie doch beides aus, einmal selbst und einmal im Reisebüro.",
+"Moderator: Ich selbst buche immer im Internet, aber nach dieser Sendung denke ich darüber nach, einmal ins Reisebüro zu gehen. Vielen Dank für das Gespräch!"
+],
+"it": [
+[
+"Er bucht nur den Flug und das erste Hotel.",
+"c"
+],
+[
+"Sie sagt, dass eine Pauschalreise oft günstiger ist.",
+"b"
+],
+[
+"Er musste letztes Jahr zwei Tage am Flughafen warten.",
+"c"
+],
+[
+"Er fragt, ob man bei einer Pauschalreise immer in der Gruppe fährt.",
+"a"
+],
+[
+"Sie sagt, dass viele ihrer Kunden Familien mit kleinen Kindern sind.",
+"b"
+],
+[
+"Er reist meistens allein.",
+"c"
+],
+[
+"Er bucht seine Reisen immer im Internet.",
+"a"
+],
+[
+"Sie empfiehlt, beide Möglichkeiten einmal auszuprobieren.",
+"b"
+]
+]
+},
+"S1": {
+"task": "Eine Freundin / Ein Freund möchte im Sommer eine Woche Urlaub machen und fragt Sie nach Tipps.",
+"points": [
+"Beschreiben Sie: Wo haben Sie schon einmal Urlaub gemacht und wie war es?",
+"Begründen Sie: Welchen Tipp geben Sie und warum?",
+"Machen Sie einen Vorschlag für ein Treffen."
+],
+"model": "Liebe Eva,\nvielen Dank für deine Nachricht! Ich war letzten Sommer eine Woche in Kärnten am Wörthersee, und es war wunderschön: Das Wasser war warm, und wir haben jeden Tag gebadet. Mein Tipp: Buch deine Unterkunft früh, weil im August viele Zimmer schon voll sind. Hast du am Freitag Zeit? Dann können wir bei einem Kaffee Fotos anschauen und gemeinsam planen.\nLiebe Grüße\nJahid"
+},
+"S2": {
+"task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Sind Billigflüge eine gute Sache?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+"post": {
+"who": "Brigitte",
+"when": "12.08. · 20:15 Uhr",
+"text": "Billigflüge sind eine tolle Sache! Dank ihnen kann sich heute jeder einen Urlaub am Meer leisten. Wer sie verbieten will, denkt nur an die Reichen."
+},
+"model": "Hallo Brigitte,\nich verstehe, dass du billige Flüge gut findest, aber ich bin anderer Meinung. Flugzeuge sind schlecht für die Umwelt, weil sie sehr viel CO2 produzieren. Zum Beispiel kann man nach Italien auch mit dem Zug fahren, und das geht oft schneller, als man denkt. Deshalb finde ich, dass Flüge nicht so billig sein sollten.\nViele Grüße\nJahid"
+},
+"S3": {
+"task": "Sie haben ab Montag für vier Nächte ein Zimmer im Hotel Seeblick in Zell am See gebucht. Sie sind aber krank und können nicht verreisen.",
+"points": [
+"Entschuldigen Sie sich und nennen Sie den Grund.",
+"Bitten Sie um einen neuen Termin."
+],
+"model": "Sehr geehrte Frau Steiner,\nleider kann ich am Montag nicht anreisen, weil ich krank bin und Fieber habe. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel eine Woche später?\nMit freundlichen Grüßen\nJahid Hasan"
+}
+}
