@@ -1,0 +1,582 @@
+{
+"name": "Freundschaft",
+"L1": {
+"head": "Miras Blog · Ein Wiedersehen nach zehn Jahren",
+"sub": "Sonntag, 20. September",
+"body": [
+"Gestern war ein besonderer Tag: Ich habe meine Schulfreundin Jana wiedergesehen! Wir sind zusammen in Graz in die Schule gegangen und waren damals fast jeden Nachmittag zusammen. Nach der Matura ist Jana zum Studieren nach Deutschland gezogen, und ich bin in Graz geblieben. Am Anfang haben wir noch oft telefoniert, aber dann wurde es immer weniger.",
+"Vor drei Wochen habe ich beim Aufräumen eine alte Schachtel mit Fotos gefunden. Auf vielen Bildern waren Jana und ich. Da habe ich beschlossen, sie zu suchen. Ihre Nummer hatte ich nicht mehr, aber ihr Bruder arbeitet noch immer in der Bäckerei bei uns um die Ecke. Er hat Jana meine Nachricht weitergegeben, und schon am selben Abend hat sie mich angerufen.",
+"Wir haben uns in unserem alten Café am Hauptplatz getroffen. Zuerst war ich ein bisschen nervös: Worüber sollen wir nach so langer Zeit reden? Aber das war überhaupt kein Problem. Nach fünf Minuten war alles wie früher, und wir haben so lange geplaudert, bis die Kellnerin das Café zugesperrt hat.",
+"Jana wohnt jetzt in München und arbeitet als Krankenschwester. Sie hat mich für November eingeladen, und ich habe schon ein Zugticket gekauft. Diesmal wollen wir den Kontakt nicht mehr verlieren! Eure Mira"
+],
+"ex": [
+"Mira hat eine alte Freundin getroffen.",
+"R"
+],
+"it": [
+[
+"Mira und Jana sind in Graz zusammen zur Schule gegangen.",
+"R"
+],
+[
+"Nach der Matura haben die beiden gemeinsam in Deutschland studiert.",
+"F"
+],
+[
+"Mira hat Janas Telefonnummer in der alten Schachtel gefunden.",
+"F"
+],
+[
+"Janas Bruder hat Miras Nachricht an Jana weitergegeben.",
+"R"
+],
+[
+"Beim Treffen wussten die beiden nicht, worüber sie reden sollten.",
+"F"
+],
+[
+"Mira wird Jana in München besuchen.",
+"R"
+]
+]
+},
+"L2": {
+"texts": [
+{
+"head": "Neue Freunde finden",
+"sub": "aus einer österreichischen Zeitung",
+"body": [
+"Als Kind findet man schnell Freunde: auf dem Spielplatz oder in der Schule. Für Erwachsene ist das oft schwieriger, besonders wenn sie in eine neue Stadt ziehen. Viele haben nach der Arbeit nur wenig Zeit und bleiben dann lieber zu Hause.",
+"In Linz gibt es deshalb seit zwei Jahren einen „Stammtisch für Neue“. Jeden ersten Mittwoch im Monat treffen sich in einem Gasthaus Menschen, die andere Leute kennenlernen möchten. Man muss sich nicht anmelden, und die Teilnahme ist kostenlos. Nur das Essen und die Getränke bezahlt jeder selbst.",
+"Die Organisatorin, Petra Huber, weiß, dass der erste Besuch nicht leicht ist. Darum begrüßt sie alle Gäste persönlich und setzt sie an einen Tisch mit Leuten, die ähnliche Hobbys haben. Ihr Tipp: Man sollte nicht nur einmal kommen, denn eine Freundschaft braucht Zeit."
+]
+},
+{
+"head": "Freunde trotz 54 Jahren Unterschied",
+"sub": "aus einer Schweizer Zeitung",
+"body": [
+"Herr Frei ist 78 Jahre alt, Luca ist 24. Trotzdem sehen sich die beiden jede Woche. Kennengelernt haben sie sich durch ein Projekt in Winterthur, das ältere und junge Menschen zusammenbringt. Am Anfang sollte Luca dem Pensionisten nur bei Problemen mit dem Computer helfen.",
+"Bald haben die zwei aber gemerkt, dass sie beide gern Schach spielen und sich für das Kochen interessieren. Heute kochen sie jeden Donnerstag zusammen. „Von Herrn Frei habe ich gelernt, wie man eine richtige Rösti macht“, erzählt Luca. Und Herr Frei kann inzwischen über das Internet mit seinen Enkelkindern in Australien telefonieren.",
+"Die Leiterin des Projekts sagt, dass beide Seiten gewinnen: Die Älteren sind weniger allein, und die Jungen bekommen Rat und Erfahrung. Zurzeit wünschen sich viele ältere Menschen einen Partner, aber es melden sich zu wenige junge Leute. Wer mitmachen möchte, braucht nur zwei Stunden pro Woche Zeit zu haben."
+]
+}
+],
+"ex": [
+"Freunde sind Menschen, …",
+[
+"die man gern hat.",
+"denen man Miete bezahlt.",
+"die man nie trifft."
+],
+"a"
+],
+"it": [
+[
+"Erwachsene finden oft schwer Freunde, weil viele …",
+[
+"nach der Arbeit wenig Zeit haben.",
+"keine Hobbys mehr haben.",
+"nicht gern in Gasthäuser gehen."
+],
+"a",
+0
+],
+[
+"Beim „Stammtisch für Neue“ …",
+[
+"muss man sich vorher anmelden.",
+"bezahlt jeder sein Essen selbst.",
+"kostet die Teilnahme zehn Euro."
+],
+"b",
+0
+],
+[
+"Petra Huber empfiehlt, …",
+[
+"allein an einem Tisch zu sitzen.",
+"eine Freundin mitzubringen.",
+"mehr als einmal zu kommen."
+],
+"c",
+0
+],
+[
+"Am Anfang sollte Luca …",
+[
+"Herrn Frei beim Computer helfen.",
+"für Herrn Frei einkaufen.",
+"Herrn Frei das Schachspielen beibringen."
+],
+"a",
+1
+],
+[
+"Jeden Donnerstag …",
+[
+"fliegen die beiden nach Australien.",
+"kochen die beiden zusammen.",
+"besuchen die beiden die Enkelkinder."
+],
+"b",
+1
+],
+[
+"Das Projekt braucht zurzeit …",
+[
+"mehr ältere Menschen.",
+"eine neue Leiterin.",
+"mehr junge Leute."
+],
+"c",
+1
+]
+]
+},
+"L3": {
+"intro": "Einige Bekannte von Ihnen möchten etwas mit Freunden unternehmen, jemandem eine Freude machen oder neue Leute kennenlernen. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+"ex": [
+"Frau Gruber möchte für ihre beste Freundin zum Geburtstag eine Torte mit Foto bestellen.",
+"a"
+],
+"ads": [
+[
+"a",
+"Konditorei Zuckerl",
+"Torten für jeden Anlass, auch mit Ihrem Lieblingsfoto aus Marzipan. Bitte drei Tage vorher bestellen."
+],
+[
+"b",
+"Escape-Room Rätselkeller",
+"Spannende Rätselspiele für Gruppen von drei bis sechs Personen. 60 Minuten, täglich bis 23 Uhr, ab 18 Euro pro Person."
+],
+[
+"c",
+"Fotostudio Augenblick",
+"Fotos mit den besten Freundinnen und Freunden: 30 Minuten im Studio, fünf Bilder ausgedruckt, für Gruppen ab 69 Euro."
+],
+[
+"d",
+"Wandergruppe Gipfelfreunde",
+"Jeden Sonntag gemeinsame Bergtouren für alle, die nicht allein gehen wollen. Neue Mitglieder sind herzlich willkommen."
+],
+[
+"e",
+"Tanzschule Schwung",
+"Walzer, Salsa und Co.: Anfängerkurse für Paare, immer donnerstags von 19 bis 21 Uhr."
+],
+[
+"f",
+"Stadlhof – Raum zum Feiern",
+"Großer Raum für bis zu 60 Personen, mit Küche und Musikanlage. Ab 150 Euro pro Abend."
+],
+[
+"g",
+"Sprachcafé International",
+"Deutsch üben und Menschen aus vielen Ländern treffen. Jeden Dienstag ab 18 Uhr, Eintritt frei."
+],
+[
+"h",
+"Transporte Stark",
+"Wir helfen beim Umzug: Lastwagen mit zwei Helfern ab 70 Euro pro Stunde."
+],
+[
+"i",
+"Töpferwerkstatt Lehmann",
+"Keramikkurse für Anfänger: Tassen und Schalen selbst machen. Auch Gutscheine zum Verschenken."
+],
+[
+"j",
+"Kinoklub Sternlicht",
+"Alte Filmklassiker auf großer Leinwand, jeden Mittwoch um 20 Uhr. Jahreskarte 50 Euro."
+]
+],
+"it": [
+[
+"Herr Novak will seinen 40. Geburtstag mit vielen Freunden feiern, aber seine Wohnung ist zu klein.",
+"f"
+],
+[
+"Frau Demir lernt seit Kurzem Deutsch und möchte beim Sprechen neue Leute kennenlernen.",
+"g"
+],
+[
+"Herr Wimmer möchte am Wochenende in die Berge gehen, aber nicht allein.",
+"d"
+],
+[
+"Herr Popović sucht jemanden, der während seines Urlaubs auf seine Katze aufpasst.",
+"0"
+],
+[
+"Frau Leitner sucht ein Geschenk für ihren Freund, der gern etwas mit den Händen macht.",
+"i"
+],
+[
+"Tobias und seine drei Freunde möchten an einem Abend gemeinsam Rätsel lösen.",
+"b"
+],
+[
+"Lisa will mit ihren Freundinnen ein schönes Bild von der ganzen Gruppe machen lassen.",
+"c"
+]
+]
+},
+"L4": {
+"intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Kann man im Internet echte Freunde finden?“. Meint die Person, dass das möglich ist?",
+"ex": [
+"Martin, 35, Wels",
+"Meinen Freund Ali habe ich beim Online-Schach kennengelernt. Befreundet waren wir schon, bevor wir uns zum ersten Mal gesehen haben. Wo man sich kennenlernt, ist für mich nicht wichtig.",
+"J"
+],
+"it": [
+[
+"Elif, 19, Wien",
+"Meine beste Freundin habe ich in einem Forum für Bücher kennengelernt. Zwei Jahre lang haben wir nur geschrieben, trotzdem konnte ich ihr alles erzählen. Für mich war das von Anfang an eine richtige Freundschaft.",
+"J"
+],
+[
+"Rudolf, 67, Linz",
+"Freunde sind für mich Menschen, die mir beim Umzug helfen und mich im Spital besuchen. Jemand, den ich nur vom Bildschirm kenne, kann das nicht. Deshalb muss man sich persönlich treffen, sonst ist es keine Freundschaft.",
+"N"
+],
+[
+"Sara, 28, Bern",
+"In meinem kleinen Dorf interessiert sich niemand für japanische Filme. Im Internet habe ich Leute gefunden, die genauso begeistert sind wie ich. Einige davon sind heute sehr gute Freunde.",
+"J"
+],
+[
+"Florian, 44, St. Pölten",
+"Im Internet zeigt jeder nur seine schönen Seiten. Man weiß nie, ob eine Person wirklich so ist. Ich habe dort zwar viele Kontakte, aber Freunde würde ich diese Leute nicht nennen.",
+"N"
+],
+[
+"Carina, 37, Chur",
+"Früher habe ich nicht daran geglaubt. Dann war ich lange krank, und in einer Online-Gruppe haben mir Menschen jeden Tag zugehört. Seitdem weiß ich: Das kann sehr wohl echt sein.",
+"J"
+],
+[
+"Dominik, 23, Klagenfurt",
+"Ich spiele abends oft online mit anderen. Das macht Spaß, aber von den meisten kenne ich nicht einmal den richtigen Namen. Mit Freundschaft hat das für mich nichts zu tun, und das wird auch nie anders sein.",
+"N"
+],
+[
+"Monika, 52, Salzburg",
+"Mit dem Internet halte ich Kontakt zu Leuten, die ich schon lange kenne, das ist praktisch. Neue Freunde findet man dort aber nicht. Dafür braucht man gemeinsame Erlebnisse im richtigen Leben.",
+"N"
+]
+]
+},
+"L5": {
+"intro": "Sie möchten mit Freunden den Gemeinschaftsraum in einem Nachbarschaftszentrum benützen und lesen die Regeln. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+"head": "Regeln für den Gemeinschaftsraum",
+"sub": "Nachbarschaftszentrum Urfahr, Linz",
+"body": [
+"Reservierung: Sie können den Raum online oder persönlich im Büro reservieren, und zwar spätestens eine Woche vor dem Termin.",
+"Kosten: Für Gruppen bis zehn Personen ist der Raum gratis. Größere Gruppen bezahlen 30 Euro pro Abend.",
+"Küche: Sie dürfen die Küche benützen. Geschirr ist vorhanden, Essen und Getränke bringen Sie bitte selbst mit.",
+"Schlüssel: Den Schlüssel holen Sie am Tag der Feier zwischen 14 und 17 Uhr im Büro ab. Nach der Feier werfen Sie ihn in den Briefkasten neben der Eingangstür.",
+"Ruhezeit: Ab 22 Uhr muss die Musik leise sein, und die Fenster müssen geschlossen bleiben. Um 24 Uhr muss die Feier zu Ende sein.",
+"Sauberkeit: Bitte räumen Sie den Raum noch am selben Abend auf und nehmen Sie den Müll mit. Wenn etwas kaputtgeht, melden Sie das am nächsten Tag im Büro."
+],
+"it": [
+[
+"Den Raum muss man …",
+[
+"mindestens eine Woche vorher reservieren.",
+"erst am Tag der Feier reservieren.",
+"immer persönlich im Büro reservieren."
+],
+"a"
+],
+[
+"Eine Gruppe von acht Personen …",
+[
+"bezahlt 30 Euro pro Abend.",
+"bezahlt nichts.",
+"darf den Raum nicht benützen."
+],
+"b"
+],
+[
+"Nach der Feier soll man den Schlüssel …",
+[
+"mit nach Hause nehmen.",
+"in der Küche liegen lassen.",
+"in den Briefkasten werfen."
+],
+"c"
+],
+[
+"Ab 22 Uhr …",
+[
+"darf man keine Musik mehr hören.",
+"muss die Musik leise sein.",
+"muss man den Raum verlassen."
+],
+"b"
+]
+]
+},
+"H1": [
+[
+"Sie hören eine Nachricht auf dem Anrufbeantworter. Hallo Nina, hier ist Paul. Du, wegen Samstag: Ich kann leider nicht schon um drei kommen, weil ich bis vier arbeiten muss. Wir können uns aber um halb fünf treffen, direkt vor dem Kino. Die Karten habe ich schon gekauft, du brauchst also nichts zu besorgen. Bis dann!",
+[
+"Paul kann am Samstag nicht um drei Uhr kommen.",
+"R"
+],
+[
+"Wo möchte Paul Nina treffen?",
+[
+"Vor dem Kino.",
+"In seiner Firma.",
+"Bei ihr zu Hause."
+],
+"a"
+]
+],
+[
+"Sie hören eine Durchsage in einem Einkaufszentrum. Liebe Kundinnen und Kunden! Heute ist der Tag der Freundschaft, und wir haben eine Überraschung für Sie: Wenn Sie zu zweit in unser Eiscafé im ersten Stock kommen, bezahlen Sie nur einen Eisbecher, den zweiten bekommen Sie gratis. Die Aktion gilt nur heute bis 18 Uhr.",
+[
+"Die Aktion gilt die ganze Woche.",
+"F"
+],
+[
+"Was passiert, wenn man zu zweit ins Eiscafé kommt?",
+[
+"Man bekommt zwei Kaffee zum halben Preis.",
+"Man bekommt den zweiten Eisbecher gratis.",
+"Man bekommt einen Gutschein für das nächste Mal."
+],
+"b"
+]
+],
+[
+"Sie hören eine Information im Radio. Einsamkeit ist für viele Menschen ein Problem. Die Stadt Graz startet deshalb im Oktober das Projekt „Plaudern am Bankerl“: In fünf Parks stehen dann gelbe Bänke. Wer sich dort hinsetzt, zeigt: Ich habe Zeit für ein Gespräch. Am ersten Nachmittag gibt es im Stadtpark auch Kaffee und Kuchen.",
+[
+"Das Projekt beginnt im Oktober.",
+"R"
+],
+[
+"Was bedeutet es, wenn jemand auf einer gelben Bank sitzt?",
+[
+"Die Person wartet auf den Bus.",
+"Die Person möchte allein sein.",
+"Die Person hat Zeit für ein Gespräch."
+],
+"c"
+]
+],
+[
+"Sie hören eine Nachricht auf der Mailbox. Hallo Markus, hier spricht Claudia. Nächsten Freitag hat Ben Geburtstag, und wir wollen ihn überraschen. Alle treffen sich um 19 Uhr bei mir, Ben kommt erst um halb acht. Kannst du vielleicht einen Salat mitbringen? Um den Kuchen kümmert sich schon Sophie. Und bitte: kein Wort zu Ben!",
+[
+"Die Feier für Ben soll eine Überraschung sein.",
+"R"
+],
+[
+"Was soll Markus mitbringen?",
+[
+"Einen Kuchen.",
+"Einen Salat.",
+"Die Getränke."
+],
+"b"
+]
+],
+[
+"Sie hören eine Radiowerbung. Sie wollen endlich wieder einen Abend mit Freunden verbringen? Dann kommen Sie ins Spielecafé Würfel in Innsbruck! Über 300 Brettspiele warten auf Sie. Der Eintritt kostet vier Euro, am Montag ist er frei. Und wenn Sie ein Spiel nicht kennen, erklärt es Ihnen unser Team gern.",
+[
+"Die Gäste müssen alle Spielregeln allein lernen.",
+"F"
+],
+[
+"An welchem Tag bezahlt man keinen Eintritt?",
+[
+"Am Montag.",
+"Am Freitag.",
+"Am Sonntag."
+],
+"a"
+]
+]
+],
+"H2": {
+"intro": "Sie sind bei einem Infoabend eines Vereins und hören die Begrüßung der Leiterin. Sie hören den Text einmal.",
+"g": "f",
+"t": "Guten Abend und herzlich willkommen! Ich heiße Sabine Wallner und leite den Verein „Gemeinsam statt einsam“. Unseren Verein gibt es seit acht Jahren. Angefangen haben wir mit nur zwölf Personen, heute haben wir mehr als 400 Mitglieder. Unsere Idee ist einfach: Wir bringen Menschen zusammen, die nicht gern allein spazieren gehen, ins Theater gehen oder Karten spielen. Wenn Sie Mitglied werden möchten, führen wir zuerst ein persönliches Gespräch mit Ihnen. Dabei fragen wir, was Sie gern machen und wann Sie Zeit haben. Dann suchen wir eine passende Person für Sie. Das dauert meistens zwei bis drei Wochen. Die Mitgliedschaft kostet 24 Euro im Jahr, das erste halbe Jahr ist aber gratis. Außerdem laden wir jeden letzten Freitag im Monat alle Mitglieder zu einem gemeinsamen Abendessen ein. Und jetzt freue ich mich auf Ihre Fragen.",
+"it": [
+[
+"Den Verein gibt es seit …",
+[
+"acht Jahren.",
+"zwölf Jahren.",
+"vier Monaten."
+],
+"a"
+],
+[
+"Am Anfang hatte der Verein …",
+[
+"400 Mitglieder.",
+"zwölf Mitglieder.",
+"acht Mitglieder."
+],
+"b"
+],
+[
+"Wer Mitglied werden will, …",
+[
+"muss einen Brief schreiben.",
+"muss zuerst zu einem Abendessen kommen.",
+"hat zuerst ein persönliches Gespräch."
+],
+"c"
+],
+[
+"Eine passende Person findet der Verein meistens …",
+[
+"in zwei bis drei Wochen.",
+"noch am selben Tag.",
+"erst nach einem halben Jahr."
+],
+"a"
+],
+[
+"Im ersten halben Jahr …",
+[
+"kostet die Mitgliedschaft 24 Euro.",
+"ist die Mitgliedschaft gratis.",
+"gibt es kein Abendessen."
+],
+"b"
+]
+]
+},
+"H3": {
+"intro": "Sie hören ein Gespräch zwischen zwei Freunden, Julia und Lukas. Sie hören das Gespräch einmal.",
+"t": [
+"Julia: Hallo Lukas! Hast du gehört, dass Miriam nach Zürich zieht?",
+"Lukas: Ja, sie hat es mir gestern erzählt. Sie hat dort eine Stelle an einer Schule bekommen.",
+"Julia: Ich freue mich für sie, aber ich bin auch ein bisschen traurig. Wollen wir ein Abschiedsfest für sie machen?",
+"Lukas: Gute Idee! Am Samstag in zwei Wochen? Am Montag danach fährt sie schon.",
+"Julia: Samstag passt. Bei mir geht es aber leider nicht, meine Wohnung ist viel zu klein.",
+"Lukas: Dann feiern wir bei mir. Ich habe einen Garten, und wenn es regnet, gibt es noch die Garage.",
+"Julia: Super. Und das Geschenk? Ich habe an eine Kaffeemaschine gedacht.",
+"Lukas: Eine Kaffeemaschine hat sie schon. Wie wäre es mit einem Fotobuch? Alle schicken uns ein paar Bilder und schreiben einen Satz dazu.",
+"Julia: Das ist schön, das machen wir. Ich kann das Buch gestalten, wenn du die Leute einlädst.",
+"Lukas: Abgemacht. Soll Miriam vorher davon wissen?",
+"Julia: Vom Fest schon, sonst plant sie an dem Abend vielleicht etwas anderes. Aber das Fotobuch bleibt geheim."
+],
+"it": [
+[
+"Miriam zieht nach Zürich, weil sie dort Arbeit gefunden hat.",
+"R"
+],
+[
+"Das Fest soll erst nach Miriams Abreise stattfinden.",
+"F"
+],
+[
+"Julia findet ihre Wohnung zu klein für das Fest.",
+"R"
+],
+[
+"Gefeiert wird bei Lukas.",
+"R"
+],
+[
+"Die beiden schenken Miriam eine Kaffeemaschine.",
+"F"
+],
+[
+"Julia will das Fotobuch gestalten.",
+"R"
+],
+[
+"Miriam soll von dem Fest nichts wissen.",
+"F"
+]
+]
+},
+"H4": {
+"intro": "Der Moderator der Radiosendung „Unter uns“ diskutiert mit Frau Aigner, einer Psychologin, und Herrn Baumann, einem Busfahrer, über das Thema „Wie viele Freunde braucht der Mensch?“.",
+"who": [
+"Moderator",
+"Frau Aigner",
+"Herr Baumann"
+],
+"t": [
+"Moderator: Willkommen bei „Unter uns“. Unser Thema heute: Wie viele Freunde braucht der Mensch? Bei mir sind Frau Aigner, Psychologin aus Salzburg, und Herr Baumann, der seit 20 Jahren als Busfahrer arbeitet. Herr Baumann, haben Sie viele Freunde?",
+"Herr Baumann: Nein. Ich kenne eine Menge Leute, aber wirklich gute Freunde habe ich nur zwei. Die kenne ich seit meiner Lehre, und das reicht mir völlig.",
+"Frau Aigner: Und das ist ganz normal. Es kommt nicht darauf an, wie viele Freunde man hat, sondern wie gut die Freundschaften sind. Ein Mensch, dem man alles sagen kann, ist mehr wert als hundert Bekannte.",
+"Moderator: Das habe ich selbst erlebt. Als ich vor fünf Jahren nach Wien gezogen bin, war ich fast ein Jahr lang sehr allein, obwohl ich jeden Tag viele Menschen getroffen habe.",
+"Herr Baumann: Bei mir ist das Problem die Zeit. Ich arbeite im Schichtdienst, oft auch am Wochenende, und deshalb sehe ich meine beiden Freunde nur selten.",
+"Frau Aigner: Da hilft ein fester Termin. Machen Sie zum Beispiel aus, dass Sie sich jeden ersten Dienstag im Monat treffen. Was im Kalender steht, findet meistens auch statt.",
+"Herr Baumann: Das könnten wir probieren. Mit einem der beiden hatte ich übrigens voriges Jahr einen großen Streit. Es ging um Geld, das ich ihm geliehen hatte. Drei Monate lang haben wir nicht miteinander geredet.",
+"Frau Aigner: Streit gibt es in jeder Freundschaft. Wichtig ist, dass man danach wieder das Gespräch sucht und nicht wartet, bis der andere den ersten Schritt macht.",
+"Moderator: Und wie ist die Geschichte ausgegangen?",
+"Herr Baumann: Gut. Er hat mir das Geld zurückgegeben, und wir haben bei einem Bier über alles gesprochen.",
+"Moderator: Schön! Ich werde heute nach der Sendung gleich einen alten Freund anrufen, bei dem ich mich viel zu lange nicht gemeldet habe. Vielen Dank für das Gespräch!"
+],
+"it": [
+[
+"Er hat nur zwei wirklich gute Freunde.",
+"c"
+],
+[
+"Sie sagt, dass die Zahl der Freunde nicht wichtig ist.",
+"b"
+],
+[
+"Er war nach einem Umzug lange allein.",
+"a"
+],
+[
+"Er sieht seine Freunde wegen der Arbeit nur selten.",
+"c"
+],
+[
+"Sie rät, feste Termine für Treffen auszumachen.",
+"b"
+],
+[
+"Er hat mit einem Freund wegen Geld gestritten.",
+"c"
+],
+[
+"Sie meint, dass man nach einem Streit nicht auf den anderen warten soll.",
+"b"
+],
+[
+"Er will noch heute einen alten Freund anrufen.",
+"a"
+]
+]
+},
+"S1": {
+"task": "Eine Freundin / Ein Freund ist in eine andere Stadt gezogen und schreibt Ihnen, dass sie / er dort noch niemanden kennt.",
+"points": [
+"Beschreiben Sie: Wie haben Sie selbst neue Freunde kennengelernt?",
+"Begründen Sie: Welchen Tipp geben Sie und warum?",
+"Machen Sie einen Vorschlag für einen Besuch."
+],
+"model": "Liebe Eva,\ndanke für deine Nachricht! Ich kann dich gut verstehen, weil ich am Anfang hier auch niemanden gekannt habe. Meine ersten Freunde habe ich in einem Deutschkurs kennengelernt. Nach dem Unterricht sind wir oft gemeinsam Kaffee trinken gegangen. Mein Tipp: Such dir einen Verein oder einen Sportkurs, denn dort triffst du jede Woche dieselben Leute. Hast du Lust, dass ich dich im nächsten Monat besuche? Dann können wir zusammen die Stadt anschauen.\nLiebe Grüße\nJahid"
+},
+"S2": {
+"task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Braucht man einen besten Freund?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+"post": {
+"who": "Stefan",
+"when": "04.10. · 21:05 Uhr",
+"text": "Einen besten Freund braucht niemand. Ich habe meine Familie und ein paar Kollegen, das genügt. Freundschaften kosten nur Zeit und machen oft Ärger."
+},
+"model": "Hallo Stefan,\nich verstehe, dass dir deine Familie sehr wichtig ist, aber ich bin nicht deiner Meinung. Meiner Meinung nach braucht man auch Freunde, weil man ihnen manchmal Dinge erzählen kann, die man der Familie nicht sagen möchte. Zum Beispiel hatte ich letztes Jahr Probleme in der Arbeit, und mein bester Freund hat mir lange zugehört. Das hat mir sehr geholfen. Deshalb finde ich, dass sich die Zeit für eine Freundschaft auf jeden Fall lohnt.\nViele Grüße\nJahid"
+},
+"S3": {
+"task": "Sie sind Mitglied im Verein „Gemeinsam statt einsam“. Die Leiterin, Frau Wallner, hat Sie für Freitag zum Abendessen eingeladen. Sie können aber nicht kommen.",
+"points": [
+"Entschuldigen Sie sich und nennen Sie den Grund.",
+"Fragen Sie nach dem nächsten Termin."
+],
+"model": "Sehr geehrte Frau Wallner,\nvielen Dank für die Einladung. Leider kann ich am Freitag nicht kommen, weil ich länger arbeiten muss. Es tut mir sehr leid. Könnten Sie mir bitte sagen, wann das nächste Abendessen stattfindet?\nMit freundlichen Grüßen\nJahid Hasan"
+}
+}

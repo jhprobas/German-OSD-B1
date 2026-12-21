@@ -121,3 +121,4 @@
 - 2026-12-19: new practice set 25 „Auto und Werkstatt“
 - 2026-12-20: new practice set 26 „Hotel und Urlaub“
 - 2026-12-20: layout: larger tap targets for empty-chart links (Fortschritt) and switches (Einstellungen)
+- 2026-12-21: new practice set 27 „Freundschaft“
