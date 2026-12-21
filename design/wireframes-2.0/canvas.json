@@ -352,6 +352,41 @@
    "w": 390,
    "h": 844,
    "title": "Einstufung"
+  },
+  "Heute-v2-MF.dc.html": {
+   "x": 0,
+   "y": 18176,
+   "w": 390,
+   "h": 844,
+   "title": "Heute v2"
+  },
+  "Lesen-Abgabe-MF.dc.html": {
+   "x": 470,
+   "y": 18176,
+   "w": 390,
+   "h": 844,
+   "title": "Lesen, Prüfungsmodus"
+  },
+  "Lesen-Ergebnis-MF.dc.html": {
+   "x": 940,
+   "y": 18176,
+   "w": 390,
+   "h": 844,
+   "title": "Lesen, Ergebnis mit Auswertung"
+  },
+  "Lernpfad-Hoeren-MF.dc.html": {
+   "x": 1410,
+   "y": 18176,
+   "w": 390,
+   "h": 844,
+   "title": "Lernpfad Hören"
+  },
+  "Erinnerung-MF.dc.html": {
+   "x": 1880,
+   "y": 18176,
+   "w": 390,
+   "h": 844,
+   "title": "Tägliche Erinnerung"
   }
  },
  "order": [
@@ -403,7 +438,12 @@
   "Pruefungen-Desktop-MF.dc.html",
   "Bibliothek-Desktop-MF.dc.html",
   "Profil-Desktop-MF.dc.html",
-  "Einstufung-MF.dc.html"
+  "Einstufung-MF.dc.html",
+  "Heute-v2-MF.dc.html",
+  "Lesen-Abgabe-MF.dc.html",
+  "Lesen-Ergebnis-MF.dc.html",
+  "Lernpfad-Hoeren-MF.dc.html",
+  "Erinnerung-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -601,6 +641,20 @@
    "text": "Mid-fidelity notes\n\n• Desktop keeps the phone order and adds width, not new ideas: the sidebar replaces the tab bar, lists become two columns (Prüfungen) or a grid of tools (Bibliothek).\n\n• Generalprobe is the only dark band, so the one big exam action stands out (Von Restorff).\n\n• Profil rows are whole-row targets, 68 px high (Fitts); Einstufung sits next to the exam date, where learners plan.\n\n• Einstufung: one word per screen, an honest \"Ich weiß es nicht\" instead of guessing, result shows A1, A2, B1 and verbs apart so the learner sees where the gap is.",
    "w": 380,
    "size": "m"
+  },
+  "row14": {
+   "x": 0,
+   "y": 17876,
+   "text": "After the first learner test: Heute v2, exam mode, result review, paths for all modules, reminder",
+   "kind": "title1",
+   "maxW": 4950
+  },
+  "ux14": {
+   "x": 2400,
+   "y": 18176,
+   "text": "Notes from the friend test (21 Dec)\n\n• Heute: one ready task with its time, greeting by name plus yesterday, streak with a free rest day, honest readiness: % only where the app can score (Lesen, Hören), \"geübt x von y\" for Schreiben and Sprechen.\n\n• Exam mode is the default: answers stay open to change, nothing is marked until you hand in. Pills show answered (dark) or open (outline), never right/wrong.\n\n• The result opens with a short win line, the score against 60 %, one strong point, one thing to practise and the next step, then every question with your answer, the right answer and the text line that proves it.\n\n• Lernpfad has the same four stages for every module and a yellow \"next milestone\" card, so the next step always feels close. No \"bald\" anywhere.\n\n• Reminder: a daily calendar event, because a web app cannot ring reliably on its own. Turning it off is deleting the event.",
+   "kind": "note",
+   "maxW": 560
   }
  },
  "designSystems": []
