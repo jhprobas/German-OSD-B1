@@ -387,6 +387,48 @@
    "w": 390,
    "h": 844,
    "title": "Tägliche Erinnerung"
+  },
+  "Heute-v3-Desktop-MF.dc.html": {
+   "x": 0,
+   "y": 19476,
+   "w": 1440,
+   "h": 900,
+   "title": "Heute v3, Desktop"
+  },
+  "Woerter-Willkommen-MF.dc.html": {
+   "x": 1520,
+   "y": 19476,
+   "w": 390,
+   "h": 844,
+   "title": "Willkommen, 10 Wörter"
+  },
+  "Woerter-Detail-MF.dc.html": {
+   "x": 1990,
+   "y": 19476,
+   "w": 390,
+   "h": 844,
+   "title": "Wort-Details"
+  },
+  "Woerter-Test-MF.dc.html": {
+   "x": 2460,
+   "y": 19476,
+   "w": 390,
+   "h": 844,
+   "title": "Wörter-Test"
+  },
+  "Modul-Lesen-Desktop-MF.dc.html": {
+   "x": 2930,
+   "y": 19476,
+   "w": 1440,
+   "h": 900,
+   "title": "Modul Lesen, Desktop"
+  },
+  "Hilfe-MF.dc.html": {
+   "x": 4450,
+   "y": 19476,
+   "w": 390,
+   "h": 844,
+   "title": "Hilfe"
   }
  },
  "order": [
@@ -443,7 +485,13 @@
   "Lesen-Abgabe-MF.dc.html",
   "Lesen-Ergebnis-MF.dc.html",
   "Lernpfad-Hoeren-MF.dc.html",
-  "Erinnerung-MF.dc.html"
+  "Erinnerung-MF.dc.html",
+  "Heute-v3-Desktop-MF.dc.html",
+  "Woerter-Willkommen-MF.dc.html",
+  "Woerter-Detail-MF.dc.html",
+  "Woerter-Test-MF.dc.html",
+  "Modul-Lesen-Desktop-MF.dc.html",
+  "Hilfe-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -653,6 +701,20 @@
    "x": 2400,
    "y": 18176,
    "text": "Notes from the friend test (21 Dec)\n\n• Heute: one ready task with its time, greeting by name plus yesterday, streak with a free rest day, honest readiness: % only where the app can score (Lesen, Hören), \"geübt x von y\" for Schreiben and Sprechen.\n\n• Exam mode is the default: answers stay open to change, nothing is marked until you hand in. Pills show answered (dark) or open (outline), never right/wrong.\n\n• The result opens with a short win line, the score against 60 %, one strong point, one thing to practise and the next step, then every question with your answer, the right answer and the text line that proves it.\n\n• Lernpfad has the same four stages for every module and a yellow \"next milestone\" card, so the next step always feels close. No \"bald\" anywhere.\n\n• Reminder: a daily calendar event, because a web app cannot ring reliably on its own. Turning it off is deleting the event.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row15": {
+   "x": 0,
+   "y": 19176,
+   "text": "Every Teil open, plan for today, 10 Wörter, module pages, Hilfe",
+   "kind": "title1",
+   "maxW": 5200
+  },
+  "ux15": {
+   "x": 4920,
+   "y": 19476,
+   "text": "Ideas taken from Viobean and Zertifly, in our own look\n\n• From Viobean: \"Dein Plan für heute\" with steps and one Start button; the exam-format grid (module × Teil) as the way into any Teil. Ours uses ink, highlighter yellow and dashed outlines instead of pastel module colours, and shows the score on the tile.\n\n• From Zertifly: the daily 10-word flow (card, details, short test) and module pages with Teil tabs and exercise cards. Ours: no illustrations, big serif set numbers, a yellow strategy strip per Teil.\n\n• Every Teil is open. The Lernpfad keeps a recommended order but locks nothing. A \"Plus\" lock badge exists for later premium content and is off today.\n\n• Hilfe: a floating help panel. No AI server: it answers app questions with links and looks words up in the app dictionary. Honest about that.",
    "kind": "note",
    "maxW": 560
   }
