@@ -75,3 +75,8 @@ Phases
 - 2026-12-19: Canvas row 13: desktop Prüfungen, Bibliothek, Profil + Einstufung board. App: Einstufung (15 questions) added to v2 (/einstufung/, entry from onboarding + Profil).
 - 2026-12-19: 2.0 dark-mode contrast fix + dark axe tests on 7 screens; Supabase client lazy-loaded (first load ~253 to 190 KB gz). 100 e2e tests pass.
 - 2026-12-19: Fehlerheft now also collects missed Konjugation forms (store kmiss, synced; rebuilt from verb + pronoun). Schreiben has no item-level answers, so not included. 102 e2e tests pass.
+
+## 2026-12-21 · Plan after first learner test (friend's 13 notes) — proposed, design before build
+Phase 1 fixes: (13) page crash after an answer, likely Chrome page translation breaking React; make app survive translation + mark German exam text translate="no". (11) remove "bald"/"Version 1.2.1" copy; build Lernpfad units for Hören, Schreiben, Sprechen. (12) exam mode by default: answer all, submit, then result on top + review list (question, your answer, right answer, short why); optional "Lösung sofort zeigen" toggle for practice.
+Phase 2 design (canvas first): Heute with one ready daily task + time, greeting by name + yesterday, streak copy "Heute anfangen", 1 rest day/week, days-to-exam + per-module readiness (Lesen/Hören from scores, Schreiben/Sprechen as "geübt x/y"), milestone in Dein Weg, short "Teil geschafft" moment, actionable result feedback (strong/weak/next step).
+Later: daily reminder via calendar file now, real push notifications later.
