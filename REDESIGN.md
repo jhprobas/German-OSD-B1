@@ -96,3 +96,8 @@ Later: daily reminder via calendar file now, real push notifications later.
 - Bibliothek > Konjugation > tab "Zeitformen" (/bibliothek/konjugation/#zeitformen, src/views/Zeitformen.tsx): one line per verb on phones (tap opens audio + example), table on desktop, switch ich / er/sie/es, filters, 8 short rules incl. the Austrian "ich bin gesessen". Yellow = irregular or "sein".
 - Quizzes /ueben/konjugation/haben-sein, partizip, praeteritum. Misses use kmiss keys K#<verb>#<quiz id> and show in the Fehlerheft.
 - 134 e2e tests pass.
+
+### 2026-12-22 evening · Plan to final UI
+- Order: UX test (live app, canvas for layout) -> fix problems in app and wireframes -> visual direction for Heute (2-3 options) -> design system -> final screens in Figma -> update the app.
+- Wireframes: links of all current boards now lead to current screens; Lernpfad boards no longer show locks. Still missing on the canvas: phone versions of Heute v3 (daily plan, format grid) and of the module page, plus Fehlerheft and Redemittel.
+- Daily job: set 28 again reached only 1.x on 22 Dec; synced to 2.0 by hand (28 sets). So placement.json was not the only cause. Proposed fix, waiting for JH's yes: a GitHub Action in the 2.0 repo that runs scripts/sync-from-v1.sh once or twice a day.
