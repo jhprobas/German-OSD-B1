@@ -450,6 +450,41 @@
    "w": 390,
    "h": 844,
    "title": "Quiz: haben oder sein?"
+  },
+  "Redemittel-MF.dc.html": {
+   "x": 0,
+   "y": 22076,
+   "w": 390,
+   "h": 844,
+   "title": "Redemittel, Handy"
+  },
+  "Redemittel-Desktop-MF.dc.html": {
+   "x": 470,
+   "y": 22076,
+   "w": 1440,
+   "h": 900,
+   "title": "Redemittel, Desktop"
+  },
+  "Wendungen-MF.dc.html": {
+   "x": 1990,
+   "y": 22076,
+   "w": 390,
+   "h": 844,
+   "title": "Wendungen, Handy"
+  },
+  "Wendungen-Thema-MF.dc.html": {
+   "x": 2460,
+   "y": 22076,
+   "w": 390,
+   "h": 844,
+   "title": "Wendungen: ein Thema"
+  },
+  "Redemittel-Quiz-MF.dc.html": {
+   "x": 2930,
+   "y": 22076,
+   "w": 390,
+   "h": 844,
+   "title": "Quiz: Welcher Satz passt?"
   }
  },
  "order": [
@@ -515,7 +550,12 @@
   "Hilfe-MF.dc.html",
   "Zeitformen-MF.dc.html",
   "Zeitformen-Desktop-MF.dc.html",
-  "Zeitformen-Quiz-MF.dc.html"
+  "Zeitformen-Quiz-MF.dc.html",
+  "Redemittel-MF.dc.html",
+  "Redemittel-Desktop-MF.dc.html",
+  "Wendungen-MF.dc.html",
+  "Wendungen-Thema-MF.dc.html",
+  "Redemittel-Quiz-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -753,6 +793,20 @@
    "x": 2460,
    "y": 20776,
    "text": "Zeitformen\n\n• All 71 verbs, not only 30. The three forms are visible in one line on a phone; a tap opens them with audio and an example sentence.\n\n• Yellow marks what must be learned: irregular forms and \"sein\". Regular forms stay plain.\n\n• Switch between ich and er/sie/es.\n\n• Three quizzes: haben oder sein, Partizip II, Präteritum. Mistakes go to the Fehlerheft.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row17": {
+   "x": 0,
+   "y": 21776,
+   "text": "Redemittel und Wendungen",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux17": {
+   "x": 3400,
+   "y": 22076,
+   "text": "Redemittel und Wendungen\n\n• Redemittel are sorted by exam part, then by situation: what do I want to say now?\n\n• \"du\" and \"Sie\" labels help you choose the right tone.\n\n• Wendungen: 12 exam topics instead of one long list, with search in German and English.\n\n• Every line has audio. Both lists have a 10-question quiz.",
    "kind": "note",
    "maxW": 560
   }

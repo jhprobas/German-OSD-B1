@@ -89,7 +89,7 @@ Later: daily reminder via calendar file now, real push notifications later.
 **2026-12-21/22 log:** Vercel relinked to the right repo; word tip always fits on screen; back button on Strategie cards from card 2; row 15 features (above).
 **2026-12-22 fix:** the 7:55 job had not updated 2.0 (sets 25-27 missing). Cause: src/content/placement.json was not in the repo until 21 Dec, so the type check failed in every fresh clone. Sets 25-27 synced by hand; the job's steps (npm ci, sync script, build) now pass in a fresh clone.
 **Waiting on JH:** Supabase Site URL + Redirect URL, then a sign-in test; GitHub secrets AZURE_SPEECH_KEY and AZURE_SPEECH_REGION for Sprechen recording; tag v1.2.1.
-**Known gaps:** Redemittel and Wendungen in the Bibliothek still point to 1.2.1; Hilfe is not an AI tutor; no push notifications.
+**Known gaps:** Hilfe is not an AI tutor; no push notifications.
 
 ### Zeitformen (Präsens, Präteritum, Perfekt) — BUILT 2026-12-22, canvas row 16
 - Data and rules: src/lib/zeiten.ts (71 verbs: Präteritum, Partizip II, haben/sein, one Perfekt sentence DE + EN each). verkaufen, leben, bringen added to konj.ts.
@@ -99,5 +99,6 @@ Later: daily reminder via calendar file now, real push notifications later.
 
 ### 2026-12-22 evening · Plan to final UI
 - Order: UX test (live app, canvas for layout) -> fix problems in app and wireframes -> visual direction for Heute (2-3 options) -> design system -> final screens in Figma -> update the app.
+- 22 Dec: 2.0 **Redemittel** (`/bibliothek/redemittel/`: 115 sentences, tabs Sprechen 1-3, Schreiben, Lesen 4, grouped by situation, du/Sie label) and **Wendungen** (`/bibliothek/wendungen/`: 180 expressions in 12 topics, search DE/EN). Audio per line, 10-question quizzes `/ueben/redemittel/<tab>/` and `/ueben/wendungen/<topic>/`, scores under `R-<tab>` / `W-<topic>`. All texts are newly written in `src/lib/phrases.ts` (v2 repo), NOT synced from 1.x. The old 743-item list was left out on purpose: broken words, wrong translations, and labels that look like a textbook ("Ergänzung zu Kapitel 2"). Quiz never uses overlapping situations as wrong answers (`NEAR`). Quiz mistakes do not go to the Fehlerheft yet. Canvas row 17. 138 tests pass.
 - Wireframes: links of all current boards now lead to current screens; Lernpfad boards no longer show locks. Still missing on the canvas: phone versions of Heute v3 (daily plan, format grid) and of the module page, plus Fehlerheft and Redemittel.
 - Daily job: set 28 again reached only 1.x on 22 Dec; synced to 2.0 by hand (28 sets). So placement.json was not the only cause. Proposed fix, waiting for JH's yes: a GitHub Action in the 2.0 repo that runs scripts/sync-from-v1.sh once or twice a day.
