@@ -1,0 +1,582 @@
+{
+ "name": "Arzt und Apotheke",
+ "L1": {
+  "head": "Lenas Blog · Endlich wieder gesund",
+  "sub": "Montag, 12. Oktober",
+  "body": [
+   "Letzte Woche hat mich eine ordentliche Grippe erwischt. Am Dienstag bin ich mit Husten, Halsschmerzen und Fieber aufgewacht. Ich habe sofort in der Praxis von Dr. Hofer angerufen, aber die Assistentin hat gesagt, dass erst am Donnerstag ein Termin frei ist.",
+   "So lange wollte ich nicht warten. Deshalb bin ich in die Ordination von Dr. Winkler gegangen, bei der man keinen Termin braucht. Dort habe ich zwei Stunden im Wartezimmer gesessen. Die Ärztin hat mich gründlich untersucht und mir ein Rezept für Tabletten gegeben. Außerdem hat sie mich für eine Woche krankgeschrieben.",
+   "Danach bin ich zur Apotheke an der Ecke gegangen. Der Apotheker hat mir erklärt, dass ich die Tabletten dreimal am Tag nach dem Essen nehmen soll. Für den Husten habe ich noch einen Tee gekauft. Die Tabletten waren mit Rezept billig, den Tee musste ich aber selbst bezahlen.",
+   "Heute geht es mir schon viel besser. Das Fieber ist weg, und morgen will ich wieder arbeiten gehen. Mein Tipp an euch: Bleibt bei einer Grippe zu Hause und trinkt viel! Eure Lena"
+  ],
+  "ex": [
+   "Lena war letzte Woche krank.",
+   "R"
+  ],
+  "it": [
+   [
+    "Lena ist am Dienstag mit Fieber aufgewacht.",
+    "R"
+   ],
+   [
+    "Bei Dr. Hofer hat Lena sofort einen Termin bekommen.",
+    "F"
+   ],
+   [
+    "Dr. Winkler hat Lena für eine Woche krankgeschrieben.",
+    "R"
+   ],
+   [
+    "Der Apotheker hat gesagt, Lena soll die Tabletten vor dem Essen nehmen.",
+    "F"
+   ],
+   [
+    "Den Tee hat Lena in der Apotheke gratis bekommen.",
+    "F"
+   ],
+   [
+    "Lena will morgen wieder arbeiten.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Wann zum Arzt, wann in die Apotheke?",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Nicht jede Erkältung muss vom Arzt behandelt werden. Bei leichten Beschwerden wie Schnupfen kann man zuerst in die Apotheke gehen. Dort beraten die Apothekerinnen und Apotheker kostenlos und empfehlen passende Medikamente.",
+     "Zum Arzt sollte man gehen, wenn das Fieber länger als drei Tage dauert oder wenn man starke Schmerzen hat. Wer am Wochenende plötzlich krank wird, kann den ärztlichen Notdienst anrufen. Wer abends oder am Sonntag Medikamente braucht, findet an jeder Apothekentür einen Zettel, welche Apotheke Nachtdienst hat.",
+     "Wichtig ist auch die e-card: Ohne sie muss man die Behandlung in der Praxis oft zuerst selbst bezahlen. Man sollte die Karte deshalb immer in der Geldbörse haben."
+    ]
+   },
+   {
+    "head": "Der Besuch beim Hausarzt in der Schweiz",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In der Schweiz hat fast jede Familie einen Hausarzt oder eine Hausärztin. Man ruft in der Praxis an und vereinbart einen Termin, und oft muss man dafür einige Tage warten. Wer plötzlich krank wird, kann in vielen Städten in eine Notfallpraxis gehen. Sie ist auch abends und am Wochenende geöffnet.",
+     "Wer einen Termin nicht einhalten kann, muss ihn mindestens 24 Stunden vorher absagen. Sonst verlangen viele Praxen etwa 50 Franken, denn der Termin kann dann nicht mehr an einen anderen Patienten vergeben werden.",
+     "Praktisch ist, dass viele Praxen eine Erinnerung per SMS schicken. Beim ersten Besuch sollte man die Versicherungskarte und eine Liste der eigenen Medikamente mitbringen. Dann kann die Ärztin schneller helfen."
+    ]
+   }
+  ],
+  "ex": [
+   "Eine Apotheke ist ein Geschäft, …",
+   [
+    "wo man Medikamente bekommt.",
+    "wo man Brot kauft.",
+    "wo man Schuhe repariert."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Die Beratung in der Apotheke …",
+    [
+     "ist nur mit Rezept möglich.",
+     "kostet nichts.",
+     "dauert immer eine Stunde."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Zum Arzt soll man gehen, wenn …",
+    [
+     "man Schnupfen hat.",
+     "man einen Zettel an der Apotheke sieht.",
+     "das Fieber länger als drei Tage dauert."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Ohne e-card muss man die Behandlung oft …",
+    [
+     "zuerst selbst bezahlen.",
+     "gar nicht bezahlen.",
+     "im Spital machen lassen."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Beim Hausarzt in der Schweiz …",
+    [
+     "braucht man keinen Termin.",
+     "vereinbart man einen Termin.",
+     "muss man zuerst ins Spital."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Eine Notfallpraxis …",
+    [
+     "ist auch abends und am Wochenende offen.",
+     "arbeitet nur mit Terminen.",
+     "gibt es nur auf dem Land."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Wenn man einen Termin nicht rechtzeitig absagt, …",
+    [
+     "bekommt man ein Geschenk.",
+     "bekommt man ein Rezept.",
+     "muss man oft 50 Franken bezahlen."
+    ],
+    "c",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Probleme mit der Gesundheit oder möchten etwas für ihre Gesundheit tun. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Sommer hat Schnupfen und möchte sich beraten lassen, welches Medikament gut ist.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Apotheke Sonnenschein",
+    "Beratung und Medikamente bei Erkältung, Allergie und Kopfschmerzen. Montag bis Freitag 8 bis 18 Uhr, Samstag bis 12 Uhr."
+   ],
+   [
+    "b",
+    "Zahnarztpraxis Dr. Brandl",
+    "Kontrolle, Zahnreinigung und Notfalltermine. Bei Schmerzen kommen Sie sofort dran, ohne Wartezeit."
+   ],
+   [
+    "c",
+    "Augenoptik Klarblick",
+    "Sehtest kostenlos. Brillen und Kontaktlinsen in allen Preisen, auch für Kinder."
+   ],
+   [
+    "d",
+    "Physiotherapie Bewegung",
+    "Hilfe nach Unfall oder Operation: Übungen für Rücken und Knie, Termine auch abends."
+   ],
+   [
+    "e",
+    "Ärztlicher Notdienst",
+    "Am Wochenende und an Feiertagen für Sie da, wenn Ihre Hausärztin geschlossen hat. Bitte rufen Sie vorher an."
+   ],
+   [
+    "f",
+    "Erste-Hilfe-Kurs Rotes Kreuz",
+    "Lernen Sie, im Notfall richtig zu helfen. Kurs an einem Samstag, acht Stunden, 60 Euro."
+   ],
+   [
+    "g",
+    "Yogastudio Atem",
+    "Entspannung für Körper und Kopf: Anfängerkurse montags und mittwochs um 18 Uhr."
+   ],
+   [
+    "h",
+    "Hautarzt Dr. Steiner",
+    "Untersuchung bei Allergien, Ausschlag und Sonnenbrand. Termine nur nach Voranmeldung."
+   ],
+   [
+    "i",
+    "Ernährungsberatung Gesund und Gut",
+    "Ein persönlicher Plan für gesundes Essen und zum Abnehmen. Das Erstgespräch ist gratis."
+   ],
+   [
+    "j",
+    "Krankentransport Rettung Plus",
+    "Wir bringen Sie sicher zum Arzt oder ins Krankenhaus, auch im Rollstuhl. Bitte einen Tag vorher anrufen."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Bauer hat seit gestern starke Zahnschmerzen und braucht schnell Hilfe.",
+    "b"
+   ],
+   [
+    "Herr Moser ist am Sonntag krank geworden, und seine Hausärztin hat geschlossen.",
+    "e"
+   ],
+   [
+    "Frau Pichler hatte eine Knieoperation und braucht Übungen, um wieder gut zu gehen.",
+    "d"
+   ],
+   [
+    "Herr Wagner sitzt im Rollstuhl und muss morgen ins Krankenhaus.",
+    "j"
+   ],
+   [
+    "Frau Huber sucht eine Kinderärztin, die ihr Baby impft.",
+    "0"
+   ],
+   [
+    "Familie Aksoy möchte lernen, wie man bei einem Unfall richtig hilft.",
+    "f"
+   ],
+   [
+    "Herr Kovač sieht seit Kurzem schlecht und möchte seine Augen untersuchen lassen.",
+    "c"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Soll man bei Beschwerden schnell zum Arzt gehen?“. Meint die Person, dass man schnell zum Arzt gehen soll?",
+  "ex": [
+   "Martin, 35, Wels",
+   "Ich war lange nicht beim Arzt, weil ich nie Zeit hatte. Dann hatte ich wochenlang Schmerzen im Rücken. Heute weiß ich: Wer wartet, macht alles nur schlimmer.",
+   "J"
+  ],
+  "it": [
+   [
+    "Rudolf, 67, Linz",
+    "Bei Schnupfen und Halsweh bleibe ich im Bett und trinke Tee. Ärzte haben ohnehin genug zu tun, und gegen eine Erkältung hilft sowieso kein Rezept.",
+    "N"
+   ],
+   [
+    "Selin, 26, Bern",
+    "Wenn ich Fieber habe, rufe ich sofort meine Hausärztin an. Mir ist es lieber, dass mich eine Fachfrau untersucht, als dass ich im Internet nach meinen Beschwerden suche.",
+    "J"
+   ],
+   [
+    "Anja, 41, Graz",
+    "Mein Vater hatte jahrelang Husten und hat immer gesagt, das geht von selbst weg. Am Ende war es etwas Ernstes. Ich gehe jetzt lieber einmal zu oft zum Arzt als einmal zu wenig.",
+    "J"
+   ],
+   [
+    "Florian, 44, St. Pölten",
+    "Im Wartezimmer sitzen oft Leute mit einer leichten Erkältung. Das ist unnötig, denn dafür reicht ein Besuch in der Apotheke. Zum Arzt gehe ich nur, wenn ich nicht mehr weiß, was ich tun soll.",
+    "N"
+   ],
+   [
+    "Dominik, 23, Klagenfurt",
+    "Ich bin kaum krank, und wenn doch, hilft mir eine Woche Ruhe. Zum Arzt gehe ich nur, wenn ich mir etwas gebrochen habe. Alles andere heilt von allein, und das wird auch so bleiben.",
+    "N"
+   ],
+   [
+    "Carina, 37, Chur",
+    "Bei meinen Kindern warte ich nie lange: Wenn sie hohes Fieber haben, fahre ich sofort zur Ärztin. Kleine Kinder können nicht sagen, wo es wehtut. Lieber einmal zu früh als zu spät.",
+    "J"
+   ],
+   [
+    "Monika, 52, Salzburg",
+    "Früher war ich bei jeder Kleinigkeit in der Praxis. Heute probiere ich zuerst Hausmittel, zum Beispiel Zwiebelsaft gegen Husten. Meistens geht es nach ein paar Tagen von selbst vorbei, und zum Arzt gehe ich nur bei starken Beschwerden.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten bei einer neuen Ärztin einen Termin machen und lesen die Informationen der Praxis. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Informationen für Patientinnen und Patienten",
+  "sub": "Gemeinschaftspraxis Dr. Berger und Dr. Kern, Salzburg",
+  "body": [
+   "Termine: Bitte vereinbaren Sie Ihren Termin telefonisch oder online. Wenn Sie nicht kommen können, sagen Sie den Termin bitte bis zum Vortag um 12 Uhr ab.",
+   "e-card: Bringen Sie bei jedem Besuch Ihre e-card mit. Wenn Sie die Karte vergessen haben, bitten wir Sie, die Behandlung zuerst selbst zu bezahlen.",
+   "Wartezeit: Wenn Sie länger als 30 Minuten warten, fragen Sie bitte an der Anmeldung nach. Kinder und Notfälle kommen manchmal früher dran.",
+   "Rezepte: Folgerezepte für Dauermedikamente bestellen Sie bitte per Telefon oder E-Mail. Sie sind am nächsten Tag ab 14 Uhr abholbereit.",
+   "Ordinationszeiten: Montag bis Donnerstag von 8 bis 12 und von 15 bis 18 Uhr, am Freitag nur bis 12 Uhr.",
+   "Handy: Bitte schalten Sie im Wartezimmer Ihr Handy auf lautlos."
+  ],
+  "it": [
+   [
+    "Einen Termin kann man …",
+    [
+     "nur persönlich vereinbaren.",
+     "telefonisch oder online vereinbaren.",
+     "nur per E-Mail vereinbaren."
+    ],
+    "b"
+   ],
+   [
+    "Wer die e-card vergessen hat, …",
+    [
+     "bekommt keine Behandlung.",
+     "muss die Behandlung nie bezahlen.",
+     "soll zuerst selbst bezahlen."
+    ],
+    "c"
+   ],
+   [
+    "Ein bestelltes Folgerezept kann man …",
+    [
+     "am nächsten Tag ab 14 Uhr abholen.",
+     "sofort mitnehmen.",
+     "nur im Internet ausdrucken."
+    ],
+    "a"
+   ],
+   [
+    "Wer länger als 30 Minuten wartet, soll …",
+    [
+     "nach Hause gehen.",
+     "einen neuen Termin machen.",
+     "an der Anmeldung nachfragen."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Frau Berger, hier ist die Praxis Dr. Kern. Ihr Termin morgen um zehn Uhr muss leider verschoben werden, weil die Ärztin zu einem Notfall gerufen wurde. Wir können Ihnen den Donnerstag um 15 Uhr anbieten. Bitte rufen Sie uns bis heute 17 Uhr zurück.",
+   [
+    "Der Termin findet wie geplant morgen statt.",
+    "F"
+   ],
+   [
+    "Was soll Frau Berger tun?",
+    [
+     "Morgen um zehn Uhr in die Praxis kommen.",
+     "Bis heute 17 Uhr in der Praxis anrufen.",
+     "Am Donnerstag ein Rezept abholen."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage in einer Apotheke. Liebe Kundinnen und Kunden! Nur diese Woche: Beim Kauf von zwei Packungen Vitamintabletten bekommen Sie die dritte Packung gratis. Außerdem messen wir bis Freitag kostenlos Ihren Blutdruck. Fragen Sie einfach an der Kassa.",
+   [
+    "Den Blutdruck kann man diese Woche gratis messen lassen.",
+    "R"
+   ],
+   [
+    "Was bekommt man beim Kauf von zwei Packungen Vitamintabletten?",
+    [
+     "Eine dritte Packung gratis.",
+     "Einen Gutschein für Tee.",
+     "Eine Packung Pflaster."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Information im Radio. Achtung, Grippewelle in Tirol! Seit einer Woche sind besonders viele Menschen krank. Das Gesundheitsamt empfiehlt, sich impfen zu lassen und oft die Hände zu waschen. Die Impfung bekommt man bei der Hausärztin oder im Impfzentrum im Rathaus. Dort ist sie bis Ende des Monats gratis.",
+   [
+    "Die Impfung im Impfzentrum ist bis Ende des Monats gratis.",
+    "R"
+   ],
+   [
+    "Wo kann man sich impfen lassen?",
+    [
+     "Nur im Spital.",
+     "Bei der Hausärztin oder im Impfzentrum.",
+     "In der Schule."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Papa, hier ist Lisa. Ich bin gerade bei der Ärztin gewesen. Der Fuß ist zum Glück nicht gebrochen, aber ich muss eine Woche lang eine Schiene tragen und darf keinen Sport machen. Kannst du mich um fünf Uhr von der Praxis abholen? Ich kann nicht gut gehen.",
+   [
+    "Lisas Fuß ist gebrochen.",
+    "F"
+   ],
+   [
+    "Worum bittet Lisa ihren Vater?",
+    [
+     "Er soll in der Schule anrufen.",
+     "Er soll ihr eine Schiene kaufen.",
+     "Er soll sie von der Praxis abholen."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Haben Sie Rückenschmerzen vom langen Sitzen im Büro? Dann kommen Sie zu Physio Bewegung in Dornbirn! Ab November bieten wir den neuen Kurs „Gesunder Rücken“ an: einmal pro Woche, jeweils am Dienstagabend. Acht Termine kosten zusammen 96 Euro. Die erste Stunde können Sie gratis ausprobieren.",
+   [
+    "Der Kurs findet am Dienstagabend statt.",
+    "R"
+   ],
+   [
+    "Wie viel kosten die acht Termine zusammen?",
+    [
+     "96 Euro.",
+     "80 Euro.",
+     "Sie sind gratis."
+    ],
+    "a"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie sind bei einer Informationsveranstaltung in einer Apotheke und hören den Vortrag des Apothekers. Sie hören den Text einmal.",
+  "g": "m",
+  "t": "Guten Abend, liebe Gäste, und herzlich willkommen in der Apotheke Sonnenschein! Mein Name ist Thomas Gruber, und ich spreche heute über die Hausapotheke. Jeder Haushalt sollte eine kleine Hausapotheke haben. Am besten bewahrt man alle Medikamente in einer Schachtel auf, und zwar an einem trockenen und kühlen Ort. Im Badezimmer ist es dafür oft zu feucht. Die Schachtel muss für Kinder unerreichbar sein. In die Schachtel gehören Pflaster, ein Fieberthermometer, Tabletten gegen Schmerzen und eine Salbe für kleine Verletzungen. Kontrollieren Sie zweimal im Jahr, ob die Medikamente noch gut sind: Auf jeder Packung steht, bis wann man sie verwenden darf. Alte Medikamente gehören nicht in den Mülleimer und nicht in die Toilette. Sie können sie bei uns in der Apotheke abgeben, das ist gratis. Und noch etwas: Lesen Sie immer den Beipackzettel. Wenn Sie etwas nicht verstehen, fragen Sie uns. Nach dem Vortrag bekommt jeder Gast eine kleine Tasche mit Pflastern. Und jetzt freue ich mich auf Ihre Fragen.",
+  "it": [
+   [
+    "Die Medikamente soll man aufbewahren …",
+    [
+     "im Badezimmer.",
+     "im Auto.",
+     "an einem trockenen und kühlen Ort."
+    ],
+    "c"
+   ],
+   [
+    "Die Schachtel mit den Medikamenten muss …",
+    [
+     "für Kinder unerreichbar sein.",
+     "immer offen sein.",
+     "in der Küche stehen."
+    ],
+    "a"
+   ],
+   [
+    "Wie oft soll man die Hausapotheke kontrollieren?",
+    [
+     "Jede Woche.",
+     "Zweimal im Jahr.",
+     "Nur im Winter."
+    ],
+    "b"
+   ],
+   [
+    "Alte Medikamente kann man …",
+    [
+     "in die Toilette werfen.",
+     "in den Mülleimer werfen.",
+     "in der Apotheke abgeben."
+    ],
+    "c"
+   ],
+   [
+    "Nach dem Vortrag bekommen die Gäste …",
+    [
+     "ein Fieberthermometer.",
+     "eine Tasche mit Pflastern.",
+     "ein Rezept."
+    ],
+    "b"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Kollegen, Anna und Stefan. Sie hören das Gespräch einmal.",
+  "t": [
+   "Anna: Hallo Stefan! Du siehst müde aus. Ist alles in Ordnung?",
+   "Stefan: Nicht ganz. Ich habe seit drei Tagen Rückenschmerzen und kann kaum schlafen.",
+   "Anna: Warst du schon beim Arzt?",
+   "Stefan: Nein, ich habe noch keinen Termin. Bei meinem Hausarzt ist erst nächste Woche etwas frei.",
+   "Anna: So lange kannst du nicht warten. Ruf doch in der Gemeinschaftspraxis in der Bahnhofstraße an. Dort war ich letzten Monat, und ich habe schon am nächsten Tag einen Termin bekommen.",
+   "Stefan: Danke für den Tipp. Und was soll ich bis dahin machen?",
+   "Anna: Vor zwei Wochen hatte ich Nackenschmerzen, und der Apotheker hat mir eine Wärmesalbe empfohlen. Die hat sehr gut geholfen. Soll ich dir eine mitbringen?",
+   "Stefan: Sehr gern. Ich bezahle sie dir morgen. Im Büro kann ich leider nicht mehr lange sitzen. Dann tut es besonders weh.",
+   "Anna: Dann steh öfter auf, und mach kurze Pausen. Sonst wird es schlimmer.",
+   "Stefan: Ich versuche es. Und danke, dass du dich kümmerst."
+  ],
+  "it": [
+   [
+    "Stefan hat seit drei Tagen Rückenschmerzen.",
+    "R"
+   ],
+   [
+    "Stefan hat schon einen Termin beim Arzt.",
+    "F"
+   ],
+   [
+    "Anna war letzten Monat in der Gemeinschaftspraxis.",
+    "R"
+   ],
+   [
+    "Anna empfiehlt Stefan, noch eine Woche zu warten.",
+    "F"
+   ],
+   [
+    "Der Apotheker hat Anna eine Wärmesalbe empfohlen.",
+    "R"
+   ],
+   [
+    "Stefan möchte die Salbe nicht haben.",
+    "F"
+   ],
+   [
+    "Anna rät Stefan, im Büro öfter aufzustehen.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Gesund leben“ diskutiert mit Frau Pichler, einer Hausärztin, und Herrn Lehner, einem Lehrer, über das Thema „Hausmittel oder Medikamente?“.",
+  "who": [
+   "Moderator",
+   "Frau Pichler",
+   "Herr Lehner"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Gesund leben“. Unser Thema heute: Hausmittel oder Medikamente? Bei mir sind Frau Pichler, Hausärztin aus Innsbruck, und Herr Lehner, ein Lehrer, der viel auf Hausmittel schwört. Herr Lehner, was machen Sie bei einer Erkältung?",
+   "Herr Lehner: Bei mir gibt es immer dasselbe: Ich trinke Zwiebeltee, mache Dampfbäder und gehe früh ins Bett. Tabletten nehme ich nur, wenn es gar nicht anders geht. Meine Großmutter hat das schon so gemacht, und sie ist 94 geworden.",
+   "Frau Pichler: Viele Hausmittel sind wirklich gut, zum Beispiel Tee mit Honig oder viel Trinken. Aber es gibt Grenzen: Wenn jemand drei Tage lang hohes Fieber hat, reichen Hausmittel nicht mehr. Dann muss man zum Arzt.",
+   "Moderator: Ich bin da ganz anders. Ich nehme bei jedem Kopfweh gleich eine Tablette, weil ich im Studio sonst nicht arbeiten kann.",
+   "Frau Pichler: Das hören wir oft. Aber Schmerztabletten sollte man nicht jeden Tag nehmen. Wenn man öfter als dreimal pro Woche Kopfweh hat, sollte man mit dem Arzt darüber sprechen.",
+   "Herr Lehner: Das stimmt. Meine Frau hatte jahrelang Migräne und hat immer nur Tabletten genommen. Erst bei der Ärztin hat sie erfahren, dass der Stress die Ursache war.",
+   "Frau Pichler: Genau. Und noch etwas, das viele vergessen: Antibiotika helfen nicht bei einer Grippe oder Erkältung, denn das sind Viren. Wenn man sie trotzdem nimmt, wirken sie später oft nicht mehr, wenn man sie wirklich braucht.",
+   "Moderator: Das habe ich nicht gewusst! Ich dachte immer, bei starkem Husten braucht man Antibiotika.",
+   "Herr Lehner: Ich nehme sowieso fast nie Medikamente, und bis jetzt ist es immer gut gegangen.",
+   "Moderator: Zum Schluss, Frau Pichler: Was ist Ihr wichtigster Rat?",
+   "Frau Pichler: Hören Sie auf Ihren Körper, und warten Sie nicht zu lange.",
+   "Moderator: Danke! Ich gehe nach der Sendung gleich in die Apotheke, ich habe nämlich seit gestern Halsweh. Vielen Dank für das Gespräch!"
+  ],
+  "it": [
+   [
+    "Er schwört auf Zwiebeltee und Dampfbäder.",
+    "c"
+   ],
+   [
+    "Sie sagt, dass Hausmittel bei hohem Fieber nicht mehr reichen.",
+    "b"
+   ],
+   [
+    "Er nimmt bei Kopfschmerzen sofort eine Tablette.",
+    "a"
+   ],
+   [
+    "Sie empfiehlt, bei häufigem Kopfweh mit dem Arzt zu sprechen.",
+    "b"
+   ],
+   [
+    "Seine Frau hatte jahrelang Migräne.",
+    "c"
+   ],
+   [
+    "Er hat gedacht, dass man bei starkem Husten Antibiotika braucht.",
+    "a"
+   ],
+   [
+    "Sie sagt, dass Antibiotika bei Viren nicht helfen.",
+    "b"
+   ],
+   [
+    "Er hat seit gestern Halsweh.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund ist krank und muss eine Woche im Bett bleiben. Sie / Er schreibt Ihnen, dass ihr / ihm langweilig ist.",
+  "points": [
+   "Beschreiben Sie: Wann waren Sie zuletzt krank und was hat Ihnen geholfen?",
+   "Begründen Sie: Warum ist es wichtig, sich auszuruhen?",
+   "Machen Sie einen Vorschlag für einen Besuch."
+  ],
+  "model": "Liebe Eva,\nes tut mir sehr leid, dass du krank bist! Letzten Winter hatte ich auch eine starke Grippe und musste eine Woche im Bett bleiben. Mir haben heißer Tee und viel Schlaf geholfen. Ruh dich bitte gut aus, denn sonst wirst du nicht schnell gesund. Hast du Lust, dass ich dich am Samstag besuche? Ich bringe Suppe und ein paar Zeitschriften mit.\nGute Besserung und liebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Braucht man jedes Jahr eine Vorsorgeuntersuchung?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Peter",
+   "when": "18.11. · 20:40 Uhr",
+   "text": "Ich gehe nie zur Vorsorgeuntersuchung. Wenn ich mich gesund fühle, brauche ich keinen Arzt. Das kostet nur Zeit, und meistens findet man sowieso nichts."
+  },
+  "model": "Hallo Peter,\nich verstehe, dass man nicht gern Zeit beim Arzt verbringt, aber ich bin nicht deiner Meinung. Meiner Meinung nach ist die Vorsorge sehr wichtig, weil man Krankheiten oft früh erkennt, bevor man etwas spürt. Zum Beispiel hat mein Onkel durch eine Kontrolle rechtzeitig von seinem hohen Blutdruck erfahren. Deshalb finde ich, dass man einmal im Jahr zum Arzt gehen sollte.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben am Dienstag um 9 Uhr einen Termin bei Ihrer Hausärztin, Frau Dr. Bauer. Sie können aber nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie nach einem neuen Termin."
+  ],
+  "model": "Sehr geehrte Frau Dr. Bauer,\nleider kann ich am Dienstag nicht zu meinem Termin kommen, weil ich an diesem Tag eine wichtige Prüfung habe. Es tut mir sehr leid. Könnten Sie mir bitte einen neuen Termin in der nächsten Woche geben?\nMit freundlichen Grüßen\nJahid Hasan"
+ }
+}
