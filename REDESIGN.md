@@ -91,10 +91,8 @@ Later: daily reminder via calendar file now, real push notifications later.
 **Waiting on JH:** Supabase Site URL + Redirect URL, then a sign-in test; GitHub secrets AZURE_SPEECH_KEY and AZURE_SPEECH_REGION for Sprechen recording; tag v1.2.1.
 **Known gaps:** Redemittel and Wendungen in the Bibliothek still point to 1.2.1; Hilfe is not an AI tutor; no push notifications.
 
-### Proposed next: Zeitformen (Präsens, Präteritum, Perfekt) — not started
-Idea from a table JH shared (30 verbs, ich form). Today Konjugation covers Präsens only (68 verbs).
-- Add Präteritum (ich/er form), Partizip II and haben/sein to every verb in src/lib/konj.ts; add verkaufen, leben, bringen, which are in the table but not in the app.
-- Bibliothek > Konjugation gets a tab "Zeitformen": three columns on desktop, one card per verb on phones; irregular forms and "sein" on highlighter yellow; filter by regelmäßig, unregelmäßig, trennbar, mit sein; audio.
-- Short rules: ge-…-t / ge-…-en, no ge- with ver-/be-/er-/-ieren, separable (eingekauft), sein for movement or change plus sein and bleiben, Präteritum in speech for sein, haben and modals.
-- Quiz "Perfekt: haben oder sein?" and "Partizip II", with misses going to the Fehlerheft.
-- Own wording and design, not a copy of the picture. Its colouring also misses some irregular forms (trank, sprach, brachte).
+### Zeitformen (Präsens, Präteritum, Perfekt) — BUILT 2026-12-22, canvas row 16
+- Data and rules: src/lib/zeiten.ts (71 verbs: Präteritum, Partizip II, haben/sein, one Perfekt sentence DE + EN each). verkaufen, leben, bringen added to konj.ts.
+- Bibliothek > Konjugation > tab "Zeitformen" (/bibliothek/konjugation/#zeitformen, src/views/Zeitformen.tsx): one line per verb on phones (tap opens audio + example), table on desktop, switch ich / er/sie/es, filters, 8 short rules incl. the Austrian "ich bin gesessen". Yellow = irregular or "sein".
+- Quizzes /ueben/konjugation/haben-sein, partizip, praeteritum. Misses use kmiss keys K#<verb>#<quiz id> and show in the Fehlerheft.
+- 134 e2e tests pass.

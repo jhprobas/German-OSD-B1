@@ -429,6 +429,27 @@
    "w": 390,
    "h": 844,
    "title": "Hilfe"
+  },
+  "Zeitformen-MF.dc.html": {
+   "x": 0,
+   "y": 20776,
+   "w": 390,
+   "h": 844,
+   "title": "Zeitformen, Handy"
+  },
+  "Zeitformen-Desktop-MF.dc.html": {
+   "x": 470,
+   "y": 20776,
+   "w": 1440,
+   "h": 900,
+   "title": "Zeitformen, Desktop"
+  },
+  "Zeitformen-Quiz-MF.dc.html": {
+   "x": 1990,
+   "y": 20776,
+   "w": 390,
+   "h": 844,
+   "title": "Quiz: haben oder sein?"
   }
  },
  "order": [
@@ -491,7 +512,10 @@
   "Woerter-Detail-MF.dc.html",
   "Woerter-Test-MF.dc.html",
   "Modul-Lesen-Desktop-MF.dc.html",
-  "Hilfe-MF.dc.html"
+  "Hilfe-MF.dc.html",
+  "Zeitformen-MF.dc.html",
+  "Zeitformen-Desktop-MF.dc.html",
+  "Zeitformen-Quiz-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -715,6 +739,20 @@
    "x": 4920,
    "y": 19476,
    "text": "Ideas taken from Viobean and Zertifly, in our own look\n\n• From Viobean: \"Dein Plan für heute\" with steps and one Start button; the exam-format grid (module × Teil) as the way into any Teil. Ours uses ink, highlighter yellow and dashed outlines instead of pastel module colours, and shows the score on the tile.\n\n• From Zertifly: the daily 10-word flow (card, details, short test) and module pages with Teil tabs and exercise cards. Ours: no illustrations, big serif set numbers, a yellow strategy strip per Teil.\n\n• Every Teil is open. The Lernpfad keeps a recommended order but locks nothing. A \"Plus\" lock badge exists for later premium content and is off today.\n\n• Hilfe: a floating help panel. No AI server: it answers app questions with links and looks words up in the app dictionary. Honest about that.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row16": {
+   "x": 0,
+   "y": 20476,
+   "text": "Zeitformen: Präsens, Präteritum, Perfekt",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux16": {
+   "x": 2460,
+   "y": 20776,
+   "text": "Zeitformen\n\n• All 71 verbs, not only 30. The three forms are visible in one line on a phone; a tap opens them with audio and an example sentence.\n\n• Yellow marks what must be learned: irregular forms and \"sein\". Regular forms stay plain.\n\n• Switch between ich and er/sie/es.\n\n• Three quizzes: haben oder sein, Partizip II, Präteritum. Mistakes go to the Fehlerheft.",
    "kind": "note",
    "maxW": 560
   }
