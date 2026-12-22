@@ -126,3 +126,4 @@
 - 2026-12-22: 2.0 app: Zeitformen (Präsens, Präteritum, Perfekt) for 71 verbs with rules and three quizzes.
 - 2026-12-22: new practice set 28 „Arzt und Apotheke“
 - 2026-12-22: 2.0 app: Redemittel (115 sentences by situation) and Wendungen (180 expressions, 12 topics) with audio, search and quizzes; own texts replace the old 743-item list.
+- 2026-12-23: 2.0 app: Tipps & Tricks (5 lessons with quizzes, own tips), streak day fixed for Dhaka time, onboarding text corrected; UX audit and test plan written (link in REDESIGN.md).

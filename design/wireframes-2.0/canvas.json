@@ -485,6 +485,41 @@
    "w": 390,
    "h": 844,
    "title": "Quiz: Welcher Satz passt?"
+  },
+  "Tipps-MF.dc.html": {
+   "x": 0,
+   "y": 23376,
+   "w": 390,
+   "h": 844,
+   "title": "Tipps & Tricks, Handy"
+  },
+  "Tipps-Lektion-MF.dc.html": {
+   "x": 470,
+   "y": 23376,
+   "w": 390,
+   "h": 844,
+   "title": "Tipp: 16 kleine Wörter"
+  },
+  "Tipps-Quiz-MF.dc.html": {
+   "x": 940,
+   "y": 23376,
+   "w": 390,
+   "h": 844,
+   "title": "Tipp-Quiz"
+  },
+  "Tipps-Neu-MF.dc.html": {
+   "x": 1410,
+   "y": 23376,
+   "w": 390,
+   "h": 844,
+   "title": "Eigenen Tipp hinzufügen"
+  },
+  "Tipps-Desktop-MF.dc.html": {
+   "x": 1880,
+   "y": 23376,
+   "w": 1440,
+   "h": 900,
+   "title": "Tipp: 16 kleine Wörter, Desktop"
   }
  },
  "order": [
@@ -555,7 +590,12 @@
   "Redemittel-Desktop-MF.dc.html",
   "Wendungen-MF.dc.html",
   "Wendungen-Thema-MF.dc.html",
-  "Redemittel-Quiz-MF.dc.html"
+  "Redemittel-Quiz-MF.dc.html",
+  "Tipps-MF.dc.html",
+  "Tipps-Lektion-MF.dc.html",
+  "Tipps-Quiz-MF.dc.html",
+  "Tipps-Neu-MF.dc.html",
+  "Tipps-Desktop-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -807,6 +847,20 @@
    "x": 3400,
    "y": 22076,
    "text": "Redemittel und Wendungen\n\n• Redemittel are sorted by exam part, then by situation: what do I want to say now?\n\n• \"du\" and \"Sie\" labels help you choose the right tone.\n\n• Wendungen: 12 exam topics instead of one long list, with search in German and English.\n\n• Every line has audio. Both lists have a 10-question quiz.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row18": {
+   "x": 0,
+   "y": 23076,
+   "text": "Tipps & Tricks: Muster statt Einzelwörter",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux18": {
+   "x": 3400,
+   "y": 23376,
+   "text": "Tipps & Tricks\n\n• One pattern unlocks many words, so each tip teaches a rule, shows it in real sentences and ends with a quiz (retrieval practice).\n\n• 16 prefixes are split into four groups of four (chunking). Yellow marks only the part to learn.\n\n• Examples show the split verb (Ich stehe … auf) and the Perfekt (aufgestanden), because the B1 exam needs both.\n\n• \"Say it out loud\" after every answer trains Sprechen too.\n\n• Meine Tipps: learners save their own words, sentences and tricks, in any language.",
    "kind": "note",
    "maxW": 560
   }
