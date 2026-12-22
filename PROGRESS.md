@@ -122,3 +122,4 @@
 - 2026-12-20: new practice set 26 „Hotel und Urlaub“
 - 2026-12-20: layout: larger tap targets for empty-chart links (Fortschritt) and switches (Einstellungen)
 - 2026-12-21: new practice set 27 „Freundschaft“
+- 2026-12-22: 2.0 app caught up with practice sets 25-27 (daily sync had failed, cause fixed). Full status: see "STATUS · 2026-12-22" in REDESIGN.md.

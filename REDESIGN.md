@@ -82,3 +82,19 @@ Phase 2 design (canvas first): Heute with one ready daily task + time, greeting 
 Later: daily reminder via calendar file now, real push notifications later.
 - 2026-12-21: 2.0 word tip now shows 3 synonyms + 3 example sentences (DE + EN, each with audio) from ex.json, split per first letter (public/content/ex/*.json, ~40-70 KB gz each).
 - 2026-12-22 row 15 + build (ideas from Viobean and Zertifly, own look): every Lernpfad unit open (src/lib/access.ts: PLUS_UNITS / PLUS_SETS + hasPlus() for a later premium plan, empty today); Heute "Dein Plan für heute" (10 Wörter + next unit, one Start); Prüfungsformat grid module × Teil (black passed 60 %+, yellow tried, dashed open) linking to /module/<mod>/#teil-N; module pages with Teil tabs, numbered exercise cards with score, strategy strip, "Ganzes …" tab; Prüfungen "Nach Modul üben"; daily 10 Wörter (/woerter/: B1 first unseen words, flip cards, details with examples + synonyms, 10-question test feeding the review schedule; once-a-day welcome pop-up with "Später"); floating Hilfe panel (FAQ with links + dictionary lookup, no AI server). 130 e2e tests pass.
+
+## STATUS · 2026-12-22 (read this first)
+**2.0 is the main app.** Repo jhprobas/German-OSD-B1-v2 (branch main) deploys by itself to https://german-osd-b1-v20.vercel.app. The Vercel project is linked to `German-OSD-B1-v2`; the similar repo `german-osd-b1-v2.0` is an old copy, do not use it.
+**Works today:** Heute (plan, streak with rest day, readiness, format grid), Lernpfad (nothing locked), module pages with Teil tabs, Lesen exam mode with review, Hören, Schreiben (form check only), Sprechen (no recording yet), Generalprobe, Einstufung, Fehlerheft (Lesen, Hören, Konjugation), 10 Wörter with test, word tip on every German word (meanings, 3 synonyms, 3 examples), Hilfe panel (no AI), calendar reminder, dark mode. 27 practice sets, 5544 words, 130 e2e tests.
+**2026-12-21/22 log:** Vercel relinked to the right repo; word tip always fits on screen; back button on Strategie cards from card 2; row 15 features (above).
+**2026-12-22 fix:** the 7:55 job had not updated 2.0 (sets 25-27 missing). Cause: src/content/placement.json was not in the repo until 21 Dec, so the type check failed in every fresh clone. Sets 25-27 synced by hand; the job's steps (npm ci, sync script, build) now pass in a fresh clone.
+**Waiting on JH:** Supabase Site URL + Redirect URL, then a sign-in test; GitHub secrets AZURE_SPEECH_KEY and AZURE_SPEECH_REGION for Sprechen recording; tag v1.2.1.
+**Known gaps:** Redemittel and Wendungen in the Bibliothek still point to 1.2.1; Hilfe is not an AI tutor; no push notifications.
+
+### Proposed next: Zeitformen (Präsens, Präteritum, Perfekt) — not started
+Idea from a table JH shared (30 verbs, ich form). Today Konjugation covers Präsens only (68 verbs).
+- Add Präteritum (ich/er form), Partizip II and haben/sein to every verb in src/lib/konj.ts; add verkaufen, leben, bringen, which are in the table but not in the app.
+- Bibliothek > Konjugation gets a tab "Zeitformen": three columns on desktop, one card per verb on phones; irregular forms and "sein" on highlighter yellow; filter by regelmäßig, unregelmäßig, trennbar, mit sein; audio.
+- Short rules: ge-…-t / ge-…-en, no ge- with ver-/be-/er-/-ieren, separable (eingekauft), sein for movement or change plus sein and bleiben, Präteritum in speech for sein, haben and modals.
+- Quiz "Perfekt: haben oder sein?" and "Partizip II", with misses going to the Fehlerheft.
+- Own wording and design, not a copy of the picture. Its colouring also misses some irregular forms (trank, sprach, brachte).
