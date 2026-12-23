@@ -275,7 +275,7 @@
    "Schäden melden: Bitte melden Sie jeden Schaden sofort per E-Mail oder mit dem Formular auf unserer Homepage. Rufen Sie nur im Notfall an.",
    "Notfälle: Bei einem Wasserrohrbruch oder wenn im Winter die Heizung ausfällt, erreichen Sie unseren Notdienst unter der Nummer an der Haustür. Der Notdienst ist rund um die Uhr da.",
    "Handwerker: Bitte beauftragen Sie keinen Handwerker selbst. Wir organisieren die Reparatur und melden uns innerhalb von zwei Arbeitstagen bei Ihnen.",
-   "Termine: Der Handwerker ruft Sie vorher an. Wenn Sie nicht zu Hause sind, kann auch eine andere Person in die Wohnung lassen.",
+   "Termine: Der Handwerker ruft Sie vorher an. Wenn Sie nicht zu Hause sind, kann auch eine andere Person den Handwerker in die Wohnung lassen.",
    "Kleine Reparaturen: Eine neue Glühbirne oder neue Batterien für den Rauchmelder kaufen Sie bitte selbst.",
    "Bürozeiten: Montag bis Freitag von 8 bis 16 Uhr."
   ],
@@ -576,5 +576,23 @@
    "Fragen Sie nach einem neuen Termin."
   ],
   "model": "Sehr geehrter Herr Huber,\nleider kann ich am Mittwoch nicht zu Hause sein, weil ich an diesem Tag arbeiten muss. Es tut mir sehr leid. Könnten Sie bitte am Donnerstag oder am Freitag zu mir kommen?\nMit freundlichen Grüßen\nJahid Hasan"
- }
+ },
+ "EV": {
+  "1": "Die Dame am Telefon hat gesagt, dass am Mittwoch ein Elektriker kommt.",
+  "2": "Er hat nur zehn Minuten gebraucht, denn die Sicherung war kaputt.",
+  "3": "Das hat mich nichts gekostet, weil die Hausverwaltung die Rechnung bezahlt hat.",
+  "4": "Der Installateur hat gesagt, dass die Reparatur fast so viel kostet wie eine neue Maschine.",
+  "5": "Im Geschäft hat mir der Verkäufer erklärt, dass er die alte Maschine kostenlos mitnimmt, wenn er die neue liefert.",
+  "6": "Die Lieferung war am Freitag, und jetzt läuft alles wieder.",
+  "7": "Kleine Reparaturen wie eine neue Glühbirne oder eine neue Dichtung für den Wasserhahn bezahlt normalerweise der Mieter.",
+  "8": "Wenn aber die Heizung oder ein Wasserrohr kaputt ist, muss der Vermieter die Reparatur organisieren und bezahlen.",
+  "9": "Wichtig ist, dass man einen Schaden schnell meldet, am besten schriftlich, zum Beispiel per E-Mail.",
+  "10": "In der Schweiz sagt man „Offerte“ zu einem Angebot mit Preis und Arbeitszeit.",
+  "11": "Viele Betriebe verlangen für die Anfahrt eine Pauschale von etwa 50 Franken.",
+  "12": "Sie muss meistens innerhalb von 30 Tagen bezahlt werden.",
+  "27": "Bitte melden Sie jeden Schaden sofort per E-Mail oder mit dem Formular auf unserer Homepage.",
+  "28": "Bei einem Wasserrohrbruch oder wenn im Winter die Heizung ausfällt, erreichen Sie unseren Notdienst unter der Nummer an der Haustür.",
+  "29": "Wir organisieren die Reparatur und melden uns innerhalb von zwei Arbeitstagen bei Ihnen.",
+  "30": "Eine neue Glühbirne oder neue Batterien für den Rauchmelder kaufen Sie bitte selbst."
+}
 }

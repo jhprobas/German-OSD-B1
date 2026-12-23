@@ -32,5 +32,23 @@
 "it":[["In den Alpen ist es stärker wärmer geworden als im Durchschnitt.","b"],["Ohne künstlichen Schnee könnten sie erst später öffnen.","c"],["Schneekanonen verbrauchen viel Wasser und Energie.","a"],["Ein Skipass ist sehr teuer.","c"],["Für viele Familien ist Skifahren zu teuer.","b"],["Im Sommer kommen mehr Gäste als im Winter.","c"],["Skigebiete in niedrigen Lagen haben keine Zukunft.","b"],["Er glaubt an die Zukunft der Berge.","c"]]},
 "S1":{"task":"Sie haben letztes Wochenende einen Ausflug gemacht, aber das Wetter war ganz anders als geplant. Schreiben Sie einem Freund / einer Freundin.","points":["Beschreiben Sie: Wohin sind Sie gefahren und wie war das Wetter?","Begründen Sie: Hat Ihnen der Ausflug trotzdem gefallen?","Machen Sie einen Vorschlag für einen gemeinsamen Ausflug."],"model":"Lieber Paul,\nletzten Samstag bin ich mit Kollegen an den Bodensee gefahren. Wir wollten eigentlich baden und Rad fahren, aber es hat den ganzen Tag geregnet. Trotzdem hat mir der Ausflug gut gefallen, weil wir spontan ein interessantes Museum in Konstanz besucht haben. Danach haben wir in einem gemütlichen Restaurant Fisch gegessen. Möchtest du im Juni mit mir noch einmal an den See fahren? Dann hoffentlich mit Sonne!\nViele Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Wetter und Stimmung“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Sabine","when":"20.01. · 18:30 Uhr","text":"Im Winter bin ich immer schlecht gelaunt. Es ist dunkel, kalt und grau. Am liebsten würde ich von November bis März in ein warmes Land ziehen."},"model":"Hallo Sabine,\nich kann dich gut verstehen. Ich komme aus Bangladesch, und der erste Winter in Europa war für mich sehr schwer. Es war so früh dunkel! Aber inzwischen finde ich, dass auch der Winter schöne Seiten hat. Zum Beispiel gehe ich am Wochenende spazieren, wenn die Sonne scheint, und abends treffe ich Freunde zum Tee. Meiner Meinung nach hilft es, aktiv zu bleiben und viel Licht zu bekommen. Ein Urlaub im Süden ist natürlich auch eine gute Idee!"},
-"S3":{"task":"Sie haben mit Ihrer Deutschgruppe einen Ausflug geplant. Wegen eines Sturms muss der Ausflug ausfallen. Schreiben Sie an die Kursleiterin, Frau Wolf.","points":["Informieren Sie sie höflich über die Absage.","Schlagen Sie einen neuen Termin vor."],"model":"Sehr geehrte Frau Wolf,\nleider müssen wir unseren Ausflug am Samstag absagen, weil für diesen Tag ein starker Sturm angekündigt ist. Das ist sehr schade. Wäre der nächste Samstag für Sie möglich?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben mit Ihrer Deutschgruppe einen Ausflug geplant. Wegen eines Sturms muss der Ausflug ausfallen. Schreiben Sie an die Kursleiterin, Frau Wolf.","points":["Informieren Sie sie höflich über die Absage.","Schlagen Sie einen neuen Termin vor."],"model":"Sehr geehrte Frau Wolf,\nleider müssen wir unseren Ausflug am Samstag absagen, weil für diesen Tag ein starker Sturm angekündigt ist. Das ist sehr schade. Wäre der nächste Samstag für Sie möglich?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Am Sonntagmorgen lag über ein Meter Neuschnee, und die einzige Straße ins Tal war wegen Lawinengefahr gesperrt.",
+  "2": "Ich habe meinen Chef angerufen, und er hat zum Glück nur gelacht.",
+  "3": "Sie hat uns gesagt, dass wir für die zusätzlichen Nächte nichts bezahlen müssen.",
+  "4": "Abends haben wir mit den anderen Gästen Karten gespielt, und ihr Mann hat auf der Gitarre Tiroler Lieder gespielt.",
+  "5": "Erst am Mittwoch wurde die Straße wieder geöffnet.",
+  "6": "Ehrlich gesagt war es der schönste Urlaub seit Langem!",
+  "7": "Die Stadt hat deshalb einen „Hitzeplan“ entwickelt.",
+  "8": "Dazu gehören kostenlose Trinkwasserbrunnen in der Innenstadt und „kühle Räume“, zum Beispiel in Kirchen und Bibliotheken, in denen sich jeder ausruhen kann.",
+  "9": "Außerdem rufen Ehrenamtliche bei großer Hitze alleinlebende Senioren an und fragen, ob sie Hilfe brauchen.",
+  "10": "Er ist einer von etwa 250 ehrenamtlichen Wetterbeobachtern in Österreich, die für den staatlichen Wetterdienst arbeiten.",
+  "11": "„Ich sehe genau, dass die Winter kürzer werden“, erzählt der 72-Jährige.",
+  "12": "Wenn er in den Urlaub fährt, übernimmt seine Tochter die Messungen.",
+  "27": "Gewitter entstehen im Sommer meistens am Nachmittag, deshalb sollten Sie früh starten.",
+  "28": "Nehmen Sie immer eine Regenjacke und warme Kleidung mit, auch wenn es im Tal warm ist.",
+  "29": "Sagen Sie jemandem im Hotel oder in der Familie, welche Tour Sie machen und wann Sie zurück sein wollen.",
+  "30": "Wenn Sie von einem Gewitter überrascht werden, verlassen Sie sofort Gipfel und Grate."
+}
 }

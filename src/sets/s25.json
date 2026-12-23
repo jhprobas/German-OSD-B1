@@ -32,5 +32,23 @@
 "it":[["Er lädt sein Auto nachts in der Garage auf.","c"],["Sie weiß, dass viele Kunden zu Hause keine Steckdose haben.","b"],["Er hat sich über den hohen Preis seines Autos erschreckt.","c"],["Er fragt, ob Elektroautos weniger kaputtgehen.","a"],["Sie sagt, dass ein E-Auto keinen Ölwechsel braucht.","b"],["Er hat acht Jahre Garantie auf die Batterie.","c"],["Sie findet, dass für kurze Strecken in der Stadt auch ein Fahrrad reicht.","b"],["Er fährt nur am Wochenende Auto.","a"]]},
 "S1":{"task":"Eine Freundin / Ein Freund möchte ein gebrauchtes Auto kaufen und fragt Sie nach Tipps.","points":["Beschreiben Sie: Welche Erfahrung haben Sie mit Autos oder Werkstätten gemacht?","Begründen Sie: Welchen Tipp geben Sie und warum?","Machen Sie einen Vorschlag für ein Treffen."],"model":"Lieber Max,\nvielen Dank für deine Nachricht! Ein Auto zu kaufen ist eine gute Idee. Ich habe vor zwei Jahren auch ein gebrauchtes Auto gekauft und musste danach gleich in die Werkstatt, weil die Bremsen kaputt waren. Mein Tipp: Lass das Auto vor dem Kauf von einem Mechaniker prüfen, weil du dann keine bösen Überraschungen hast. Hast du am Samstag Lust, gemeinsam zu einem Autohändler zu fahren? Ich komme gern mit.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Soll in der Stadt überall Tempo 30 gelten?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Erwin","when":"18.12. · 19:40 Uhr","text":"Tempo 30 in der ganzen Stadt ist Unsinn! Man braucht für jede Strecke viel länger, und die Autofahrer ärgern sich nur. Wer gut fährt, braucht keine Verbote."},"model":"Hallo Erwin,\nich verstehe deine Meinung, aber ich bin anderer Meinung. Bei Tempo 30 gibt es weniger schwere Unfälle, weil man früher bremsen kann. Das ist zum Beispiel vor Schulen wichtig, wo viele Kinder auf der Straße sind. Außerdem verliert man in der Stadt nur ein paar Minuten. Deshalb finde ich Tempo 30 sinnvoll.\nViele Grüße\nJahid"},
-"S3":{"task":"Sie haben am Dienstag um 8 Uhr einen Termin bei Herrn Ahmeti in der Autowerkstatt für das Pickerl. Sie müssen an diesem Tag aber früh in der Arbeit sein.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrter Herr Ahmeti,\nleider kann ich am Dienstag um 8 Uhr nicht in die Werkstatt kommen, weil ich an diesem Tag früh in der Arbeit sein muss. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel am Donnerstag?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben am Dienstag um 8 Uhr einen Termin bei Herrn Ahmeti in der Autowerkstatt für das Pickerl. Sie müssen an diesem Tag aber früh in der Arbeit sein.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrter Herr Ahmeti,\nleider kann ich am Dienstag um 8 Uhr nicht in die Werkstatt kommen, weil ich an diesem Tag früh in der Arbeit sein muss. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel am Donnerstag?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Trotzdem brauche ich ein Auto, weil mein Praktikum in Hall in Tirol mit dem Bus eine Stunde dauert.",
+  "2": "Es ist ein neun Jahre alter Kleinwagen, silbergrau, mit nur 80.000 Kilometern.",
+  "3": "Der Mechaniker hat gesagt, dass der Motor sehr gut ist, aber die Bremsen bald neu gemacht werden müssen.",
+  "4": "Das habe ich dem Nachbarn erzählt, und er hat den Preis um 300 Euro gesenkt.",
+  "5": "Das Pickerl, also die jährliche Überprüfung, ist noch bis Juni gültig, darum muss ich mir darüber vorerst keine Sorgen machen.",
+  "6": "Ich habe drei Angebote verglichen, und die Preise waren sehr verschieden.",
+  "7": "Dort kann jeder sein Auto selbst reparieren, auch wenn er kein Mechaniker ist.",
+  "8": "Man mietet für 15 Euro pro Stunde einen Platz mit Hebebühne und Werkzeug.",
+  "9": "Die Pickerl-Überprüfung macht die Selbsthilfewerkstatt nicht. Dafür muss man weiterhin in eine normale Werkstatt fahren.",
+  "10": "Wer online einen Termin bucht, muss nicht mehr warten.",
+  "11": "Die Garage lagert die Sommerreifen den ganzen Winter über, für 40 Franken.",
+  "12": "In der Schweiz gibt es keine Pflicht für Winterreifen, aber die Garage empfiehlt sie trotzdem:",
+  "27": "Ohne Termin können wir Ihr Auto meistens nicht am gleichen Tag reparieren.",
+  "28": "Nach 17 Uhr können Sie den Schlüssel in den Briefkasten beim Eingang werfen.",
+  "29": "Bitte fragen Sie schon bei der Terminvereinbarung danach, denn wir haben nur drei Autos.",
+  "30": "Wir beginnen erst mit der Arbeit, wenn Sie mit dem Preis einverstanden sind."
+}
 }

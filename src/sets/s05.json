@@ -32,5 +32,23 @@
 "it":[["Viele Touristen bleiben nur kurz im Ort.","c"],["Blogger sind mitverantwortlich für zu viele Touristen.","b"],["Man kann Menschen nicht verbieten, eine Stadt zu besuchen.","a"],["Weniger Busse haben schon geholfen.","c"],["Städte sollten Eintritt verlangen.","b"],["Man sollte außerhalb der Hauptsaison reisen.","b"],["Längere Aufenthalte helfen den Geschäften im Ort.","c"],["Sie stellt jetzt unbekannte Orte vor.","b"]]},
 "S1":{"task":"Sie waren vor Kurzem im Urlaub. Ein Freund / Eine Freundin hat Ihnen Tipps für die Reise gegeben.","points":["Beschreiben Sie: Wie war Ihre Reise?","Begründen Sie: Welcher Tipp war besonders hilfreich?","Machen Sie einen Vorschlag für eine gemeinsame Reise."],"model":"Lieber Tom,\nich bin wieder zu Hause! Die Reise nach Wien war wunderbar. Wir haben viele Museen besucht und jeden Tag Kuchen in einem Kaffeehaus gegessen. Dein Tipp mit der Wien-Karte war besonders hilfreich, weil wir damit drei Tage gratis U-Bahn fahren konnten und weniger Eintritt bezahlt haben. Wollen wir im Frühling zusammen eine Reise machen? Wir könnten mit dem Zug nach Prag fahren. Was meinst du?\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Urlaub im eigenen Land oder im Ausland?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Heike","when":"02.08. · 18:22 Uhr","text":"Warum fliegen alle so weit weg? Im eigenen Land gibt es so viele schöne Orte. Man spart Geld, hat keine langen Reisen und schützt auch die Umwelt."},"model":"Hallo Heike,\nich bin teilweise deiner Meinung. Natürlich gibt es auch im eigenen Land viele schöne Orte, und kurze Reisen sind besser für die Umwelt. Aber ich finde, dass Reisen ins Ausland auch sehr wichtig sind, weil man andere Kulturen und Sprachen kennenlernt. Zum Beispiel habe ich in Spanien viele nette Menschen getroffen und viel über ihr Leben gelernt. Deshalb mache ich beides: Kurzurlaube in der Nähe und einmal im Jahr eine größere Reise."},
-"S3":{"task":"Sie haben für das Wochenende ein Zimmer im Hotel Alpenblick bei Herrn Meier gebucht. Sie müssen die Reise aber absagen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrter Herr Meier,\nich habe für das kommende Wochenende ein Zimmer in Ihrem Hotel gebucht. Leider muss ich die Reservierung absagen, weil ich krank geworden bin. Es tut mir sehr leid. Ich hoffe, ich kann bald zu einem anderen Termin kommen.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben für das Wochenende ein Zimmer im Hotel Alpenblick bei Herrn Meier gebucht. Sie müssen die Reise aber absagen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrter Herr Meier,\nich habe für das kommende Wochenende ein Zimmer in Ihrem Hotel gebucht. Leider muss ich die Reservierung absagen, weil ich krank geworden bin. Es tut mir sehr leid. Ich hoffe, ich kann bald zu einem anderen Termin kommen.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Von Hamburg nach Florenz mit dem Zug – meine Freunde haben gelacht und gesagt, dass ich zwei Tage im Zug sitzen werde.",
+  "2": "Am ersten Tag bin ich bis München gefahren und habe dort bei meiner Cousine übernachtet.",
+  "3": "Die Fahrt durch die Berge war das Schönste an der ganzen Reise.",
+  "4": "In Verona hatte mein Anschlusszug leider eine Stunde Verspätung.",
+  "5": "Ich war zuerst ziemlich genervt, aber dann habe ich am Bahnhof eine Familie aus Kanada kennengelernt, die auch nach Florenz wollte.",
+  "6": "Insgesamt war die Reise nicht billiger als ein Flug, eher ein bisschen teurer.",
+  "7": "Er hat keinen festen Fahrplan.",
+  "8": "Wer mitfahren möchte, bestellt ihn per App oder Telefon mindestens eine Stunde vorher.",
+  "9": "Eine Fahrt kostet genauso viel wie mit dem normalen Bus.",
+  "10": "Als Hauptgrund nennen viele die hohen Preise für Flüge.",
+  "11": "„Jetzt sind die Hälfte Schweizer Familien.“",
+  "12": "Problematisch ist nur, dass es an schönen Wochenenden auf manchen Bergwegen sehr voll wird.",
+  "27": "Personen unter 18 Jahren können nur mit Einverständnis der Eltern ein Rad mieten.",
+  "28": "Die Kaution wird bei der Rückgabe zurückgezahlt, wenn das Rad keine Schäden hat.",
+  "29": "Bei späterer Rückgabe wird ein zusätzlicher Tag berechnet.",
+  "30": "Kleine Reparaturen wie einen platten Reifen darf der Mieter selbst durchführen; Werkzeug befindet sich in der Satteltasche."
+}
 }

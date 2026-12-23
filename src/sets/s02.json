@@ -32,5 +32,23 @@
 "it":[["Am Anfang war das Geld der einzige Grund für die WG.","c"],["Häufige Mieterwechsel bedeuten viel Arbeit.","b"],["Wohngemeinschaften zahlen meistens zuverlässig.","b"],["Wer nicht putzt, muss für alle kochen.","c"],["In einer WG lernt man, Kompromisse zu machen.","a"],["Laute Partys führen zu Beschwerden der Nachbarn.","b"],["Senioren-WGs sind billiger als ein Altenheim.","b"],["In seiner WG wohnt auch ein älterer Mann.","c"]]},
 "S1":{"task":"Sie sind vor einem Monat in eine neue Stadt gezogen. Ein Freund / Eine Freundin hat Ihnen beim Umzug geholfen.","points":["Bedanken Sie sich und beschreiben Sie: Wie gefällt Ihnen die neue Wohnung?","Begründen Sie: Was finden Sie in der neuen Stadt besonders gut?","Machen Sie einen Vorschlag für einen Besuch."],"model":"Lieber Marco,\nvielen Dank noch einmal für deine Hilfe beim Umzug! Ohne dich hätte ich das nie geschafft. Die Wohnung gefällt mir sehr gut: Sie ist hell, ruhig und hat einen kleinen Balkon. Besonders gut finde ich in der neuen Stadt die vielen Parks, weil ich dort nach der Arbeit joggen kann. Hast du Lust, mich im nächsten Monat zu besuchen? Wir könnten am Samstag zusammen kochen und am Sonntag eine Radtour machen. Ich freue mich auf deine Antwort!\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Wohnen in der Stadt oder auf dem Land?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Bernd","when":"03.03. · 20:14 Uhr","text":"Ich verstehe nicht, warum alle in die Stadt ziehen. Die Mieten sind viel zu hoch, es gibt Lärm und schlechte Luft. Auf dem Land hat man Ruhe, Natur und mehr Platz für die Familie."},"model":"Hallo Bernd,\nich bin nur teilweise deiner Meinung. Natürlich sind die Mieten in der Stadt hoch, und es ist oft laut. Aber für mich hat die Stadt viele Vorteile: Ich kann zu Fuß zur Arbeit gehen, es gibt Kinos, Kurse und gute Ärzte. Auf dem Land braucht man fast immer ein Auto, und das ist auch teuer. Meine Schwester wohnt auf dem Dorf und fährt jeden Tag eine Stunde zur Arbeit. Deshalb finde ich, dass beides Vor- und Nachteile hat."},
-"S3":{"task":"Ihr Vermieter, Herr Schubert, möchte am Donnerstag um 10 Uhr in Ihre Wohnung kommen, um die Fenster zu kontrollieren. Zu diesem Termin können Sie aber nicht zu Hause sein.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht da sein können, und schlagen Sie einen anderen Termin vor."],"model":"Sehr geehrter Herr Schubert,\nvielen Dank für Ihre Nachricht. Leider kann ich am Donnerstag um 10 Uhr nicht zu Hause sein, weil ich einen wichtigen Termin bei der Arbeit habe. Es tut mir leid. Wäre Ihnen Freitag ab 15 Uhr recht?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihr Vermieter, Herr Schubert, möchte am Donnerstag um 10 Uhr in Ihre Wohnung kommen, um die Fenster zu kontrollieren. Zu diesem Termin können Sie aber nicht zu Hause sein.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht da sein können, und schlagen Sie einen anderen Termin vor."],"model":"Sehr geehrter Herr Schubert,\nvielen Dank für Ihre Nachricht. Leider kann ich am Donnerstag um 10 Uhr nicht zu Hause sein, weil ich einen wichtigen Termin bei der Arbeit habe. Es tut mir leid. Wäre Ihnen Freitag ab 15 Uhr recht?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Eigentlich wollte ich nie aus meiner kleinen Heimatstadt weg, aber dann hat mir meine Firma eine Stelle in der neuen Filiale angeboten.",
+  "2": "So habe ich eine kleine Zweizimmerwohnung im dritten Stock bekommen, ohne Makler und ohne Provision.",
+  "3": "Einen Aufzug gibt es zwar nicht, aber dafür einen Balkon mit Blick auf den Schlossberg.",
+  "4": "Mein Bruder hatte einen Transporter gemietet, aber am Samstagmorgen ist er krank geworden.",
+  "5": "Wir haben den ganzen Tag Kisten getragen und abends zusammen Pizza auf dem Boden gegessen, weil der Tisch noch nicht aufgebaut war.",
+  "6": "Jetzt fehlen mir eigentlich nur noch Kontakte.",
+  "7": "Studierende wohnen kostenlos bei älteren Menschen.",
+  "8": "Damit es funktioniert, führt das Team vorher mit beiden Seiten lange Gespräche.",
+  "9": "„Die meisten bleiben länger als geplant.",
+  "10": "Das Straßenfest gibt es seit zehn Jahren – organisiert wird es nicht von der Stadt, sondern von den Bewohnern selbst.",
+  "11": "„Wir wollten einfach wissen, wer eigentlich neben uns wohnt.“",
+  "12": "Die Stadt unterstützt das Fest inzwischen mit Tischen und Bänken.",
+  "27": "Nach 23 Uhr darf nicht mehr gekocht werden, damit die Nachtruhe eingehalten wird.",
+  "28": "Lebensmittel bitte mit Namen und Datum beschriften.",
+  "29": "Für Feiern mit mehr als zehn Personen muss die Küche beim Hausmeister reserviert werden.",
+  "30": "Defekte Geräte melden Sie bitte sofort dem Hausmeister (Büro im Erdgeschoss, Mo–Fr 8–12 Uhr)."
+}
 }

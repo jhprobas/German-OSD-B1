@@ -32,5 +32,23 @@
 "it":[["Viele rufen bei Problemen sofort die Hausverwaltung an.","b"],["Wenn man sich kennt, kann man Probleme direkt ansprechen.","c"],["Sie kennt nur wenige ihrer Nachbarn.","a"],["Es gibt einmal im Monat ein Treffen im Hof.","c"],["Die Hausverwaltung stellt Möbel für Feste zur Verfügung.","b"],["Neue Familien freuen sich über Kontakt.","c"],["Probleme haben nichts mit der Herkunft zu tun.","b"],["Neue Mieter sollten sich bei den Nachbarn vorstellen.","b"]]},
 "S1":{"task":"Sie haben eine neue Nachbarin / einen neuen Nachbarn, die / der Ihnen sehr geholfen hat. Ein Freund / Eine Freundin möchte wissen, wie es Ihnen in der neuen Wohnung geht.","points":["Beschreiben Sie: Wie ist Ihr neuer Nachbar / Ihre neue Nachbarin?","Begründen Sie: Warum ist eine gute Nachbarschaft für Sie wichtig?","Machen Sie einen Vorschlag für einen Besuch."],"model":"Liebe Clara,\nvielen Dank für deine Nachricht! Mir geht es in der neuen Wohnung sehr gut, auch wegen meiner Nachbarin, Frau Berger. Sie ist schon über siebzig, aber sehr aktiv. Am ersten Tag hat sie mir Kuchen gebracht und alles über das Viertel erzählt. Eine gute Nachbarschaft ist für mich sehr wichtig, weil meine Familie weit weg wohnt. Möchtest du mich am nächsten Wochenende besuchen? Dann stelle ich dir Frau Berger vor.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Brauchen wir mehr Gemeinschaft in der Stadt?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Thomas","when":"05.09. · 20:20 Uhr","text":"Früher kannten sich alle Nachbarn und haben sich geholfen. Heute lebt jeder für sich allein. Ich finde das sehr traurig. Was kann man dagegen tun?"},"model":"Hallo Thomas,\nich verstehe dich gut. Auch ich habe am Anfang in meinem Haus niemanden gekannt. Meiner Meinung nach muss man aber selbst den ersten Schritt machen. Zum Beispiel habe ich nach meinem Einzug alle Nachbarn zu Tee und bengalischen Süßigkeiten eingeladen. Fünf Familien sind gekommen, und jetzt helfen wir uns oft. Außerdem gibt es in vielen Städten Straßenfeste oder Nachbarschaftsvereine. Deshalb glaube ich, dass Gemeinschaft auch heute möglich ist."},
-"S3":{"task":"Ihre Nachbarin, Frau Schulte, feiert am Samstagabend eine Party. Die Musik war beim letzten Mal sehr laut, und Sie müssen am Sonntag früh arbeiten.","points":["Schreiben Sie höflich, worum Sie bitten.","Begründen Sie Ihre Bitte."],"model":"Sehr geehrte Frau Schulte,\nich habe gelesen, dass Sie am Samstag eine Feier machen. Ich wünsche Ihnen viel Spaß! Ich hätte nur eine Bitte: Könnten Sie die Musik ab 22 Uhr etwas leiser machen? Ich muss am Sonntag sehr früh arbeiten. Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihre Nachbarin, Frau Schulte, feiert am Samstagabend eine Party. Die Musik war beim letzten Mal sehr laut, und Sie müssen am Sonntag früh arbeiten.","points":["Schreiben Sie höflich, worum Sie bitten.","Begründen Sie Ihre Bitte."],"model":"Sehr geehrte Frau Schulte,\nich habe gelesen, dass Sie am Samstag eine Feier machen. Ich wünsche Ihnen viel Spaß! Ich hätte nur eine Bitte: Könnten Sie die Musik ab 22 Uhr etwas leiser machen? Ich muss am Sonntag sehr früh arbeiten. Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Ich hatte einen Arbeitsvertrag als Krankenpfleger, einen Koffer und ein bisschen Angst.",
+  "2": "Mein Deutsch war damals auf A2-Niveau – im Kurs in Ankara hatte es gut geklappt, aber am ersten Tag im Krankenhaus habe ich fast nichts verstanden.",
+  "3": "Schwieriger war es mit den Patienten, besonders mit den älteren, die Hessisch sprechen.",
+  "4": "Sie ist Rentnerin und hat mich zu jedem Amt begleitet.",
+  "5": "Nächsten Monat kommt meine Frau mit unserer Tochter nach.",
+  "6": "Ich habe eine größere Wohnung gefunden – im selben Haus, damit wir Frau Hoffmann nicht verlieren.",
+  "7": "Kinderlärm muss man zum Beispiel grundsätzlich akzeptieren, erklärt Rechtsanwältin Petra Lohmann.",
+  "8": "In den meisten Hausordnungen gilt zwischen 22 und 6 Uhr Nachtruhe.",
+  "9": "Lohmann rät, vor dem Gang zum Anwalt immer zuerst das Gespräch zu suchen.",
+  "10": "Wer sich darauf setzt, zeigt: „Ich habe Lust, mit jemandem zu sprechen.“",
+  "11": "Besonders ältere Menschen, die allein leben, nutzen die Bänke. Aber auch Studierende und junge Mütter setzen sich gern dazu.",
+  "12": "Im nächsten Jahr sollen in allen Stadtteilen solche Bänke stehen.",
+  "27": "Die Mittagsruhe gilt von 13 bis 15 Uhr, die Nachtruhe von 22 bis 7 Uhr.",
+  "28": "Fahrräder, Kinderwagen und Schuhe dürfen dort nicht abgestellt werden, weil das Treppenhaus ein Fluchtweg ist.",
+  "29": "Grillen auf dem Balkon ist nur mit Elektrogrill erlaubt.",
+  "30": "Für Hunde und Katzen braucht man die schriftliche Erlaubnis der Hausverwaltung."
+}
 }

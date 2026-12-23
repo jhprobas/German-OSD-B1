@@ -128,3 +128,4 @@
 - 2026-12-22: 2.0 app: Redemittel (115 sentences by situation) and Wendungen (180 expressions, 12 topics) with audio, search and quizzes; own texts replace the old 743-item list.
 - 2026-12-23: 2.0 app: Tipps & Tricks (5 lessons with quizzes, own tips), streak day fixed for Dhaka time, onboarding text corrected; UX audit and test plan written (link in REDESIGN.md).
 - 2026-12-23: new practice set 29 „Handwerker und Reparaturen“
+- 2026-12-23: highlighter added to 2.0 (Lesen, Hören); proof sentences for all 28 own sets (448) in 1.x and 2.0; set 29 synced to 2.0.

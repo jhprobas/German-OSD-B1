@@ -32,5 +32,23 @@
 "it":[["Fertiggerichte haben wenig Geschmack.","b"],["Viele Fertiggerichte enthalten zu viel Salz und Zucker.","c"],["Viele Menschen sind nach der Arbeit zu müde zum Kochen.","a"],["Es gibt Rezepte, die schnell und einfach sind.","b"],["Tiefkühlgemüse kann viele Vitamine haben.","c"],["Man sollte die Zutatenliste lesen.","c"],["Kinder lernen das Kochen nicht mehr.","b"],["Er kocht am Wochenende mit seinen Kindern.","a"]]},
 "S1":{"task":"Sie haben letzte Woche einen Kochkurs gemacht. Ein Freund / Eine Freundin hat Ihnen den Kurs geschenkt.","points":["Bedanken Sie sich und beschreiben Sie: Was haben Sie gekocht?","Begründen Sie: Was war besonders gut oder schwierig?","Machen Sie einen Vorschlag für ein gemeinsames Essen."],"model":"Liebe Marie,\nvielen Dank für dein tolles Geschenk! Der Kochkurs war wunderbar. Wir haben drei italienische Gerichte gekocht: eine Suppe, frische Nudeln und Tiramisu. Besonders gut fand ich die Nudeln, weil ich nie gedacht hätte, dass man sie so leicht selbst machen kann. Schwierig war nur das Tiramisu, denn es war am Ende ein bisschen zu flüssig. Darf ich dich nächsten Samstag zum Essen einladen? Dann koche ich alles für dich!\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Ist gesundes Essen zu teuer?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Sandra","when":"11.10. · 18:55 Uhr","text":"Bio-Gemüse, frischer Fisch, Vollkornbrot – das kann sich eine normale Familie doch nicht leisten! Deshalb essen viele Menschen ungesund. Der Staat sollte gesunde Lebensmittel billiger machen."},"model":"Hallo Sandra,\nich bin teilweise deiner Meinung. Bio-Produkte und Fisch sind wirklich teuer, und das ist für Familien mit wenig Geld ein Problem. Aber ich finde, dass gesundes Essen nicht immer teuer sein muss. Zum Beispiel sind Linsen, Reis, Kartoffeln und Gemüse der Saison ziemlich billig. Ich koche oft Dal mit Reis, das kostet fast nichts und ist sehr gesund. Trotzdem wäre es gut, wenn der Staat Obst und Gemüse billiger machen würde."},
-"S3":{"task":"Sie haben beim Partyservice von Herrn Albers ein Buffet für 20 Personen für Samstag bestellt. Jetzt kommen nur 12 Gäste.","points":["Informieren Sie Herrn Albers höflich über die Änderung.","Bitten Sie ihn, die Bestellung zu ändern."],"model":"Sehr geehrter Herr Albers,\nich habe bei Ihnen für Samstag ein Buffet für 20 Personen bestellt. Leider kommen nur 12 Gäste, weil einige krank sind. Könnten Sie die Bestellung bitte ändern? Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben beim Partyservice von Herrn Albers ein Buffet für 20 Personen für Samstag bestellt. Jetzt kommen nur 12 Gäste.","points":["Informieren Sie Herrn Albers höflich über die Änderung.","Bitten Sie ihn, die Bestellung zu ändern."],"model":"Sehr geehrter Herr Albers,\nich habe bei Ihnen für Samstag ein Buffet für 20 Personen bestellt. Leider kommen nur 12 Gäste, weil einige krank sind. Könnten Sie die Bestellung bitte ändern? Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Ein Café in meinem Viertel ist am Wochenende abends geschlossen, und die Besitzerin hat mir die Küche für einen Abend vermietet.",
+  "2": "Ich habe bengalisches Essen gekocht, so wie bei meiner Mutter in Dhaka.",
+  "3": "Meine beste Freundin Jule hat mir beim Schneiden geholfen und am Abend serviert.",
+  "4": "Ich hatte mit zwanzig Gästen gerechnet, aber es kamen fünfunddreißig!",
+  "5": "Um neun Uhr war der Reis alle, und ich musste schnell neuen kochen.",
+  "6": "Ich habe ja gesagt – im Dezember mache ich einen Abend mit Süßigkeiten aus Bangladesch.",
+  "7": "Freiwillige holen bei Bäckereien und Supermärkten Lebensmittel ab, die nicht mehr verkauft werden können, aber noch gut sind.",
+  "8": "Jeder darf dort etwas hineinlegen oder herausnehmen, ganz ohne Geld.",
+  "9": "Fleisch, Fisch und rohe Eier dürfen nicht in die Fair-Teiler.",
+  "10": "„Das Essen kam lauwarm an und hat den Kindern nicht geschmeckt“, erzählt Bürgermeister Franz Holzer.",
+  "11": "Jetzt kochen fünf Frauen aus dem Ort abwechselnd in der Küche des Pfarrhauses – mit Gemüse von den Bauern aus der Umgebung.",
+  "12": "Und manchmal dürfen sie selbst mitkochen – am liebsten Kaiserschmarrn.",
+  "27": "Die Auswahl des Menüs muss spätestens eine Woche vorher erfolgen.",
+  "28": "Diese wird bei der Rechnung abgezogen.",
+  "29": "Plätze auf der Terrasse können nicht reserviert werden; sie werden nach Ankunft vergeben.",
+  "30": "Wir berechnen dafür 2 Euro pro Person."
+}
 }

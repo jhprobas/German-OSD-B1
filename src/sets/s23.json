@@ -32,5 +32,23 @@
 "it":[["Früher hat er auf dem Amt viel Zeit verloren.","c"],["Vieles wird heute schneller erledigt als vor zehn Jahren.","b"],["Die Öffnungszeiten sind für manche Berufe ungünstig.","c"],["Man sollte sich vor dem Besuch im Internet informieren.","b"],["Er musste wegen falscher Unterlagen ein zweites Mal ins Amt.","a"],["Die Formulare sind schwer zu verstehen.","c"],["Eine einfachere Sprache wäre für alle gut.","a"],["Die Mitarbeiterinnen werden manchmal ungerecht behandelt.","b"]]},
 "S1":{"task":"Ein Freund / Eine Freundin zieht bald in Ihre Stadt und möchte wissen, wie die Anmeldung auf dem Amt funktioniert.","points":["Beschreiben Sie: Wie war Ihre eigene Anmeldung?","Begründen Sie: Welchen Tipp geben Sie und warum?","Machen Sie einen Vorschlag für ein Treffen."],"model":"Lieber Daniel,\nschön, dass du bald hier wohnst! Meine Anmeldung war ganz einfach. Ich bin zum Gemeindeamt gegangen, habe den Meldezettel und meinen Ausweis abgegeben und war nach zehn Minuten fertig. Mein Tipp: Geh gleich in der Früh hin, weil später viele Leute warten. Außerdem hast du nur drei Tage Zeit. Wollen wir uns nach deinem Umzug treffen? Ich könnte dir am Wochenende die Stadt zeigen.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Braucht man im Amt noch Schalter?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Nadine","when":"16.12. · 19:05 Uhr","text":"Schalter sind völlig altmodisch! Wer heute noch persönlich aufs Amt geht, verschwendet seine eigene Zeit und die der Mitarbeiter. Im Internet geht alles viel einfacher."},"model":"Hallo Nadine,\nich finde auch, dass Anträge im Internet praktisch sind, weil man Zeit spart. Trotzdem bin ich nicht deiner Meinung. Nicht alle Menschen haben einen Computer oder verstehen die Formulare gut. Als ich neu in der Stadt war, hatte ich viele Fragen. Eine Mitarbeiterin am Schalter hat mir alles in Ruhe erklärt, und das hat mir sehr geholfen. Deshalb sollte es beides geben: Anträge im Internet und Menschen, die persönlich helfen.\nViele Grüße\nJahid"},
-"S3":{"task":"Sie haben am Dienstag um 10 Uhr einen Termin im Gemeindeamt bei Herrn Wimmer. An diesem Vormittag müssen Sie aber arbeiten, weil eine Kollegin krank ist.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrter Herr Wimmer,\nleider kann ich am Dienstag um 10 Uhr nicht zu Ihnen kommen, weil ich für eine kranke Kollegin arbeiten muss. Es tut mir sehr leid. Hätten Sie vielleicht am Donnerstagnachmittag Zeit für mich?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben am Dienstag um 10 Uhr einen Termin im Gemeindeamt bei Herrn Wimmer. An diesem Vormittag müssen Sie aber arbeiten, weil eine Kollegin krank ist.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrter Herr Wimmer,\nleider kann ich am Dienstag um 10 Uhr nicht zu Ihnen kommen, weil ich für eine kranke Kollegin arbeiten muss. Es tut mir sehr leid. Hätten Sie vielleicht am Donnerstagnachmittag Zeit für mich?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Beim Aussteigen ist meine Geldbörse auf dem Sitz liegen geblieben.",
+  "2": "Zuerst habe ich sofort bei der Bank angerufen und die Karte sperren lassen.",
+  "3": "Der Mitarbeiter war sehr nett, aber er hatte noch nichts für mich.",
+  "4": "Noch am selben Tag habe ich im Internet einen Termin beim Magistrat gebucht, ohne den geht es dort nämlich nicht.",
+  "5": "Über das Foto bin ich am glücklichsten, denn davon gibt es keine Kopie.",
+  "6": "Das Geld war nicht mehr drin, aber alles andere schon.",
+  "7": "Alle zwei Wochen bleibt er für einen Vormittag in jedem Dorf stehen.",
+  "8": "Nur Reisepässe kann man im Bus nicht beantragen, weil dafür besondere Geräte nötig sind.",
+  "9": "„Manche kommen ohne Frage, nur zum Reden“, erzählt eine Mitarbeiterin und lacht.",
+  "10": "Am Donnerstag sind die Schalter bis 19 Uhr geöffnet.",
+  "11": "Stattdessen bleibt das Amt nun am Freitagnachmittag geschlossen.",
+  "12": "Nach einem Jahr will die Stadt zählen, wie viele Personen am Donnerstagabend gekommen sind, und erst dann entscheiden.",
+  "27": "Wenn Sie neu in unsere Gemeinde ziehen, müssen Sie sich innerhalb von drei Tagen anmelden.",
+  "28": "Für einen neuen Reisepass brauchen Sie einen Termin, den Sie telefonisch oder online vereinbaren.",
+  "29": "Sie können bar oder mit Karte bezahlen.",
+  "30": "Fällt ein Termin auf einen Feiertag, werden die Tonnen am nächsten Werktag abgeholt."
+}
 }

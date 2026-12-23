@@ -32,5 +32,23 @@
 "it":[["Viele Menschen merken nicht, dass sie KI benutzen.","b"],["Ein Programm untersucht im Krankenhaus Röntgenbilder.","c"],["Sie hat Angst, dass Maschinen über Menschen entscheiden.","a"],["Am Ende entscheidet immer der Arzt.","c"],["KI kann wegen schlechter Daten Fehler machen.","b"],["Es entstehen auch neue Berufe.","b"],["In der Pflege kann KI Menschen nicht ersetzen.","c"],["Kinder sollen lernen, Antworten von KI zu prüfen.","b"]]},
 "S1":{"task":"Sie haben einem älteren Nachbarn / einer älteren Nachbarin geholfen, ein neues Handy zu benutzen. Ein Freund / Eine Freundin möchte wissen, wie es war.","points":["Beschreiben Sie: Was haben Sie Ihrem Nachbarn / Ihrer Nachbarin gezeigt?","Begründen Sie: Was war einfach und was war schwierig?","Machen Sie einen Vorschlag, wie Sie zusammen älteren Menschen helfen können."],"model":"Liebe Sara,\nam Samstag habe ich meiner Nachbarin, Frau Lehmann, mit ihrem neuen Handy geholfen. Ich habe ihr gezeigt, wie man telefoniert, Fotos macht und Nachrichten schreibt. Das Telefonieren war ganz einfach für sie. Schwierig waren die Nachrichten, weil die Buchstaben auf dem Bildschirm sehr klein sind. Am Ende hat sie ihrer Enkelin ein Foto geschickt und war sehr glücklich! Wollen wir zusammen im Seniorenzentrum eine Handy-Sprechstunde anbieten? Was meinst du?\nViele Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Brauchen wir überall Technik?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Elke","when":"06.02. · 19:40 Uhr","text":"Überall muss man heute Apps benutzen: für den Arzttermin, für das Parkticket, für die Bank. Ältere Menschen ohne Smartphone werden einfach vergessen. Das finde ich unfair!"},"model":"Hallo Elke,\nich bin deiner Meinung. Technik macht vieles einfacher, aber nicht alle Menschen können sie benutzen. Meine Tante zum Beispiel hat kein Smartphone und konnte letzten Monat keinen Termin beim Bürgeramt bekommen, weil das nur online möglich war. Das finde ich nicht richtig. Meiner Meinung nach sollte es immer auch eine Möglichkeit ohne Internet geben, zum Beispiel am Telefon oder am Schalter. Außerdem könnten Kurse für Senioren helfen."},
-"S3":{"task":"Ihr Laptop ist kaputt. Sie haben ihn vor drei Monaten bei der Firma TechWorld gekauft. Schreiben Sie an Herrn Wagner vom Kundenservice.","points":["Beschreiben Sie höflich das Problem.","Fragen Sie, was Sie jetzt tun sollen."],"model":"Sehr geehrter Herr Wagner,\nvor drei Monaten habe ich bei Ihnen einen Laptop gekauft. Seit gestern funktioniert der Bildschirm leider nicht mehr. Der Laptop hat noch Garantie. Können Sie mir bitte sagen, wo ich ihn abgeben kann?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihr Laptop ist kaputt. Sie haben ihn vor drei Monaten bei der Firma TechWorld gekauft. Schreiben Sie an Herrn Wagner vom Kundenservice.","points":["Beschreiben Sie höflich das Problem.","Fragen Sie, was Sie jetzt tun sollen."],"model":"Sehr geehrter Herr Wagner,\nvor drei Monaten habe ich bei Ihnen einen Laptop gekauft. Seit gestern funktioniert der Bildschirm leider nicht mehr. Der Laptop hat noch Garantie. Können Sie mir bitte sagen, wo ich ihn abgeben kann?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Ich bin 67 und war zuerst ziemlich skeptisch.",
+  "2": "Er erinnert mich auch daran, meine Tabletten zu nehmen, und spielt meine Lieblingsmusik aus den Sechzigern.",
+  "3": "Am liebsten benutze ich ihn aber in der Küche:",
+  "4": "Manchmal versteht er mich nicht, besonders wenn ich Dialekt spreche.",
+  "5": "Und einmal hat er mitten in der Nacht plötzlich angefangen zu reden, weil im Fernsehen ein ähnliches Wort gesagt wurde.",
+  "6": "Darum schalte ich das Mikrofon aus, wenn Besuch kommt.",
+  "7": "Er ist etwa 1,20 Meter groß, kann sprechen und singen und spielt mit den Bewohnern Gedächtnisspiele.",
+  "8": "Besonders Menschen mit Demenz reagieren positiv auf ihn.",
+  "9": "Einige Angehörige finden es traurig, dass alte Menschen mit einer Maschine sprechen.",
+  "10": "Das Handy berechnet automatisch den günstigsten Preis für alle Fahrten eines Tages.",
+  "11": "Vor allem Touristen finden es praktisch, weil sie sich nicht mehr mit den verschiedenen Tarifen auskennen müssen.",
+  "12": "Die App weiß genau, wo man wann unterwegs war.",
+  "27": "Bitte bewahren Sie den Kassenbon gut auf; ohne Beleg ist keine Garantie möglich.",
+  "28": "Akkus sind nur für sechs Monate abgedeckt.",
+  "29": "Schäden durch Wasser, Stürze oder falsche Benutzung sind von der Garantie ausgeschlossen.",
+  "30": "Bitte sichern Sie Ihre Daten vor der Abgabe."
+}
 }

@@ -32,5 +32,23 @@
 "it":[["Das Dorf hat viele Einwohner verloren.","b"],["Junge Menschen suchen Kultur und Ausbildung in der Stadt.","c"],["Man sollte jungen Menschen nicht sagen, wo sie wohnen sollen.","a"],["Das Dorf bietet billige Grundstücke an.","b"],["Mit Homeoffice kann man vom Dorf aus arbeiten.","c"],["Die Bewohner führen selbst einen Laden.","b"],["Der Verkehr ist das größte Problem.","c"],["Die Mitfahrbank funktioniert gut.","b"]]},
 "S1":{"task":"Sie haben ein Wochenende bei Freunden auf dem Land verbracht. Ein anderer Freund / Eine andere Freundin wohnt auch auf dem Land und hat Sie eingeladen.","points":["Beschreiben Sie: Wie war Ihr Wochenende auf dem Land?","Begründen Sie: Möchten Sie selbst auf dem Land wohnen? Warum (nicht)?","Machen Sie einen Vorschlag für einen Besuch."],"model":"Liebe Emma,\nvielen Dank für deine Einladung! Letztes Wochenende war ich bei Freunden in einem kleinen Dorf in Bayern. Wir sind viel gewandert, haben im Garten gegrillt und abends die Sterne angeschaut. Es war sehr erholsam. Trotzdem möchte ich nicht auf dem Land wohnen, weil ich ohne Auto dort nicht zur Arbeit komme. Ich würde dich aber sehr gern besuchen! Wie wäre es mit dem ersten Wochenende im Juni? Ich komme mit dem Zug.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Großstadt – nur für junge Leute?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Klaus","when":"25.05. · 20:30 Uhr","text":"In der Großstadt ist es laut, hektisch und anonym. Niemand kennt seine Nachbarn. Für Familien und ältere Menschen ist die Stadt kein guter Ort zum Leben."},"model":"Hallo Klaus,\nich bin nicht deiner Meinung. Natürlich ist es in der Stadt manchmal laut. Aber gerade für Familien und ältere Menschen hat die Stadt viele Vorteile: Ärzte, Schulen und Geschäfte sind ganz in der Nähe, und man braucht kein Auto. Ich wohne in einem großen Haus in der Stadt, und ich kenne fast alle Nachbarn. Wir feiern sogar jedes Jahr ein Hoffest zusammen. Deshalb finde ich, dass man auch in der Stadt Gemeinschaft finden kann."},
-"S3":{"task":"Ihre Vermieterin, Frau Kraus, hat Sie gebeten, im Winter morgens den Schnee vor dem Haus zu räumen. Sie fahren aber zwei Wochen in den Urlaub.","points":["Informieren Sie Frau Kraus höflich über Ihren Urlaub.","Schlagen Sie eine Lösung vor."],"model":"Sehr geehrte Frau Kraus,\nich möchte Ihnen mitteilen, dass ich vom 20. Dezember bis zum 3. Januar im Urlaub bin. In dieser Zeit kann ich leider keinen Schnee räumen. Mein Nachbar, Herr Schulz, hat aber angeboten, das für mich zu machen. Ist das in Ordnung für Sie?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihre Vermieterin, Frau Kraus, hat Sie gebeten, im Winter morgens den Schnee vor dem Haus zu räumen. Sie fahren aber zwei Wochen in den Urlaub.","points":["Informieren Sie Frau Kraus höflich über Ihren Urlaub.","Schlagen Sie eine Lösung vor."],"model":"Sehr geehrte Frau Kraus,\nich möchte Ihnen mitteilen, dass ich vom 20. Dezember bis zum 3. Januar im Urlaub bin. In dieser Zeit kann ich leider keinen Schnee räumen. Mein Nachbar, Herr Schulz, hat aber angeboten, das für mich zu machen. Ist das in Ordnung für Sie?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Unsere Freunde haben uns für verrückt erklärt.",
+  "2": "Aber in Berlin haben wir für eine Zweizimmerwohnung fast so viel bezahlt wie jetzt für ein ganzes Haus mit Garten.",
+  "3": "Wir mussten uns deshalb ein Auto kaufen, obwohl wir das eigentlich nie wollten.",
+  "4": "Lukas fährt dreimal pro Woche mit dem Zug nach Berlin ins Büro.",
+  "5": "Am Anfang haben uns die Nachbarn etwas skeptisch angeschaut.",
+  "6": "Ehrlich gesagt das Kino und das vietnamesische Restaurant an unserer alten Ecke.",
+  "7": "Alle Bewohner sollen alles, was sie täglich brauchen, in 15 Minuten zu Fuß oder mit dem Rad erreichen können – Arbeit, Schule, Arzt, Supermarkt und Park.",
+  "8": "In Paris wurden dafür viele Straßen für Autos gesperrt und Schulhöfe am Wochenende für alle geöffnet.",
+  "9": "Kritiker befürchten aber, dass die Mieten in solchen attraktiven Vierteln stark steigen.",
+  "10": "Die Gemeinde Raabs an der Thaya hat im letzten Jahr 40 neue Einwohner bekommen – zum ersten Mal seit 30 Jahren mehr Zuzüge als Wegzüge.",
+  "11": "Viele Neubürger arbeiten im Homeoffice.",
+  "12": "Im Kindergarten wird der Platz knapp.",
+  "27": "In Mietshäusern kann diese Pflicht an die Mieter übertragen werden; das steht dann im Mietvertrag.",
+  "28": "Werktags muss der Gehweg zwischen 7 und 20 Uhr geräumt sein, an Sonn- und Feiertagen ab 8 Uhr.",
+  "29": "Streusalz darf nur bei Glatteis und auf Treppen benutzt werden, da es Bäume und Pflanzen schädigt.",
+  "30": "Wer verreist, muss selbst für eine Vertretung sorgen, zum Beispiel durch Nachbarn oder eine Firma."
+}
 }

@@ -578,5 +578,23 @@
    "Fragen Sie nach einem neuen Termin."
   ],
   "model": "Sehr geehrte Frau Dr. Bauer,\nleider kann ich am Dienstag nicht zu meinem Termin kommen, weil ich an diesem Tag eine wichtige Prüfung habe. Es tut mir sehr leid. Könnten Sie mir bitte einen neuen Termin in der nächsten Woche geben?\nMit freundlichen Grüßen\nJahid Hasan"
- }
+ },
+ "EV": {
+  "1": "Am Dienstag bin ich mit Husten, Halsschmerzen und Fieber aufgewacht.",
+  "2": "Hofer angerufen, aber die Assistentin hat gesagt, dass erst am Donnerstag ein Termin frei ist.",
+  "3": "Außerdem hat sie mich für eine Woche krankgeschrieben.",
+  "4": "Der Apotheker hat mir erklärt, dass ich die Tabletten dreimal am Tag nach dem Essen nehmen soll.",
+  "5": "Die Tabletten waren mit Rezept billig, den Tee musste ich aber selbst bezahlen.",
+  "6": "Das Fieber ist weg, und morgen will ich wieder arbeiten gehen.",
+  "7": "Dort beraten die Apothekerinnen und Apotheker kostenlos und empfehlen passende Medikamente.",
+  "8": "Zum Arzt sollte man gehen, wenn das Fieber länger als drei Tage dauert oder wenn man starke Schmerzen hat.",
+  "9": "Ohne sie muss man die Behandlung in der Praxis oft zuerst selbst bezahlen.",
+  "10": "Man ruft in der Praxis an und vereinbart einen Termin, und oft muss man dafür einige Tage warten.",
+  "11": "Wer plötzlich krank wird, kann in vielen Städten in eine Notfallpraxis gehen. Sie ist auch abends und am Wochenende geöffnet.",
+  "12": "Wer einen Termin nicht einhalten kann, muss ihn mindestens 24 Stunden vorher absagen. Sonst verlangen viele Praxen etwa 50 Franken, denn der Termin kann dann nicht mehr an einen anderen Patienten vergeben werden.",
+  "27": "Bitte vereinbaren Sie Ihren Termin telefonisch oder online.",
+  "28": "Wenn Sie die Karte vergessen haben, bitten wir Sie, die Behandlung zuerst selbst zu bezahlen.",
+  "29": "Sie sind am nächsten Tag ab 14 Uhr abholbereit.",
+  "30": "Wenn Sie länger als 30 Minuten warten, fragen Sie bitte an der Anmeldung nach."
+}
 }

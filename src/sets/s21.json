@@ -32,5 +32,23 @@
 "it":[["Wer immer mit dem Handy bezahlt, sieht sein Geld nicht mehr.","b"],["Ein eigenes Schulfach ist nicht notwendig.","c"],["Er hat selbst erst spät begonnen, seine Ausgaben zu notieren.","a"],["Jugendliche sollten einen Monat lang jede Ausgabe aufschreiben.","b"],["Für das Thema Geld sind die Eltern sehr wichtig.","c"],["Mitarbeiter der Bank gehen auch in Schulen.","b"],["Bei Besuchen in der Schule darf es keine Werbung geben.","c"],["Man sollte jeden Monat etwas sparen, auch wenn es wenig ist.","b"]]},
 "S1":{"task":"Sie haben vor Kurzem ein Konto bei einer Bank eröffnet. Ein Freund / Eine Freundin möchte auch eines eröffnen und bittet Sie um Rat.","points":["Beschreiben Sie: Wie war Ihr Besuch bei der Bank?","Begründen Sie: Warum haben Sie diese Bank gewählt?","Machen Sie einen Vorschlag, wie Sie helfen können."],"model":"Lieber Karim,\ndu möchtest ein Konto eröffnen? Das ist gar nicht schwer! Ich war letzte Woche bei der Bank neben dem Bahnhof. Die Beraterin war sehr freundlich und hat langsam gesprochen, so habe ich alles verstanden. Ich habe diese Bank gewählt, weil das Konto dort keine Gebühren kostet und die App einfach ist. Wenn du möchtest, kann ich mitkommen. Hast du am Freitagnachmittag Zeit? Vergiss deinen Pass nicht!\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Schreibt heute noch jemand Briefe?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Andrea","when":"10.12. · 19:45 Uhr","text":"Briefe sind doch völlig altmodisch. Eine Nachricht am Handy ist schneller und kostet fast nichts. Ich habe seit Jahren keinen Brief mehr geschrieben. Wozu auch?"},"model":"Hallo Andrea,\nich kann dich verstehen, denn auch ich schreibe meistens Nachrichten am Handy. Trotzdem bin ich nicht ganz deiner Meinung. Ein Brief ist etwas Persönliches, weil man sich dafür Zeit nimmt. Zum Beispiel hat sich meine Großmutter sehr über meine Postkarte gefreut und sie an die Wand gehängt. Eine Nachricht vergisst man schnell, aber einen Brief behält man oft viele Jahre. Deshalb finde ich, dass wir wenigstens zu besonderen Anlässen schreiben sollten."},
-"S3":{"task":"Sie haben morgen um 10 Uhr einen Termin bei Ihrem Bankberater, Herrn Gruber. Sie müssen aber plötzlich arbeiten und können nicht kommen.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrter Herr Gruber,\nleider kann ich morgen um 10 Uhr nicht zu unserem Termin kommen, weil ich plötzlich arbeiten muss. Es tut mir sehr leid. Hätten Sie vielleicht am Donnerstagnachmittag Zeit? Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben morgen um 10 Uhr einen Termin bei Ihrem Bankberater, Herrn Gruber. Sie müssen aber plötzlich arbeiten und können nicht kommen.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrter Herr Gruber,\nleider kann ich morgen um 10 Uhr nicht zu unserem Termin kommen, weil ich plötzlich arbeiten muss. Es tut mir sehr leid. Hätten Sie vielleicht am Donnerstagnachmittag Zeit? Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "„Auf welches Konto sollen wir Ihr Gehalt überweisen?“",
+  "2": "Dort war die Schlange so lang, dass ich wieder gehen musste.",
+  "3": "Am Abend habe ich online einen Termin gemacht, und das war viel besser.",
+  "4": "Den Meldezettel hatte ich leider zu Hause vergessen!",
+  "5": "Für Lehrlinge kostet das Konto keine Gebühren, das hat mich sehr gefreut.",
+  "6": "Die Karte ist nach fünf Tagen mit der Post gekommen, die Geheimzahl erst zwei Tage später in einem eigenen Brief.",
+  "7": "Im Waldviertel fährt deshalb seit dem Frühjahr ein Bus von Dorf zu Dorf, in dem man fast alles erledigen kann wie in einer normalen Bank: Geld abheben, Überweisungen machen oder sich beraten lassen.",
+  "8": "Jeden Ort besucht der Bus einmal pro Woche für zwei Stunden.",
+  "9": "Ob er länger als zwei Jahre fährt, hängt davon ab, wie viele Kunden ihn nutzen.",
+  "10": "Wer tagsüber arbeitet, kennt das Problem: Der Paketbote klingelt, aber niemand ist zu Hause.",
+  "11": "Für das Abholen hat man sieben Tage Zeit, sonst geht das Paket an den Absender zurück.",
+  "12": "Der Rentner Urs Meier aus Thun vermisst den Schalter in der Post: „Mit einem Automaten kann man nicht plaudern.“",
+  "27": "Bei höheren Beträgen müssen Sie Ihre Geheimzahl eingeben.",
+  "28": "An Automaten anderer Banken kann eine Gebühr verlangt werden.",
+  "29": "Lernen Sie Ihre Geheimzahl auswendig.",
+  "30": "Kommen Sie dann bitte mit einem Ausweis in eine Filiale."
+}
 }

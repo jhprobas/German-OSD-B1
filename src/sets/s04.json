@@ -32,5 +32,23 @@
 "it":[["Mit einer App kann sie kontrollieren, ob Kunden trainieren.","c"],["Manche Menschen bekommen durch die Zahlen Stress.","b"],["Eine Uhr hilft ihr, sich mehr zu bewegen.","a"],["Viele Leute bewegen sich im Alltag zu wenig.","c"],["Die Geräte machen bei der Messung Fehler.","b"],["Viele Firmen verkaufen die Daten weiter.","b"],["Es gibt Apps, die Stürze verhindern helfen.","c"],["In einer Sportgruppe trifft man auch andere Menschen.","b"]]},
 "S1":{"task":"Sie haben vor Kurzem mit einem neuen Sport angefangen. Ein Freund / Eine Freundin hat Sie gefragt, wie es Ihnen damit geht.","points":["Beschreiben Sie: Welchen Sport machen Sie und wie oft?","Begründen Sie: Warum macht Ihnen dieser Sport Spaß?","Machen Sie einen Vorschlag, wie Sie zusammen Sport machen können."],"model":"Liebe Julia,\nvielen Dank für deine Nachricht! Seit einem Monat gehe ich zweimal pro Woche zum Schwimmen, immer am Montag und am Donnerstag nach der Arbeit. Das macht mir viel Spaß, weil ich danach total entspannt bin. Außerdem habe ich keine Rückenschmerzen mehr. Hast du nicht Lust, einmal mitzukommen? Wir könnten am Samstagvormittag zusammen ins Hallenbad gehen und danach in einem Café frühstücken. Was meinst du?\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Mehr Sport in der Schule“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Markus","when":"18.04. · 19:47 Uhr","text":"Drei Stunden Sport pro Woche in der Schule sind zu viel. Die Kinder sollen lieber Mathe und Sprachen lernen. Sport kann man auch in der Freizeit im Verein machen."},"model":"Hallo Markus,\nich bin nicht deiner Meinung. Meiner Meinung nach ist Sport in der Schule sehr wichtig, weil viele Kinder in ihrer Freizeit nur vor dem Bildschirm sitzen. Nicht alle Familien können einen Sportverein bezahlen. Zum Beispiel hat mein Neffe erst in der Schule Basketball kennengelernt, und jetzt spielt er jeden Tag. Außerdem können Kinder nach der Bewegung besser lernen. Deshalb finde ich drei Stunden Sport pro Woche genau richtig."},
-"S3":{"task":"Ihr Trainer im Sportverein, Herr Graf, hat Sie für ein Turnier am Sonntag eingeplant. Sie können aber nicht teilnehmen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrter Herr Graf,\nvielen Dank, dass Sie mich für das Turnier am Sonntag eingeplant haben. Leider kann ich nicht teilnehmen, weil meine Familie an diesem Tag aus Bangladesch zu Besuch kommt. Das tut mir sehr leid. Beim nächsten Turnier bin ich gern dabei.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihr Trainer im Sportverein, Herr Graf, hat Sie für ein Turnier am Sonntag eingeplant. Sie können aber nicht teilnehmen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrter Herr Graf,\nvielen Dank, dass Sie mich für das Turnier am Sonntag eingeplant haben. Leider kann ich nicht teilnehmen, weil meine Familie an diesem Tag aus Bangladesch zu Besuch kommt. Das tut mir sehr leid. Beim nächsten Turnier bin ich gern dabei.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Damals hatte ich zehn Kilo zu viel, und nach zwei Stockwerken war ich außer Atem.",
+  "2": "Meine Ärztin hat mir dann ganz deutlich gesagt, dass ich mehr Sport machen muss.",
+  "3": "Allein hatte ich aber oft keine Lust.",
+  "4": "Die Gruppe trifft sich jeden Dienstag und Samstag im Park, und seitdem habe ich kaum ein Training verpasst.",
+  "5": "Ans Aufhören habe ich aber nicht gedacht.",
+  "6": "Nächstes Jahr möchte ich unter zwei Stunden bleiben.",
+  "7": "Die Aktion soll vor allem die 9000 Mitarbeiterinnen und Mitarbeiter motivieren, sich im Alltag mehr zu bewegen.",
+  "8": "In den ersten drei Monaten haben Zählgeräte gezeigt, dass ein Drittel mehr Menschen die Treppe benutzt.",
+  "9": "Patienten und Besucher sollen dagegen weiter den Aufzug nehmen.",
+  "10": "An der Gesamtschule Waldstraße in Kassel kochen seit einem Jahr die Schülerinnen und Schüler selbst.",
+  "11": "Inzwischen essen aber mehr Kinder in der Mensa als früher, weil sie stolz auf ihr eigenes Essen sind.",
+  "12": "Die Eltern zahlen pro Essen 3,50 Euro, genauso viel wie vorher.",
+  "27": "Eine halbe Stunde vor Schließung müssen alle Gäste das Wasser verlassen.",
+  "28": "Kinder unter 6 Jahren haben freien Eintritt, dürfen aber nur in Begleitung einer erwachsenen Person ins Bad.",
+  "29": "Bitte benutzen Sie die Schuhregale am Eingang.",
+  "30": "Essen dürfen Sie nur im Bistro und auf der Liegewiese."
+}
 }

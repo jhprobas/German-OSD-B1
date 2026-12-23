@@ -54,6 +54,16 @@ def conv(src, idx):
      {"n": 5, "title": L5['head'] + " · a, b oder c", "time": 10, "type": "abc", "intro": L5['intro'],
       "texts": [{"head": L5['head'], "sub": L5['sub'], "body": L5['body']}],
       "items": [{"n": 27 + i, "q": q, "o": o, "a": a, "t": 0} for i, (q, o, a) in enumerate(L5['it'])]}]
+    # EV: number of the task -> the exact sentence in the text that proves the answer (parts 1, 2 and 5). Marked yellow after hand-in.
+    ev = src.get('EV', {})
+    for p in lesen:
+        if p['type'] not in ('rf', 'abc'): continue
+        for it in p['items']:
+            q = ev.get(str(it['n']))
+            assert q, ('EV missing', idx, it['n'])
+            texts = p['texts'][it['t']:it['t'] + 1] if p['type'] == 'abc' else p['texts']
+            assert any(q in b for t in texts for b in t['body']), ('EV not in text', idx, it['n'], q)
+            it['ev'] = q
     for p in lesen:
         for it in p['items']:
             assert it['a'] in ('R', 'F', 'J', 'N', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', '0'), (idx, it)

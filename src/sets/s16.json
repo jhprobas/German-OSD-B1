@@ -32,5 +32,23 @@
 "it":[["Die Kinder haben sich lange ein Tier gewünscht.","b"],["Kinder mit Tieren haben seltener Allergien.","b"],["Sie fragt, ob die Eltern am Ende die Arbeit machen.","a"],["Sie kümmert sich meistens selbst um die Tiere.","c"],["Eltern sollten selbst bereit sein, sich um das Tier zu kümmern.","b"],["Kaninchen werden nicht gern hochgehoben.","b"],["Die Katze spielt gern mit den Kindern.","c"],["Eine Operation für die Katze war teuer.","c"]]},
 "S1":{"task":"Ein Freund / Eine Freundin hat Ihnen geschrieben, dass er / sie ein Haustier haben möchte. Sie haben selbst ein Haustier.","points":["Beschreiben Sie: Welches Tier haben Sie und wie ist das Leben mit ihm?","Begründen Sie: Welches Tier würden Sie Ihrem Freund / Ihrer Freundin empfehlen und warum?","Machen Sie einen Vorschlag für ein Treffen."],"model":"Liebe Lena,\ndanke für deine Nachricht! Wie du weißt, habe ich seit zwei Jahren eine Katze. Sie heißt Mimi und schläft fast den ganzen Tag auf dem Sofa. Am Abend spielt sie gern mit mir. Ich würde dir auch eine Katze empfehlen, weil du viel arbeitest und eine Katze auch allein bleiben kann. Ein Hund braucht viel mehr Zeit. Möchtest du Mimi am Samstag kennenlernen? Danach könnten wir zusammen ins Tierheim gehen.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Tiere in der Stadtwohnung?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Petra","when":"18.03. · 20:05 Uhr","text":"Ein Hund in einer kleinen Stadtwohnung ist Tierquälerei. Hunde brauchen viel Platz und einen Garten. Wer in der Stadt wohnt, sollte keinen Hund haben."},"model":"Hallo Petra,\nich bin nur teilweise deiner Meinung. Natürlich brauchen große Hunde viel Bewegung. Aber ich finde, dass nicht die Größe der Wohnung wichtig ist, sondern wie viel Zeit man mit dem Hund verbringt. Mein Nachbar wohnt in einer kleinen Wohnung, aber er geht dreimal am Tag lange mit seinem Hund im Park spazieren. Der Hund ist sehr glücklich. Deshalb finde ich: Auch in der Stadt kann man einen Hund haben, wenn man genug Zeit hat."},
-"S3":{"task":"Ihr Vermieter, Herr Bauer, hat Ihnen geschrieben, dass Ihr Hund tagsüber laut bellt, wenn Sie arbeiten. Die Nachbarn haben sich beschwert.","points":["Entschuldigen Sie sich höflich.","Schreiben Sie, was Sie gegen das Problem tun wollen."],"model":"Sehr geehrter Herr Bauer,\nvielen Dank für Ihre Nachricht. Es tut mir sehr leid, dass mein Hund die Nachbarn stört. Ab nächster Woche kommt eine Hundesitterin am Mittag und geht mit ihm spazieren. Außerdem besuchen wir eine Hundeschule.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihr Vermieter, Herr Bauer, hat Ihnen geschrieben, dass Ihr Hund tagsüber laut bellt, wenn Sie arbeiten. Die Nachbarn haben sich beschwert.","points":["Entschuldigen Sie sich höflich.","Schreiben Sie, was Sie gegen das Problem tun wollen."],"model":"Sehr geehrter Herr Bauer,\nvielen Dank für Ihre Nachricht. Es tut mir sehr leid, dass mein Hund die Nachbarn stört. Ab nächster Woche kommt eine Hundesitterin am Mittag und geht mit ihm spazieren. Außerdem besuchen wir eine Hundeschule.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Bruno ist drei Jahre alt und kommt aus dem Tierheim.",
+  "2": "Wir wollten schon lange ein Haustier, aber meine Eltern haben immer gesagt, dass ein Hund zu viel Arbeit ist.",
+  "3": "Bruno hatte Angst vor lauten Geräuschen und hat sich oft unter dem Sofa versteckt.",
+  "4": "Er schläft in meinem Zimmer, obwohl das eigentlich nicht erlaubt ist.",
+  "5": "Jeden Samstag gehen wir in eine Hundeschule, wo er lernt, an der Leine zu gehen und auf Befehle zu hören.",
+  "6": "Bruno mag keine Katzen.",
+  "7": "Der Honig wird jedes Jahr beim Weihnachtsmarkt verkauft, das Geld geht an ein Kinderheim.",
+  "8": "In der Stadt gibt es viele Gärten, Parks und Balkone mit unterschiedlichen Blumen.",
+  "9": "Wer anfangen möchte, sollte aber zuerst einen Kurs beim Imkerverein besuchen.",
+  "10": "Die Tiere fressen das Gras an steilen Hängen, wo Maschinen schlecht arbeiten können.",
+  "11": "„Ziegen fressen nicht alles gleichzeitig ab, deshalb bleiben Blumen für Insekten stehen“, erklärt Biologin Teresa Ganglberger.",
+  "12": "Die Stadt bittet allerdings darum, die Tiere nicht zu füttern, weil Brot und Süßigkeiten sie krank machen können.",
+  "27": "Bevor Sie ein Tier mitnehmen, müssen Sie es mindestens dreimal im Tierheim besuchen.",
+  "28": "Mieter brauchen eine schriftliche Erlaubnis des Vermieters, dass ein Hund oder eine Katze in der Wohnung leben darf.",
+  "29": "Wenn es nicht funktioniert, können Sie das Tier in dieser Zeit zurückbringen. Die Schutzgebühr wird aber nicht zurückgezahlt.",
+  "30": "Ein Mitarbeiter des Tierheims besucht Sie nach etwa zwei Monaten, um zu sehen, wie es dem Tier geht."
+}
 }

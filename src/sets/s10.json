@@ -32,5 +32,23 @@
 "it":[["Die Schule bezahlt die Tablets.","b"],["Die Schule muss auf den Beruf vorbereiten.","c"],["Kinder verbringen zu viel Zeit vor Bildschirmen.","a"],["Kinder sollten auch mit den Händen arbeiten.","c"],["In den ersten Schuljahren wird mit der Hand geschrieben.","b"],["Programmieren sollte ein Schulfach sein.","c"],["Es gibt zu wenig Lehrer für Informatik.","b"],["Firmen könnten den Schulen helfen.","c"]]},
 "S1":{"task":"Sie haben vor einem Monat einen Deutschkurs begonnen. Ein Freund / Eine Freundin möchte auch Deutsch lernen und fragt Sie nach dem Kurs.","points":["Beschreiben Sie: Wie ist der Kurs?","Begründen Sie: Würden Sie den Kurs empfehlen? Warum (nicht)?","Machen Sie einen Vorschlag, wie Ihr Freund / Ihre Freundin den Kurs kennenlernen kann."],"model":"Liebe Fatima,\nvielen Dank für deine Nachricht! Mein Deutschkurs ist wirklich gut. Wir sind zwölf Personen aus acht Ländern und lernen zweimal pro Woche am Abend. Ich kann dir den Kurs sehr empfehlen, weil die Lehrerin alles klar erklärt und wir viel sprechen. Nur die Hausaufgaben sind manchmal ziemlich viel. Möchtest du am Dienstag einfach mitkommen? Die Lehrerin erlaubt eine Probestunde, und danach können wir zusammen einen Tee trinken.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Lernt man eine Sprache besser im Kurs oder allein mit Apps?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Oliver","when":"20.02. · 21:30 Uhr","text":"Sprachkurse sind teuer und langweilig. Mit einer App kann ich lernen, wann ich will, und es kostet fast nichts. Ich brauche keine Lehrer mehr."},"model":"Hallo Oliver,\nich bin nicht deiner Meinung. Natürlich sind Apps praktisch, weil man überall lernen kann. Ich benutze auch jeden Tag eine App für neue Wörter. Aber meiner Meinung nach kann eine App einen Kurs nicht ersetzen. Im Kurs muss man sprechen, und die Lehrerin korrigiert die Fehler. Zum Beispiel habe ich erst im Kurs gelernt, wie man richtig über seine Meinung diskutiert. Deshalb finde ich: Die beste Lösung ist eine Mischung aus Kurs und App."},
-"S3":{"task":"Ihre Kursleiterin, Frau Haas, hat einen Ausflug ins Museum mit dem Deutschkurs am Samstag organisiert. Sie können aber nicht mitkommen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht mitkommen können."],"model":"Sehr geehrte Frau Haas,\nvielen Dank, dass Sie den Ausflug ins Museum organisiert haben. Leider kann ich am Samstag nicht mitkommen, weil mein Sohn an diesem Tag Geburtstag hat. Es tut mir sehr leid. Ich wünsche allen viel Spaß!\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihre Kursleiterin, Frau Haas, hat einen Ausflug ins Museum mit dem Deutschkurs am Samstag organisiert. Sie können aber nicht mitkommen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht mitkommen können."],"model":"Sehr geehrte Frau Haas,\nvielen Dank, dass Sie den Ausflug ins Museum organisiert haben. Leider kann ich am Samstag nicht mitkommen, weil mein Sohn an diesem Tag Geburtstag hat. Es tut mir sehr leid. Ich wünsche allen viel Spaß!\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Er hatte hier eine Stelle als Ingenieur bekommen, und alle Kollegen sprechen Englisch mit ihm.",
+  "2": "Die anderen Teilnehmer waren fast alle jünger als ich.",
+  "3": "Aber unsere Lehrerin, Frau Gruber, hat uns so viel Mut gemacht, dass ich mich bald wohlgefühlt habe.",
+  "4": "Ich arbeite seit einem Jahr zweimal pro Woche ehrenamtlich in einem Second-Hand-Laden.",
+  "5": "Heute ist mir das egal.",
+  "6": "Danach möchte ich eine Ausbildung als Kindergartenpädagogin beginnen – in Brasilien war ich nämlich Lehrerin.",
+  "7": "Sie besuchen Vorlesungen in Geschichte, Philosophie oder Biologie – ohne Prüfungen und ohne Abschluss.",
+  "8": "„Früher hatte ich keine Zeit zum Studieren, ich musste arbeiten und meine Familie versorgen“, erzählt Hildegard Baum, 74.",
+  "9": "Manche klagen, dass die Senioren in den Vorlesungen zu viele Fragen stellen.",
+  "10": "In den Sommerferien bietet die Technische Universität Wien ein zweiwöchiges Programm für Mädchen zwischen 12 und 16 Jahren an.",
+  "11": "Ziel ist es, mehr junge Frauen für technische Berufe zu begeistern.",
+  "12": "In diesem Jahr gab es fünfmal mehr Anmeldungen als Plätze.",
+  "27": "Studierende, Rentner und Arbeitslose erhalten gegen Nachweis eine Ermäßigung von 30 Prozent.",
+  "28": "Danach müssen Sie die volle Gebühr bezahlen, außer Sie finden eine Ersatzperson.",
+  "29": "Bei weniger als acht Anmeldungen kann der Kurs abgesagt werden.",
+  "30": "Wenn Sie mindestens 80 Prozent der Termine besucht haben, erhalten Sie auf Wunsch eine Bescheinigung."
+}
 }

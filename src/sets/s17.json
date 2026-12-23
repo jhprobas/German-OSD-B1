@@ -32,5 +32,23 @@
 "it":[["Die Zahl der Mitglieder ist gesunken.","c"],["Menschen engagieren sich heute auf andere Weise.","b"],["Mit Beruf und Familie hat man weniger Zeit.","a"],["Bei der Feuerwehr muss man regelmäßig üben.","c"],["Man sollte neue Gruppen von Menschen ansprechen.","b"],["Ehrenamt sollte bei der Rente zählen.","b"],["Manche Arbeitgeber lassen Feuerwehrleute nicht gern gehen.","c"],["Ein Ehrenamt macht viel Freude.","b"]]},
 "S1":{"task":"Sie helfen seit Kurzem ehrenamtlich in einer Organisation. Ein Freund / Eine Freundin möchte mehr darüber wissen.","points":["Beschreiben Sie: Wo helfen Sie und was machen Sie dort?","Begründen Sie: Warum gefällt Ihnen diese Arbeit?","Machen Sie einen Vorschlag, wie Ihr Freund / Ihre Freundin auch helfen kann."],"model":"Lieber Markus,\nseit einem Monat helfe ich jeden Samstag bei der Tafel in unserer Stadt. Ich sortiere Obst und Gemüse und gebe die Lebensmittel an die Menschen aus. Die Arbeit gefällt mir sehr, weil ich sehe, dass ich anderen wirklich helfen kann. Außerdem sind die anderen Helfer sehr nett. Hast du nicht auch Lust? Die Tafel sucht noch Fahrer, und du hast doch einen Führerschein. Komm doch nächsten Samstag einfach mit!\nViele Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Ehrenamt – sollte man dafür Geld bekommen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Frank","when":"02.09. · 21:45 Uhr","text":"Ich arbeite jede Woche zehn Stunden ehrenamtlich im Sportverein. Ich finde, dafür sollte man etwas Geld bekommen. Wer viel hilft, sollte auch etwas zurückbekommen."},"model":"Hallo Frank,\nich verstehe dich, aber ich bin nicht ganz deiner Meinung. Meiner Meinung nach ist ein Ehrenamt gerade deshalb besonders, weil man es freiwillig und ohne Geld macht. Wenn man bezahlt wird, ist es ein normaler Job. Natürlich sollten Ehrenamtliche ihre Kosten zurückbekommen, zum Beispiel für Fahrten. Bei mir ist es so: Ich helfe im Sprachcafé, und das schönste Geschenk ist, wenn jemand seine Prüfung schafft. Deshalb finde ich: Anerkennung ist wichtiger als Geld."},
-"S3":{"task":"Sie haben sich bei der Freiwilligenagentur als Helfer für ein Stadtfest gemeldet. Die Koordinatorin, Frau Neumann, hat Ihnen eine Aufgabe gegeben. Sie können aber nicht teilnehmen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht helfen können."],"model":"Sehr geehrte Frau Neumann,\nvielen Dank für Ihre Nachricht und die Aufgabe beim Stadtfest. Leider kann ich doch nicht helfen, weil meine Mutter krank ist und ich sie besuchen muss. Es tut mir sehr leid. Beim nächsten Fest bin ich gern dabei.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben sich bei der Freiwilligenagentur als Helfer für ein Stadtfest gemeldet. Die Koordinatorin, Frau Neumann, hat Ihnen eine Aufgabe gegeben. Sie können aber nicht teilnehmen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht helfen können."],"model":"Sehr geehrte Frau Neumann,\nvielen Dank für Ihre Nachricht und die Aufgabe beim Stadtfest. Leider kann ich doch nicht helfen, weil meine Mutter krank ist und ich sie besuchen muss. Es tut mir sehr leid. Beim nächsten Fest bin ich gern dabei.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Nach dem Abitur wusste ich nicht, was ich studieren sollte.",
+  "2": "Meine Mutter hat mir dann das FSJ vorgeschlagen.",
+  "3": "Wir haben jeden Freitag zusammen Fußball im Fernsehen geschaut und uns über unseren Lieblingsverein gestritten.",
+  "4": "Dafür durfte ich kostenlos in einem Zimmer im Haus wohnen.",
+  "5": "Außerdem hatte ich 25 Seminartage, an denen ich andere Freiwillige getroffen habe.",
+  "6": "Im Oktober beginne ich ein Studium der Sozialen Arbeit.",
+  "7": "Jede Woche kommen über 1500 Menschen – so viele wie nie zuvor.",
+  "8": "Dann bezahlt er für eine Tüte Lebensmittel symbolisch zwei Euro.",
+  "9": "Die Tafel sucht deshalb besonders jüngere Menschen, die zum Beispiel einmal pro Woche einen Lieferwagen fahren können.",
+  "10": "In 40 Grundschulen in Wien lesen jede Woche ehrenamtliche Lesepatinnen und Lesepaten mit Kindern, die Probleme beim Lesen haben.",
+  "11": "Die Paten sind meistens Pensionisten, aber auch Studierende.",
+  "12": "Viele Kinder lesen nach einem Jahr deutlich besser und leihen sich jetzt selbst Bücher aus der Schulbibliothek aus.",
+  "27": "Bevor Sie bei uns anfangen, führen wir ein persönliches Gespräch, um herauszufinden, welche Aufgabe zu Ihnen passt.",
+  "28": "Die Kosten dafür übernimmt der Verein.",
+  "29": "Wir bitten nur darum, dass Sie sich mindestens für drei Monate verpflichten, damit die Betreuung regelmäßig ist.",
+  "30": "Bitte sammeln Sie die Fahrkarten und geben Sie sie einmal im Monat im Büro ab."
+}
 }

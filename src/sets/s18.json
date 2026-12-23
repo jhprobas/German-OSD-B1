@@ -32,5 +32,23 @@
 "it":[["Die Arbeiterinnen verdienen sehr wenig.","b"],["Viele Familien brauchen billige Kinderkleidung.","c"],["Sie kauft selbst manchmal billige Kleidung.","a"],["Gute Kleidung hält lange.","b"],["Die Bio-Kollektion verkauft sich gut.","c"],["Zu viele neue Kollektionen sind ein Problem.","b"],["Man sollte Kleidung reparieren lassen.","b"],["Alte Kleidung kann man in den Filialen abgeben.","c"]]},
 "S1":{"task":"Sie haben für eine besondere Feier neue Kleidung gekauft. Ein Freund / Eine Freundin hat Sie beim Einkaufen begleitet.","points":["Bedanken Sie sich und beschreiben Sie: Wie war die Feier?","Begründen Sie: Was haben andere über Ihre Kleidung gesagt?","Machen Sie einen Vorschlag, wie Sie sich bedanken können."],"model":"Liebe Nora,\nnoch einmal danke, dass du mit mir einkaufen warst! Die Firmenfeier war sehr schön. Wir haben in einem eleganten Restaurant gegessen und später getanzt. Mein neuer blauer Anzug hat allen gefallen. Mein Chef hat sogar gesagt, dass ich sehr professionell aussehe. Ohne deine Hilfe hätte ich bestimmt den grauen gekauft, der viel langweiliger war. Darf ich dich am Wochenende zu einem Kaffee einladen? Ich kenne ein gemütliches Café in der Altstadt.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Ist Mode wichtig?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Bettina","when":"07.10. · 19:15 Uhr","text":"Ich finde, man sieht an der Kleidung, wer ein Mensch ist. Wer sich gut anzieht, bekommt mehr Respekt und hat mehr Erfolg im Beruf. Deshalb gebe ich viel Geld für Mode aus."},"model":"Hallo Bettina,\nich bin nur teilweise deiner Meinung. Natürlich ist der erste Eindruck wichtig, zum Beispiel bei einem Vorstellungsgespräch. Da ziehe ich mich auch ordentlich an. Aber ich finde nicht, dass teure Kleidung zeigt, wer ein Mensch ist. Mein bester Kollege trägt immer einfache T-Shirts, aber er ist der kreativste Designer in unserer Firma. Wichtiger als Mode sind Freundlichkeit und gute Arbeit. Deshalb gebe ich nicht viel Geld für Kleidung aus."},
-"S3":{"task":"Sie haben in einem Onlineshop eine Jacke gekauft. Leider ist sie zu klein. Schreiben Sie an den Kundenservice, Herrn Engel.","points":["Beschreiben Sie höflich das Problem.","Bitten Sie um einen Umtausch."],"model":"Sehr geehrter Herr Engel,\nletzte Woche habe ich bei Ihnen eine Winterjacke in Größe M bestellt. Leider ist die Jacke zu klein. Ich möchte sie gern gegen Größe L umtauschen. Können Sie mir bitte sagen, wie das funktioniert?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben in einem Onlineshop eine Jacke gekauft. Leider ist sie zu klein. Schreiben Sie an den Kundenservice, Herrn Engel.","points":["Beschreiben Sie höflich das Problem.","Bitten Sie um einen Umtausch."],"model":"Sehr geehrter Herr Engel,\nletzte Woche habe ich bei Ihnen eine Winterjacke in Größe M bestellt. Leider ist die Jacke zu klein. Ich möchte sie gern gegen Größe L umtauschen. Können Sie mir bitte sagen, wie das funktioniert?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Die Idee habe ich in einem Buch über Minimalismus gefunden.",
+  "2": "Aber niemand hat etwas gesagt!",
+  "3": "Ich habe vor allem Kleidung in Schwarz, Weiß und Blau gewählt, die man gut kombinieren kann.",
+  "4": "Ich habe mir dann eines von meiner Schwester geliehen.",
+  "5": "Früher war ich fast jede Woche shoppen.",
+  "6": "Die meisten werde ich jetzt auf dem Flohmarkt verkaufen oder spenden.",
+  "7": "Gründe sind niedrige Preise und der Umweltschutz.",
+  "8": "Für ein einziges T-Shirt aus Baumwolle braucht man etwa 2700 Liter Wasser.",
+  "9": "Kritiker sagen allerdings, dass diese Firmen gleichzeitig immer mehr neue, billige Kleidung produzieren.",
+  "10": "Eine Frauentracht besteht aus über zehn Teilen und braucht etwa 200 Arbeitsstunden.",
+  "11": "Oft wird eine Tracht über Generationen weitergegeben, und Brunner passt sie an.",
+  "12": "Seit dem Sommer macht die 19-jährige Lea Fässler bei ihr eine Lehre.",
+  "27": "Sie erhalten einen Gutschein oder können sofort einen anderen Artikel wählen.",
+  "28": "Damit kann der Beschenkte die Ware ebenfalls umtauschen.",
+  "29": "Hosen und Röcke kürzen wir für Sie kostenlos, wenn Sie sie bei uns gekauft haben.",
+  "30": "Bitte lassen Sie dafür Ihr Parkticket an der Kasse abstempeln."
+}
 }

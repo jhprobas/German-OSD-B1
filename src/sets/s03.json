@@ -32,5 +32,23 @@
 "it":[["Im Nebenjob lernen Jugendliche, Verantwortung zu übernehmen.","b"],["Jugendliche sollten höchstens acht Stunden pro Woche arbeiten.","c"],["Viele Jugendliche arbeiten wegen des Geldes.","a"],["Mit eigenem Geld lernt man, was Dinge kosten.","b"],["Manche Jugendliche müssen arbeiten, weil die Familie wenig Geld hat.","c"],["Viele Schüler kennen ihre Rechte nicht.","c"],["Junge und ältere Mitarbeiter verdienen gleich viel.","b"],["Ein Nebenjob kann bei der Wahl des Berufs helfen.","c"]]},
 "S1":{"task":"Sie haben vor zwei Wochen eine neue Arbeitsstelle angefangen. Ein Freund / Eine Freundin möchte wissen, wie es Ihnen geht.","points":["Beschreiben Sie: Was machen Sie in Ihrer neuen Arbeit?","Begründen Sie: Was gefällt Ihnen besonders gut oder nicht so gut?","Machen Sie einen Vorschlag für ein Treffen."],"model":"Liebe Anna,\nvielen Dank für deine Nachricht! Seit zwei Wochen arbeite ich jetzt als Designer in einer kleinen Agentur. Ich gestalte Webseiten und Apps für Kunden. Besonders gut gefallen mir meine Kollegen, weil sie sehr hilfsbereit sind und mir viel erklären. Nicht so gut finde ich den langen Weg zur Arbeit, denn ich fahre fast eine Stunde. Hast du am Samstag Zeit? Wir könnten zusammen frühstücken und ich erzähle dir mehr.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Sollte man im Beruf immer erreichbar sein?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Claudia","when":"12.10. · 21:03 Uhr","text":"Mein Chef schreibt mir auch am Wochenende Nachrichten und erwartet eine schnelle Antwort. Ich finde, nach Feierabend sollte das Handy für die Arbeit aus sein. Wir brauchen auch Zeit für die Familie!"},"model":"Hallo Claudia,\nich bin ganz deiner Meinung. Meiner Meinung nach braucht jeder Mensch Pausen, weil man sonst krank wird. Wenn man ständig Nachrichten vom Chef bekommt, kann man sich nicht richtig erholen. Bei mir ist es so: Nach 19 Uhr schaue ich keine beruflichen E-Mails mehr an. Am Anfang war das schwer, aber jetzt bin ich am Morgen viel motivierter. Natürlich gibt es Notfälle, dann kann man anrufen. Deshalb finde ich, dass Firmen klare Regeln machen sollten."},
-"S3":{"task":"Ihre Chefin, Frau Neumann, hat Sie zu einem Teamtreffen am Montag um 9 Uhr eingeladen. Sie können aber nicht pünktlich kommen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie später kommen und wann Sie da sind."],"model":"Sehr geehrte Frau Neumann,\nvielen Dank für die Einladung zum Teamtreffen. Leider kann ich am Montag nicht pünktlich um 9 Uhr da sein, weil ich einen Arzttermin habe. Es tut mir sehr leid. Ich komme gegen 10 Uhr.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihre Chefin, Frau Neumann, hat Sie zu einem Teamtreffen am Montag um 9 Uhr eingeladen. Sie können aber nicht pünktlich kommen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie später kommen und wann Sie da sind."],"model":"Sehr geehrte Frau Neumann,\nvielen Dank für die Einladung zum Teamtreffen. Leider kann ich am Montag nicht pünktlich um 9 Uhr da sein, weil ich einen Arzttermin habe. Es tut mir sehr leid. Ich komme gegen 10 Uhr.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Weil aber eine Kollegin an der Rezeption krank wurde, durfte ich ab der zweiten Woche auch Gäste begrüßen und Zimmer vergeben.",
+  "2": "Am Anfang hatte ich ziemlich Angst vor dem Telefon.",
+  "3": "Mein Chef, Herr Hofer, hat aber nie geschimpft.",
+  "4": "Zum Glück hat mich eine Kollegin jeden Morgen mit dem Auto mitgenommen.",
+  "5": "Am Wochenende musste ich nur zweimal arbeiten.",
+  "6": "Herr Hofer hat mir heute gesagt, dass ich im Sommer als Aushilfe wiederkommen kann.",
+  "7": "Eine Softwarefirma in Bielefeld hat vor zwei Jahren die Vier-Tage-Woche eingeführt.",
+  "8": "„Wir hatten große Probleme, neue Fachkräfte zu finden“, erzählt Geschäftsführerin Anja Krüger.",
+  "9": "Nur bei Notfällen ist am Freitag ein Kollege telefonisch erreichbar.",
+  "10": "Mit 49 Jahren hat er gekündigt und eine Lehre als Schreiner begonnen.",
+  "11": "Inzwischen hilft er ihnen bei Mathematik, und sie zeigen ihm die neuen Maschinen.",
+  "12": "Nach der Lehre möchte er eine eigene kleine Werkstatt eröffnen – am liebsten in seinem Heimatdorf im Emmental.",
+  "27": "In der Kernzeit von 9.30 bis 14.30 Uhr müssen alle Mitarbeitenden anwesend sein.",
+  "28": "Wer die Karte vergessen hat, meldet sich beim Empfang und trägt die Zeiten in eine Liste ein.",
+  "29": "Bis zu 40 Stunden können als freie Tage genommen werden.",
+  "30": "Im Krankheitsfall informieren Sie bitte vor Arbeitsbeginn telefonisch Ihre Abteilung."
+}
 }

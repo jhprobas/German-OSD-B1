@@ -520,6 +520,13 @@
    "w": 1440,
    "h": 900,
    "title": "Tipp: 16 kleine Wörter, Desktop"
+  },
+  "Lesen-Markieren-MF.dc.html": {
+   "x": 0,
+   "y": 24676,
+   "w": 390,
+   "h": 844,
+   "title": "Lesen: Text markieren"
   }
  },
  "order": [
@@ -595,7 +602,8 @@
   "Tipps-Lektion-MF.dc.html",
   "Tipps-Quiz-MF.dc.html",
   "Tipps-Neu-MF.dc.html",
-  "Tipps-Desktop-MF.dc.html"
+  "Tipps-Desktop-MF.dc.html",
+  "Lesen-Markieren-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -861,6 +869,20 @@
    "x": 3400,
    "y": 23376,
    "text": "Tipps & Tricks\n\n• One pattern unlocks many words, so each tip teaches a rule, shows it in real sentences and ends with a quiz (retrieval practice).\n\n• 16 prefixes are split into four groups of four (chunking). Yellow marks only the part to learn.\n\n• Examples show the split verb (Ich stehe … auf) and the Perfekt (aufgestanden), because the B1 exam needs both.\n\n• \"Say it out loud\" after every answer trains Sprechen too.\n\n• Meine Tipps: learners save their own words, sentences and tricks, in any language.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row19": {
+   "x": 0,
+   "y": 24376,
+   "text": "Markieren in Lesen und Hören",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux19": {
+   "x": 470,
+   "y": 24676,
+   "text": "Textmarker\n\n• The pen sits in the top bar, always in reach.\n\n• Yellow bar = marking is on. Taps mark words and never pick an answer.\n\n• Tap for one word, swipe for several, tap again to remove. Scrolling still works.\n\n• After hand-in, the sentence that proves each answer is shown in yellow, now in all practice sets.",
    "kind": "note",
    "maxW": 560
   }

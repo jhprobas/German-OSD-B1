@@ -32,5 +32,23 @@
 "it":[["Kunden kommen wegen der persönlichen Beratung.","b"],["Menschen lesen heute anders als früher.","c"],["Er kann sich bei Büchern schlecht konzentrieren.","a"],["Er schreibt heute kürzere Kapitel.","c"],["Junge Leute empfehlen sich Bücher online.","b"],["Hörbücher sind für sie auch eine Art Lesen.","b"],["Beim Lesen konzentriert man sich ganz auf die Geschichte.","c"],["Eltern sollten Vorbilder sein und selbst lesen.","c"]]},
 "S1":{"task":"Sie waren gestern im Theater / im Konzert. Ein Freund / Eine Freundin wollte eigentlich mitkommen, war aber krank.","points":["Beschreiben Sie: Wie war die Vorstellung?","Begründen Sie: Was hat Ihnen besonders gut gefallen?","Machen Sie einen Vorschlag für einen gemeinsamen Besuch."],"model":"Liebe Hanna,\nwie geht es dir? Hoffentlich bist du wieder gesund. Schade, dass du gestern nicht mitkommen konntest! Das Konzert in der Philharmonie war großartig. Das Orchester hat Beethoven gespielt, und am Ende haben alle Zuschauer zehn Minuten geklatscht. Am besten hat mir der Pianist gefallen, weil er so leicht und schnell gespielt hat. Im nächsten Monat gibt es ein Konzert mit Filmmusik. Sollen wir zusammen hingehen? Ich kaufe die Karten.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Ist Kultur zu teuer?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Martin","when":"15.10. · 21:20 Uhr","text":"Theaterkarten für 80 Euro, Konzerte für 120 Euro – Kultur ist nur noch etwas für Reiche. Für normale Familien ist das unmöglich. Ich gehe lieber ins Kino oder sehe zu Hause einen Film."},"model":"Hallo Martin,\nich verstehe deine Meinung, aber ich sehe das etwas anders. Natürlich sind manche Konzerte sehr teuer. Aber es gibt auch viele günstige Angebote, zum Beispiel Restkarten für Studierende oder freie Tage in Museen. Ich gehe oft in kleine Theater, dort kosten die Karten nur 15 Euro. Außerdem gibt es im Sommer viele kostenlose Konzerte in den Parks. Deshalb finde ich, dass Kultur nicht nur für Reiche ist. Man muss nur ein bisschen suchen."},
-"S3":{"task":"Sie haben bei der Theaterkasse zwei Karten für Samstag reserviert. Sie können aber nicht ins Theater gehen. Schreiben Sie an Frau Meyer von der Theaterkasse.","points":["Entschuldigen Sie sich höflich.","Bitten Sie darum, die Reservierung zu stornieren oder zu ändern."],"model":"Sehr geehrte Frau Meyer,\nich habe für Samstag zwei Karten für „Faust“ reserviert. Leider kann ich an diesem Tag nicht kommen, weil ich arbeiten muss. Es tut mir leid. Könnten Sie die Karten bitte auf nächsten Samstag umbuchen?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben bei der Theaterkasse zwei Karten für Samstag reserviert. Sie können aber nicht ins Theater gehen. Schreiben Sie an Frau Meyer von der Theaterkasse.","points":["Entschuldigen Sie sich höflich.","Bitten Sie darum, die Reservierung zu stornieren oder zu ändern."],"model":"Sehr geehrte Frau Meyer,\nich habe für Samstag zwei Karten für „Faust“ reserviert. Leider kann ich an diesem Tag nicht kommen, weil ich arbeiten muss. Es tut mir leid. Könnten Sie die Karten bitte auf nächsten Samstag umbuchen?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Mit einem einzigen Ticket für 17 Euro konnte man von 18 Uhr bis 1 Uhr nachts über hundert Museen besuchen.",
+  "2": "Zwischen den Museen fuhren kostenlose Shuttlebusse.",
+  "3": "Leider waren dort so viele Menschen, dass wir kaum etwas gesehen haben.",
+  "4": "Danach sind wir ins Uhrenmuseum gegangen – ein kleines Museum, das ich nicht kannte.",
+  "5": "Der große Saal mit den Gemälden war nur mit Kerzen beleuchtet, und ein Streichquartett hat gespielt.",
+  "6": "Nächstes Jahr machen wir einen besseren Plan und meiden die bekanntesten Museen.",
+  "7": "Wer mindestens zwölf Freunde einlädt, kann eine Vorstellung im eigenen Wohnzimmer buchen.",
+  "8": "„Viele Menschen gehen nie ins Theater, weil sie denken, das ist nur etwas für gebildete Leute“, sagt Regisseurin Anke Fröhlich.",
+  "9": "Nach dem Stück sitzen Schauspieler und Gäste oft noch lange zusammen und diskutieren.",
+  "10": "In Zürich kann man jetzt Kunst ausleihen wie Bücher in der Bibliothek.",
+  "11": "Das Angebot ist besonders bei jungen Menschen beliebt, die sich keine Originalkunst leisten können.",
+  "12": "Für den Transport müssen die Kunden selbst sorgen.",
+  "27": "Mäntel, große Taschen, Rucksäcke und Regenschirme müssen an der Garderobe oder in den Schließfächern abgegeben werden.",
+  "28": "In der Sonderausstellung ist das Fotografieren grundsätzlich nicht gestattet.",
+  "29": "Kinder unter 12 Jahren dürfen das Museum nur in Begleitung eines Erwachsenen besuchen.",
+  "30": "Tiere dürfen nicht ins Museum mitgenommen werden, mit Ausnahme von Blindenhunden."
+}
 }

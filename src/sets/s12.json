@@ -32,5 +32,23 @@
 "it":[["Es fehlen vor allem Trainer.","b"],["Feste Trainingszeiten passen nicht zu ihrem Studium.","c"],["Junge Menschen wollen sich nicht fest an einen Verein binden.","a"],["Im Fitnessstudio kann man trainieren, wann man möchte.","c"],["Im Verein lernen Kinder, im Team zu spielen.","b"],["Manchmal fehlt ihr die Gemeinschaft.","c"],["Der Verein bietet jetzt eine Zehnerkarte an.","b"],["Trainer bekommen jetzt etwas Geld.","b"]]},
 "S1":{"task":"Sie haben ein neues Hobby gefunden. Ein Freund / Eine Freundin hat Sie gefragt, was Sie in Ihrer Freizeit machen.","points":["Beschreiben Sie: Was ist Ihr neues Hobby?","Begründen Sie: Warum macht es Ihnen Spaß?","Machen Sie einen Vorschlag, wie Ihr Freund / Ihre Freundin das Hobby ausprobieren kann."],"model":"Lieber Jan,\ndanke für deine Nachricht! Seit drei Monaten fotografiere ich in meiner Freizeit. Ich habe mir eine gebrauchte Kamera gekauft und bin jedes Wochenende in der Stadt oder in der Natur unterwegs. Das macht mir viel Spaß, weil ich als Designer gern mit Farben und Licht arbeite. Außerdem entdecke ich so neue Orte. Hast du Lust, nächsten Sonntag mitzukommen? Wir könnten am Fluss Fotos machen, und ich leihe dir meine alte Kamera.\nViele Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Haben Menschen heute zu wenig Freizeit?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Michaela","when":"03.12. · 22:15 Uhr","text":"Arbeit, Haushalt, Kinder – ich habe überhaupt keine Zeit mehr für Hobbys. Und wenn ich mal Freizeit habe, bin ich so müde, dass ich nur noch fernsehe. Geht es euch auch so?"},"model":"Hallo Michaela,\nich kann dich gut verstehen, weil es mir manchmal genauso geht. Ich arbeite viel und habe zwei kleine Kinder. Trotzdem finde ich, dass man sich bewusst Zeit für sich selbst nehmen muss. Bei mir ist es so: Am Sonntagmorgen gehe ich eine Stunde joggen, und meine Frau passt auf die Kinder auf. Am Nachmittag hat sie dann Zeit für ihr Hobby. Das hilft uns beiden sehr. Deshalb finde ich: Auch kleine Pausen sind wichtig."},
-"S3":{"task":"Sie sind Mitglied in einem Sportverein. Der Vorsitzende, Herr Brenner, hat Sie zur Mitgliederversammlung am Freitag eingeladen. Sie können nicht teilnehmen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrter Herr Brenner,\nvielen Dank für die Einladung zur Mitgliederversammlung. Leider kann ich am Freitag nicht teilnehmen, weil ich beruflich nach München fahren muss. Das tut mir leid. Könnten Sie mir bitte das Protokoll schicken?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie sind Mitglied in einem Sportverein. Der Vorsitzende, Herr Brenner, hat Sie zur Mitgliederversammlung am Freitag eingeladen. Sie können nicht teilnehmen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrter Herr Brenner,\nvielen Dank für die Einladung zur Mitgliederversammlung. Leider kann ich am Freitag nicht teilnehmen, weil ich beruflich nach München fahren muss. Das tut mir leid. Könnten Sie mir bitte das Protokoll schicken?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Eigentlich war es die Idee meiner Frau.",
+  "2": "Ich kann keine Noten lesen, und die anderen Männer im Tenor singen schon seit Jahren zusammen.",
+  "3": "Unsere Chorleiterin, Frau Vogt, hat mir aber Aufnahmen gegeben, mit denen ich zu Hause üben konnte.",
+  "4": "Nach jeder Probe am Mittwoch gehen wir zusammen in die Kneipe um die Ecke.",
+  "5": "Ich habe dort richtig gute Freunde gefunden, und im Sommer waren wir zusammen auf einer Chorreise in Prag.",
+  "6": "Meine ganze Familie sitzt in der ersten Reihe.",
+  "7": "Vor fünf Jahren hatte der Verein fast keine Mitglieder mehr.",
+  "8": "Wer wenig Geld hat, zahlt keinen Mitgliedsbeitrag.",
+  "9": "Gesprochen wird übrigens nur Deutsch – auch das hilft beim Lernen der Sprache.",
+  "10": "Auf dem Dach eines Parkhauses mitten in Basel wachsen Tomaten, Salat und Kräuter.",
+  "11": "Werkzeug und Wasser teilen sich alle.",
+  "12": "Zurzeit warten fast 200 Personen auf ein Beet.",
+  "27": "Für Kinder und Jugendliche unter 18 Jahren müssen die Eltern den Aufnahmeantrag unterschreiben.",
+  "28": "Vor dem Eintritt kann jede Abteilung zweimal kostenlos ausprobiert werden.",
+  "29": "Die Mitgliedschaft kann nur zum Ende eines Jahres gekündigt werden. Die Kündigung muss bis zum 30. September schriftlich beim Vorstand eingehen.",
+  "30": "Nach dem Training müssen die Geräte wieder an ihren Platz gebracht werden."
+}
 }

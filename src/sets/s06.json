@@ -32,5 +32,23 @@
 "it":[["Wenn man nur halb so viel Fleisch essen würde, wäre das gut für das Klima.","c"],["Seine Tiere fressen Gras von der Weide.","b"],["Weiden können gut für die Natur sein.","a"],["Ohne Tiere würden Wiesen verschwinden.","b"],["Das meiste Fleisch im Supermarkt kommt aus großen Betrieben.","c"],["Gutes Fleisch muss mehr kosten.","b"],["Viele Familien haben nicht genug Geld für teures Fleisch.","a"],["Schulkantinen sollten mehr vegetarisches Essen anbieten.","c"]]},
 "S1":{"task":"Sie haben an einer Aktion zum Umweltschutz in Ihrer Stadt teilgenommen. Ein Freund / Eine Freundin konnte nicht mitmachen.","points":["Beschreiben Sie: Was haben Sie bei der Aktion gemacht?","Begründen Sie: Warum finden Sie solche Aktionen wichtig?","Machen Sie einen Vorschlag für das nächste Mal."],"model":"Lieber David,\nschade, dass du am Samstag nicht dabei warst! Wir haben mit ungefähr dreißig Leuten den Park und das Flussufer sauber gemacht. Du glaubst nicht, wie viele Flaschen und Zigaretten wir gefunden haben! Ich finde solche Aktionen sehr wichtig, weil viele Menschen dann mehr über ihren Müll nachdenken. Im nächsten Monat gibt es wieder eine Aktion. Wollen wir zusammen hingehen? Danach könnten wir im Park picknicken.\nViele Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Kann jeder Einzelne die Umwelt schützen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Uwe","when":"05.06. · 22:10 Uhr","text":"Ob ich meinen Müll trenne oder nicht, ist doch egal. Die großen Firmen und die Politik müssen etwas ändern. Ein einzelner Mensch kann gar nichts tun."},"model":"Hallo Uwe,\nich sehe das anders. Natürlich müssen Firmen und Politiker viel tun, das finde ich auch. Aber ich glaube, dass jeder Einzelne auch etwas ändern kann, weil viele kleine Schritte zusammen viel bewirken. Zum Beispiel fahre ich mit dem Fahrrad zur Arbeit und kaufe auf dem Markt ohne Plastik ein. Meine Freunde haben das gesehen und machen jetzt mit. Deshalb finde ich: Wir sollten nicht warten, sondern selbst anfangen."},
-"S3":{"task":"Die Leiterin des Umweltvereins, Frau Schröder, hat Sie gebeten, beim Stadtfest am Samstag am Infostand zu helfen. Sie haben an diesem Tag aber keine Zeit.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht helfen können."],"model":"Sehr geehrte Frau Schröder,\nvielen Dank für Ihre Anfrage. Leider kann ich am Samstag nicht am Infostand helfen, weil ich an diesem Tag arbeiten muss. Das tut mir wirklich leid. Beim nächsten Fest helfe ich sehr gern.\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Die Leiterin des Umweltvereins, Frau Schröder, hat Sie gebeten, beim Stadtfest am Samstag am Infostand zu helfen. Sie haben an diesem Tag aber keine Zeit.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht helfen können."],"model":"Sehr geehrte Frau Schröder,\nvielen Dank für Ihre Anfrage. Leider kann ich am Samstag nicht am Infostand helfen, weil ich an diesem Tag arbeiten muss. Das tut mir wirklich leid. Beim nächsten Fest helfe ich sehr gern.\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Die Idee kam von meiner Mitbewohnerin Sarah.",
+  "2": "Im Supermarkt ist fast alles in Plastik verpackt, sogar Gurken!",
+  "3": "Die Verkäufer fanden das super, nur beim Käse gab es am Anfang Diskussionen.",
+  "4": "Das war etwas teurer, dafür hält ein Stück Haarseife fast zwei Monate.",
+  "5": "Zahnbürsten aus Holz haben wir im Internet bestellt.",
+  "6": "Den Markt werden wir auf jeden Fall behalten.",
+  "7": "Die Stadt Graz will in den nächsten fünf Jahren 10.000 neue Bäume pflanzen.",
+  "8": "Wer einen Baum vor dem eigenen Haus haben möchte, kann sich online melden.",
+  "9": "Die Kosten für den Baum übernimmt die Stadt, gießen müssen ihn im ersten Jahr die Anwohner.",
+  "10": "Ehrenamtliche Helfer reparieren dort kaputte Toaster, Lampen, Fahrräder und Kleidung – kostenlos.",
+  "11": "Ersatzteile müssen die Besucher allerdings selbst bezahlen.",
+  "12": "Inzwischen kommen so viele Menschen, dass man sich vorher anmelden muss.",
+  "27": "Hierher gehören Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher, Konservendosen und Folien.",
+  "28": "Keine Plastiktüten – auch keine sogenannten Bio-Plastiktüten.",
+  "29": "Einwurfzeiten: werktags 7–20 Uhr, an Sonn- und Feiertagen nicht erlaubt.",
+  "30": "Termine müssen mindestens zwei Wochen vorher telefonisch vereinbart werden."
+}
 }

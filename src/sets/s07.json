@@ -32,5 +32,23 @@
 "it":[["Ihr Sohn möchte unbedingt ein Handy.","b"],["Kleine Kinder erkennen die Gefahren im Internet oft nicht.","c"],["Mit dem Handy kann man Kinder immer erreichen.","a"],["Für den Anfang reicht ein Handy ohne Internet.","c"],["Ihre Tochter hatte Probleme in der Klasse ohne Smartphone.","b"],["Nachts sollte das Handy nicht im Kinderzimmer sein.","c"],["Sie war für ihre Kinder kein gutes Beispiel.","b"],["Eltern sollten mit ihren Kindern über Apps sprechen.","c"]]},
 "S1":{"task":"Sie haben sich ein neues Handy gekauft. Ein Freund / Eine Freundin hat Ihnen beim Aussuchen geholfen.","points":["Bedanken Sie sich und beschreiben Sie: Was gefällt Ihnen an dem Handy?","Begründen Sie: Gibt es auch etwas, das Ihnen nicht so gut gefällt?","Machen Sie einen Vorschlag, wie Sie sich bedanken können."],"model":"Lieber Ali,\nnoch einmal vielen Dank für deine Hilfe beim Handykauf! Das neue Handy gefällt mir sehr gut. Die Kamera ist fantastisch, und der Akku hält fast zwei Tage. Nicht so gut finde ich, dass das Handy ziemlich groß ist, denn es passt nicht in meine Hosentasche. Als Dankeschön möchte ich dich zum Essen einladen. Hast du am Freitagabend Zeit? Wir könnten in das neue indische Restaurant gehen.\nViele Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Soziale Netzwerke – Fluch oder Segen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Kerstin","when":"21.11. · 17:35 Uhr","text":"Soziale Netzwerke machen uns einsam. Alle zeigen nur ihr perfektes Leben, und man fühlt sich schlecht. Ich habe alle meine Konten gelöscht und bin viel glücklicher."},"model":"Hallo Kerstin,\nich kann dich gut verstehen, aber ich bin nicht ganz deiner Meinung. Natürlich zeigen viele Leute nur die schönen Seiten ihres Lebens. Trotzdem finde ich soziale Netzwerke auch nützlich, weil ich so Kontakt mit meiner Familie und meinen Freunden im Ausland halten kann. Zum Beispiel sehe ich jeden Tag Fotos von meinen Neffen in Bangladesch. Wichtig ist, dass man nicht zu viel Zeit online verbringt. Deshalb benutze ich sie nur eine halbe Stunde am Tag."},
-"S3":{"task":"Ihr Deutschlehrer, Herr Krause, hat Sie gebeten, beim nächsten Kurstreffen eine kurze Präsentation über Medien in Ihrem Heimatland zu halten. Sie schaffen das aber nicht.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie die Präsentation nicht halten können, und machen Sie einen Vorschlag."],"model":"Sehr geehrter Herr Krause,\nvielen Dank für Ihr Angebot. Leider schaffe ich die Präsentation bis zum nächsten Treffen nicht, weil ich diese Woche sehr viel arbeiten muss. Es tut mir leid. Könnte ich sie vielleicht in zwei Wochen halten?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihr Deutschlehrer, Herr Krause, hat Sie gebeten, beim nächsten Kurstreffen eine kurze Präsentation über Medien in Ihrem Heimatland zu halten. Sie schaffen das aber nicht.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie die Präsentation nicht halten können, und machen Sie einen Vorschlag."],"model":"Sehr geehrter Herr Krause,\nvielen Dank für Ihr Angebot. Leider schaffe ich die Präsentation bis zum nächsten Treffen nicht, weil ich diese Woche sehr viel arbeiten muss. Es tut mir leid. Könnte ich sie vielleicht in zwei Wochen halten?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Meine App hatte mir gezeigt, dass ich jeden Tag fast fünf Stunden am Bildschirm verbringe.",
+  "2": "Die ersten zwei Tage waren schrecklich.",
+  "3": "Mein größtes Problem war der Wecker – ich musste mir einen alten Wecker von meiner Oma leihen.",
+  "4": "Ich habe endlich das Buch zu Ende gelesen, das seit Monaten neben meinem Bett liegt.",
+  "5": "Meine Eltern habe ich vom Festnetz angerufen – sie waren total überrascht.",
+  "6": "Aber ich habe alle sozialen Netzwerke gelöscht und schaue nur noch zweimal am Tag auf meine Nachrichten.",
+  "7": "Die Jungen erklären den Älteren, wie man ein Smartphone benutzt:",
+  "8": "„Meine Oma hat mich jeden Tag angerufen, weil sie etwas am Handy nicht verstanden hat“, lacht sie.",
+  "9": "Die Jugendlichen bekommen kein Geld, aber eine Bescheinigung für ihre Bewerbungen.",
+  "10": "Immer weniger Menschen lesen eine gedruckte Zeitung.",
+  "11": "Viele Zeitungen haben deshalb Online-Abos eingeführt.",
+  "12": "Ganz verschwinden wird die Papierzeitung aber wohl nicht, meint Medienexperte Karl Riedl.",
+  "27": "Gäste ohne Ausweis erhalten an der Information einen Tagescode.",
+  "28": "Danach wird die Verbindung automatisch beendet.",
+  "29": "Wir empfehlen, im öffentlichen WLAN kein Online-Banking zu machen.",
+  "30": "Telefonieren und Videoanrufe sind nur im Foyer erlaubt."
+}
 }

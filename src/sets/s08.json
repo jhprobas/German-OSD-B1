@@ -32,5 +32,23 @@
 "it":[["Seine Kinder feiern Weihnachten an zwei Orten.","b"],["In Patchworkfamilien muss man gut planen.","c"],["Kindergeburtstage werden immer größer.","a"],["Viele Eltern fühlen sich unter Druck gesetzt.","c"],["Eine Feier im Wald war günstig und schön.","b"],["Seine Mutter kocht an Weihnachten.","b"],["Man kann Feste mit den Großeltern auch online feiern.","c"],["Er kennt das Fest „Friendsgiving“ nicht.","b"]]},
 "S1":{"task":"Sie waren am Wochenende auf der Hochzeit eines Freundes. Ein anderer Freund / Eine andere Freundin konnte nicht kommen.","points":["Beschreiben Sie: Wie war die Hochzeit?","Begründen Sie: Was hat Ihnen am besten gefallen?","Machen Sie einen Vorschlag für ein Treffen mit dem Brautpaar."],"model":"Liebe Sophie,\nschade, dass du nicht auf Leons Hochzeit warst! Es war ein wunderschöner Tag. Die Trauung war in einer kleinen Kirche, und danach haben wir in einem Restaurant am See gefeiert. Am besten hat mir die Rede von Leons Vater gefallen, weil sie so lustig war, dass alle gelacht haben. Wollen wir Leon und Maria nach ihrer Hochzeitsreise zusammen besuchen? Wir könnten ihnen die Fotos zeigen und einen Kuchen mitbringen.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Sind große Feste noch zeitgemäß?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Andrea","when":"10.07. · 20:48 Uhr","text":"Für eine Hochzeit geben viele Leute mehr als 20.000 Euro aus. Das ist verrückt! Man sollte lieber im kleinen Kreis feiern und das Geld für die Zukunft sparen."},"model":"Hallo Andrea,\nich bin teilweise deiner Meinung. 20.000 Euro sind wirklich sehr viel Geld, und nicht jeder kann so viel bezahlen. Andererseits ist eine Hochzeit ein besonderer Tag, und viele Menschen möchten ihn mit der ganzen Familie feiern. In meinem Heimatland Bangladesch kommen zu einer Hochzeit oft 300 Gäste, weil die Familie sehr wichtig ist. Ich finde, jedes Paar sollte selbst entscheiden. Man muss aber keine Schulden machen."},
-"S3":{"task":"Ihre Nachbarin, Frau Lorenz, hat Sie zu ihrer Feier zum 70. Geburtstag am Sonntag eingeladen. Sie können aber nicht kommen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrte Frau Lorenz,\nherzlichen Dank für Ihre Einladung zu Ihrem 70. Geburtstag. Leider kann ich am Sonntag nicht kommen, weil ich zu einer Hochzeit nach Hamburg fahre. Das tut mir sehr leid. Ich wünsche Ihnen schon jetzt alles Gute!\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Ihre Nachbarin, Frau Lorenz, hat Sie zu ihrer Feier zum 70. Geburtstag am Sonntag eingeladen. Sie können aber nicht kommen.","points":["Entschuldigen Sie sich höflich.","Berichten Sie, warum Sie nicht kommen können."],"model":"Sehr geehrte Frau Lorenz,\nherzlichen Dank für Ihre Einladung zu Ihrem 70. Geburtstag. Leider kann ich am Sonntag nicht kommen, weil ich zu einer Hochzeit nach Hamburg fahre. Das tut mir sehr leid. Ich wünsche Ihnen schon jetzt alles Gute!\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Seit Monaten haben wir zusammen geplant:",
+  "2": "Trotzdem war ich am Morgen der Hochzeit so nervös, als ob ich selbst heiraten würde.",
+  "3": "Leider hat es den ganzen Vormittag geregnet, und die Fotos vor dem Rathaus mussten wir ausfallen lassen.",
+  "4": "Gefeiert haben wir in einem alten Bauernhof außerhalb der Stadt.",
+  "5": "Meine Oma hat trotzdem ihren berühmten Apfelkuchen mitgebracht.",
+  "6": "Die Hochzeitsreise machen die beiden erst im Herbst, weil Lea jetzt im Sommer ihre Abschlussprüfung hat.",
+  "7": "Ein Verein in Nürnberg bringt deshalb Familien und ältere Menschen zusammen, die gern „Leih-Oma“ oder „Leih-Opa“ sein möchten.",
+  "8": "„Die Senioren bekommen nur ihre Fahrtkosten bezahlt.",
+  "9": "Zurzeit warten mehr Familien als Senioren auf einen Partner.",
+  "10": "Einmal im Jahr trifft sich die Familie Steiner aus der Steiermark zu einem riesigen Familienfest.",
+  "11": "Für die vielen Verwandten gibt es Namensschilder mit Farben, damit man sieht, zu welchem Familienzweig jemand gehört.",
+  "12": "Dafür braucht der Fotograf eine Leiter und fast eine Stunde.",
+  "27": "Bringen Sie Ihr Kind bitte bis spätestens 9 Uhr, damit es am Morgenkreis teilnehmen kann.",
+  "28": "In den ersten zwei Wochen bleibt ein Elternteil in der Kita.",
+  "29": "Bei Fieber muss das Kind mindestens einen Tag fieberfrei sein, bevor es wiederkommt.",
+  "30": "Wenn eine andere Person Ihr Kind abholt, brauchen wir vorher eine schriftliche Erlaubnis."
+}
 }

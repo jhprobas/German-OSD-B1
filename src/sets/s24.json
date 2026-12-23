@@ -32,5 +32,23 @@
 "it":[["Sie macht sich Sorgen, weil Kinder in der Pause nur auf den Bildschirm schauen.","b"],["Er will wissen, ob seine Tochter gut zu Hause angekommen ist.","c"],["Ein einfaches Handy für den Notfall findet sie in Ordnung.","b"],["Sein Sohn soll erst in der Mittelschule ein Smartphone bekommen.","c"],["Er hat sein erstes Handy erst mit vierzehn Jahren bekommen.","a"],["Sie wünscht sich, dass sich die Eltern einer Klasse absprechen.","b"],["Er fragt, wann der Sohn ein Smartphone bekommen soll.","a"],["Er redet mit den Kindern darüber, was sie im Internet machen.","c"]]},
 "S1":{"task":"Eine Freundin / Ein Freund hat ein Kind, das bald in die Schule kommt, und fragt Sie, wie das bei Ihnen war.","points":["Beschreiben Sie: Wie war Ihr erster Schultag?","Begründen Sie: Welchen Tipp geben Sie und warum?","Machen Sie einen Vorschlag für ein Treffen."],"model":"Liebe Katrin,\nvielen Dank für deine Nachricht! Mein erster Schultag war schön und aufregend. Ich hatte eine große Schultüte, und meine Mutter hat mich bis zur Klasse gebracht. Mein Tipp für Mia: Übt den Schulweg vorher gemeinsam, weil sie dann am ersten Tag weniger Angst hat. Hast du am Samstag Lust, mit Mia zu uns zu kommen? Mein Neffe ist auch in der ersten Klasse und kann ihr alles zeigen.\nLiebe Grüße\nJahid"},
 "S2":{"task":"Sie haben im Fernsehen eine Diskussionssendung zum Thema „Sollen Kinder schon in der Volksschule Noten bekommen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:","post":{"who":"Markus","when":"17.12. · 20:10 Uhr","text":"Noten sind für Kinder sehr wichtig! Wer nie eine schlechte Note bekommt, lernt nicht, mit Misserfolgen umzugehen. Ohne Noten strengt sich doch kein Kind an."},"model":"Hallo Markus,\nich verstehe deine Meinung, aber ich bin anderer Meinung. Kleine Kinder lernen besser, wenn sie Freude haben und keine Angst vor einer schlechten Note. Meine Nichte hatte zum Beispiel in der ersten Klasse oft Bauchweh, weil sie Angst vor Tests hatte. Deshalb finde ich, dass man in der Volksschule zuerst mit Worten beschreiben sollte, was ein Kind schon kann. Noten kann man später noch geben.\nViele Grüße\nJahid"},
-"S3":{"task":"Sie haben am Mittwoch um 16 Uhr einen Termin bei Frau Köck, der Lehrerin Ihrer Tochter. Ihre Tochter ist aber krank, und Sie müssen mit ihr zum Arzt.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrte Frau Köck,\nleider kann ich am Mittwoch um 16 Uhr nicht in die Schule kommen, weil meine Tochter krank ist und ich mit ihr zum Arzt gehen muss. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel am Freitag?\nMit freundlichen Grüßen\nJahid Hasan"}
+"S3":{"task":"Sie haben am Mittwoch um 16 Uhr einen Termin bei Frau Köck, der Lehrerin Ihrer Tochter. Ihre Tochter ist aber krank, und Sie müssen mit ihr zum Arzt.","points":["Entschuldigen Sie sich und nennen Sie den Grund.","Bitten Sie um einen neuen Termin."],"model":"Sehr geehrte Frau Köck,\nleider kann ich am Mittwoch um 16 Uhr nicht in die Schule kommen, weil meine Tochter krank ist und ich mit ihr zum Arzt gehen muss. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel am Freitag?\nMit freundlichen Grüßen\nJahid Hasan"},
+ "EV": {
+  "1": "Nächste Woche beginnt für meinen Sohn Luca ein neuer Lebensabschnitt: Er kommt in die Volksschule in Wels.",
+  "2": "Seit Wochen redet er von nichts anderem.",
+  "3": "Eine Prüfung war das gar nicht, eher ein kleines Spiel:",
+  "4": "Luca wollte unbedingt einen mit Dinosauriern, ich wollte einen leichten, weil Kinder nicht zu viel tragen sollen.",
+  "5": "Am ersten Tag begleite ich ihn natürlich noch.",
+  "6": "Die Schule liegt nur zehn Minuten von uns entfernt, aber man muss eine große Straße überqueren.",
+  "7": "In der Volksschule Steinbach bei Salzburg ist jeden Mittwoch Waldtag.",
+  "8": "Bei Regen fällt der Waldtag nicht aus, die Kinder brauchen nur warme Kleidung und gute Schuhe.",
+  "9": "Sie hatte bemerkt, dass viele Kinder zu Hause fast nur mit Handy oder Tablet spielen.",
+  "10": "Stattdessen bleiben die Kinder am Nachmittag zwei Stunden länger in der Schule und üben dort mit ihren Lehrern.",
+  "11": "Sie fürchten, dass die Kinder zu wenig Zeit zum Spielen haben, wenn sie so lange in der Schule sind.",
+  "12": "Darüber will die Schule auch mit den Eltern sprechen.",
+  "27": "Wer eine längere Betreuung braucht, kann sein Kind bis 16 Uhr in der Schule lassen.",
+  "28": "Fehlt ein Kind länger als drei Tage, brauchen wir einen Brief vom Arzt.",
+  "29": "Bitte bezahlen Sie es einmal im Monat im Voraus.",
+  "30": "Stellen Sie Ihr Auto lieber am Parkplatz beim Sportplatz ab."
+}
 }
