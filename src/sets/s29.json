@@ -1,0 +1,580 @@
+{
+ "name": "Handwerker und Reparaturen",
+ "L1": {
+  "head": "Ninas Blog · Wenn alles kaputtgeht",
+  "sub": "Freitag, 6. November",
+  "body": [
+   "Letzte Woche war bei mir wirklich der Wurm drin. Am Montagabend ist das Licht in der Küche ausgegangen, und am Dienstag hat meine Waschmaschine plötzlich Wasser verloren. Ich habe gleich bei der Hausverwaltung angerufen. Die Dame am Telefon hat gesagt, dass am Mittwoch ein Elektriker kommt.",
+   "Der Elektriker war pünktlich um acht Uhr da. Er hat nur zehn Minuten gebraucht, denn die Sicherung war kaputt. Das hat mich nichts gekostet, weil die Hausverwaltung die Rechnung bezahlt hat. Bei der Waschmaschine war es leider komplizierter. Der Installateur hat gesagt, dass die Reparatur fast so viel kostet wie eine neue Maschine.",
+   "Deshalb habe ich eine neue Waschmaschine gekauft. Im Geschäft hat mir der Verkäufer erklärt, dass er die alte Maschine kostenlos mitnimmt, wenn er die neue liefert. Die Lieferung war am Freitag, und jetzt läuft alles wieder.",
+   "Mein Tipp an euch: Schreibt die Telefonnummer von der Hausverwaltung an den Kühlschrank, dann findet ihr sie im Notfall sofort! Eure Nina"
+  ],
+  "ex": [
+   "Nina hatte letzte Woche Probleme in ihrer Wohnung.",
+   "R"
+  ],
+  "it": [
+   [
+    "Der Elektriker ist am Dienstag gekommen.",
+    "F"
+   ],
+   [
+    "Der Elektriker hat das Problem schnell gelöst.",
+    "R"
+   ],
+   [
+    "Nina musste den Elektriker selbst bezahlen.",
+    "F"
+   ],
+   [
+    "Die Reparatur der Waschmaschine kostet fast so viel wie eine neue Maschine.",
+    "R"
+   ],
+   [
+    "Der Verkäufer hat die alte Waschmaschine kostenlos mitgenommen.",
+    "R"
+   ],
+   [
+    "Nina hat die neue Waschmaschine selbst nach Hause getragen.",
+    "F"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Wer repariert was? Mieter, Vermieter und Handwerker",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Wenn in einer Mietwohnung etwas kaputtgeht, fragen sich viele Mieter: Wer ist zuständig? Kleine Reparaturen wie eine neue Glühbirne oder eine neue Dichtung für den Wasserhahn bezahlt normalerweise der Mieter. Wenn aber die Heizung oder ein Wasserrohr kaputt ist, muss der Vermieter die Reparatur organisieren und bezahlen.",
+     "Wichtig ist, dass man einen Schaden schnell meldet, am besten schriftlich, zum Beispiel per E-Mail. Es ist auch gut, ein Foto zu machen. So kann man später beweisen, dass der Schaden schon da war.",
+     "Bei einem Notfall, zum Beispiel bei einem Wasserrohrbruch, ruft man sofort den Notdienst der Hausverwaltung an. Dann muss man nicht bis zum nächsten Tag warten."
+    ]
+   },
+   {
+    "head": "Einen guten Handwerker finden",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "Wer einen Handwerker braucht, sollte nicht einfach den ersten nehmen. Besser ist es, zwei oder drei Offerten zu verlangen. In der Schweiz sagt man „Offerte“ zu einem Angebot mit Preis und Arbeitszeit. So kann man die Preise gut vergleichen.",
+     "Gute Handwerker kommen zuerst vorbei und schauen sich das Problem an. Erst dann nennen sie den Preis. Viele Betriebe verlangen für die Anfahrt eine Pauschale von etwa 50 Franken. Man sollte das schon am Telefon fragen.",
+     "Nach der Arbeit bekommt man eine Rechnung. Sie muss meistens innerhalb von 30 Tagen bezahlt werden. Wichtig: Die Rechnung gut aufbewahren, denn nur damit kann man bei Problemen etwas reklamieren."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Installateur repariert …",
+   [
+    "Autos.",
+    "Wasserrohre und Heizungen.",
+    "Computer."
+   ],
+   "b"
+  ],
+  "it": [
+   [
+    "Eine neue Glühbirne bezahlt normalerweise …",
+    [
+     "der Vermieter.",
+     "die Hausverwaltung.",
+     "der Mieter."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Wenn die Heizung kaputt ist, …",
+    [
+     "muss der Vermieter die Reparatur organisieren.",
+     "muss der Mieter einen Handwerker suchen.",
+     "muss man bis zum Sommer warten."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Einen Schaden soll man …",
+    [
+     "nicht melden.",
+     "schnell und am besten schriftlich melden.",
+     "nur persönlich melden."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Eine Offerte ist …",
+    [
+     "ein Angebot mit Preis und Arbeitszeit.",
+     "eine Rechnung nach der Arbeit.",
+     "ein Geschenk vom Handwerker."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Für die Anfahrt …",
+    [
+     "verlangen viele Betriebe nichts.",
+     "verlangen viele Betriebe etwa 50 Franken.",
+     "muss man ein Taxi bezahlen."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Die Rechnung muss man meistens …",
+    [
+     "sofort bar bezahlen.",
+     "nie bezahlen.",
+     "innerhalb von 30 Tagen bezahlen."
+    ],
+    "c",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Probleme in der Wohnung oder brauchen Hilfe bei einer Reparatur. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Sommer hat einen tropfenden Wasserhahn in der Küche und möchte, dass ihn jemand repariert.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Installateur Reiter",
+    "Wasserhahn, Rohre und Heizung: Wir helfen schnell und sauber. Termine auch am Samstag."
+   ],
+   [
+    "b",
+    "Elektro Gruber",
+    "Steckdosen, Licht und Sicherungen. Auch am Abend für Sie da, wenn es einmal schnell gehen muss."
+   ],
+   [
+    "c",
+    "Schlüsseldienst Rapid",
+    "Sie haben sich ausgesperrt? In 30 Minuten sind wir bei Ihnen, Tag und Nacht."
+   ],
+   [
+    "d",
+    "Tischlerei Hofer",
+    "Möbel nach Maß, neue Türen und Fenster. Kostenlose Beratung in unserer Werkstatt."
+   ],
+   [
+    "e",
+    "Maler Brunner",
+    "Wohnung streichen? Wir arbeiten schnell und sauber. Den Preis nennen wir Ihnen vorher in einer Offerte."
+   ],
+   [
+    "f",
+    "Baumarkt Heimwerker",
+    "Werkzeug zum Mieten: Bohrmaschine, Leiter und mehr. Pro Tag ab 10 Euro."
+   ],
+   [
+    "g",
+    "Computer-Hilfe Klick",
+    "Probleme mit Laptop, Handy oder Internet? Wir helfen Ihnen, auch bei Ihnen zu Hause."
+   ],
+   [
+    "h",
+    "Service Wagner",
+    "Wir reparieren Waschmaschinen, Geschirrspüler und Herde. Ersatzteile sofort lieferbar."
+   ],
+   [
+    "i",
+    "Fensterputz Glanz",
+    "Saubere Fenster ohne Streifen, für Wohnungen und Büros. Monatliche Reinigung möglich."
+   ],
+   [
+    "j",
+    "Reparatur-Café",
+    "Jeden ersten Samstag im Monat im Gemeindehaus: Freiwillige helfen beim Reparieren von Fahrrädern und Lampen. Gratis."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Ilic hat sich ausgesperrt und steht mitten in der Nacht vor seiner Wohnungstür.",
+    "c"
+   ],
+   [
+    "Frau Berger möchte ihre alte Waschmaschine reparieren lassen, weil eine neue zu teuer ist.",
+    "h"
+   ],
+   [
+    "Familie Novak zieht nächste Woche um und möchte die Wohnung weiß streichen lassen.",
+    "e"
+   ],
+   [
+    "Herr Pircher braucht für ein Wochenende eine Bohrmaschine, möchte aber keine kaufen.",
+    "f"
+   ],
+   [
+    "Frau Keller möchte für ihr Haus ein neues Dach.",
+    "0"
+   ],
+   [
+    "Herr Aydin kann seinen Laptop nicht mehr ins Internet bringen und braucht Hilfe zu Hause.",
+    "g"
+   ],
+   [
+    "Das Licht im Flur von Frau Maier geht nicht mehr, und wahrscheinlich ist die Sicherung kaputt.",
+    "b"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Soll man Reparaturen selbst machen?“. Meint die Person, dass man Reparaturen selbst machen soll?",
+  "ex": [
+   "Peter, 29, Dornbirn",
+   "Ich repariere fast alles selbst: mein Fahrrad, Lampen, sogar den Wasserhahn. Im Internet gibt es Videos für alles, und ich spare viel Geld.",
+   "J"
+  ],
+  "it": [
+   [
+    "Hannes, 58, Villach",
+    "Ich habe zwei linke Hände. Als ich meinen Wasserhahn selbst reparieren wollte, stand am Ende die ganze Küche unter Wasser. Seitdem rufe ich immer den Installateur.",
+    "N"
+   ],
+   [
+    "Aylin, 31, Basel",
+    "Bei kleinen Dingen wie einer Glühbirne oder einem losen Regal ist das kein Problem. Werkzeug ist nicht teuer, und es macht mir sogar Spaß, wenn ich etwas selbst repariere.",
+    "J"
+   ],
+   [
+    "Gerhard, 63, Steyr",
+    "Strom und Gas sind gefährlich. Ich mache da nichts selbst, denn ein Fehler kann sehr teuer werden. Dafür gibt es Fachleute, und die kennen sich aus.",
+    "N"
+   ],
+   [
+    "Nadia, 24, Wien",
+    "Als Studentin habe ich kein Geld für jeden Handwerker. Im Reparatur-Café helfen mir Freiwillige, und ich lerne dabei etwas. Seit einem Jahr repariere ich vieles selbst.",
+    "J"
+   ],
+   [
+    "Stefan, 39, Luzern",
+    "Früher habe ich für jede Kleinigkeit einen Handwerker bestellt. Dann habe ich einen Kurs im Baumarkt gemacht. Jetzt mache ich das meiste selbst, und es hat sich gelohnt.",
+    "J"
+   ],
+   [
+    "Elfriede, 71, Innsbruck",
+    "In meinem Alter steige ich nicht mehr auf eine Leiter. Das ist mir zu gefährlich. Mein Neffe hilft manchmal, aber sonst rufe ich lieber einen Handwerker.",
+    "N"
+   ],
+   [
+    "Marko, 45, Zürich",
+    "Ich habe es versucht, aber es hat nie richtig funktioniert. Am Ende habe ich doppelt bezahlt: erst für das Material und dann für den Handwerker, der alles noch einmal machen musste. Ich lasse es lieber gleich machen.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie haben in Ihrer Mietwohnung einen Schaden und lesen die Informationen der Hausverwaltung. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Informationen für Mieterinnen und Mieter",
+  "sub": "Hausverwaltung Berger, Graz",
+  "body": [
+   "Schäden melden: Bitte melden Sie jeden Schaden sofort per E-Mail oder mit dem Formular auf unserer Homepage. Rufen Sie nur im Notfall an.",
+   "Notfälle: Bei einem Wasserrohrbruch oder wenn im Winter die Heizung ausfällt, erreichen Sie unseren Notdienst unter der Nummer an der Haustür. Der Notdienst ist rund um die Uhr da.",
+   "Handwerker: Bitte beauftragen Sie keinen Handwerker selbst. Wir organisieren die Reparatur und melden uns innerhalb von zwei Arbeitstagen bei Ihnen.",
+   "Termine: Der Handwerker ruft Sie vorher an. Wenn Sie nicht zu Hause sind, kann auch eine andere Person in die Wohnung lassen.",
+   "Kleine Reparaturen: Eine neue Glühbirne oder neue Batterien für den Rauchmelder kaufen Sie bitte selbst.",
+   "Bürozeiten: Montag bis Freitag von 8 bis 16 Uhr."
+  ],
+  "it": [
+   [
+    "Einen Schaden soll man …",
+    [
+     "nur im Notfall per E-Mail melden.",
+     "immer persönlich im Büro melden.",
+     "sofort per E-Mail oder Formular melden."
+    ],
+    "c"
+   ],
+   [
+    "Bei einem Wasserrohrbruch …",
+    [
+     "ruft man den Notdienst an.",
+     "schreibt man zuerst ein Formular.",
+     "wartet man zwei Arbeitstage."
+    ],
+    "a"
+   ],
+   [
+    "Einen Handwerker …",
+    [
+     "bestellt man selbst.",
+     "organisiert die Hausverwaltung.",
+     "bringt man selbst mit."
+    ],
+    "b"
+   ],
+   [
+    "Eine neue Glühbirne …",
+    [
+     "kauft man selbst.",
+     "bezahlt die Hausverwaltung.",
+     "liefert der Notdienst."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Herr Kovač, hier ist die Firma Elektro Gruber. Unser Mitarbeiter kommt morgen zwischen 8 und 10 Uhr zu Ihnen, um die Steckdose in der Küche zu reparieren. Bitte seien Sie zu Hause, oder geben Sie den Schlüssel einer anderen Person. Wenn der Termin nicht passt, rufen Sie uns bitte noch heute an.",
+   [
+    "Der Mitarbeiter kommt am Nachmittag.",
+    "F"
+   ],
+   [
+    "Was soll Herr Kovač tun, wenn der Termin nicht passt?",
+    [
+     "Morgen zu Hause bleiben.",
+     "Noch heute anrufen.",
+     "Den Schlüssel abgeben."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage im Baumarkt. Liebe Kundinnen und Kunden! Heute und morgen bieten wir Ihnen alle Farben zum halben Preis an. Außerdem gibt es am Samstag um 10 Uhr einen Workshop: Lernen Sie, wie man eine Wand richtig streicht. Die Teilnahme ist kostenlos. Anmeldung bitte an der Information.",
+   [
+    "Der Workshop am Samstag kostet nichts.",
+    "R"
+   ],
+   [
+    "Was ist heute und morgen billiger?",
+    [
+     "Alle Farben.",
+     "Alle Leitern.",
+     "Alle Bohrmaschinen."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Ist Ihr Fahrrad kaputt? Kommen Sie zum Reparatur-Café im Gemeindezentrum Lustenau! Jeden ersten Samstag im Monat helfen Freiwillige beim Reparieren von Fahrrädern, Lampen und kleinen Geräten. Sie brauchen keinen Termin. Die Hilfe ist gratis, aber über eine kleine Spende freuen wir uns.",
+   [
+    "Man muss für das Reparatur-Café einen Termin machen.",
+    "F"
+   ],
+   [
+    "Wann findet das Reparatur-Café statt?",
+    [
+     "Jeden Samstag.",
+     "Jeden Dienstagabend.",
+     "Jeden ersten Samstag im Monat."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Mama, hier ist Jonas. Im Bad tropft der Wasserhahn schon seit gestern. Ich habe den Installateur angerufen, aber er kann erst am Freitag kommen. Hast du vielleicht eine Zange? Dann probiere ich es heute selbst. Ich komme um sechs Uhr bei dir vorbei.",
+   [
+    "Der Installateur kann erst am Freitag kommen.",
+    "R"
+   ],
+   [
+    "Was möchte Jonas von seiner Mutter?",
+    [
+     "Sie soll den Installateur anrufen.",
+     "Er möchte eine Zange von ihr leihen.",
+     "Sie soll zu ihm kommen."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Information im Radio. Heute Nacht wird in Villach das Wasser abgestellt, weil die Stadtwerke ein Rohr reparieren. Zwischen 22 Uhr und 5 Uhr früh haben deshalb rund 300 Haushalte kein Wasser. Die Stadtwerke bitten die Bewohner, vorher genug Wasser in Flaschen zu füllen. Am Morgen kann das Wasser kurz braun sein, aber das ist nicht gefährlich.",
+   [
+    "Die Stadtwerke bitten, vorher Wasser in Flaschen zu füllen.",
+    "R"
+   ],
+   [
+    "Warum wird das Wasser abgestellt?",
+    [
+     "Die Stadtwerke reparieren ein Rohr.",
+     "Es hat zu wenig geregnet.",
+     "Die Leute haben zu viel Wasser verbraucht."
+    ],
+    "a"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie sind bei einem Heimwerker-Kurs in einem Baumarkt und hören den Vortrag der Kursleiterin. Sie hören den Text einmal.",
+  "g": "f",
+  "t": "Guten Abend und herzlich willkommen zum Kurs „Kleine Reparaturen selbst gemacht“ im Baumarkt Maurer! Mein Name ist Silvia Kranz. Heute zeige ich Ihnen, wie Sie bei kleinen Problemen ohne Handwerker zurechtkommen. Zuerst zur Grundausstattung: Jeder Haushalt braucht einen Hammer, einen Schraubenzieher, eine Zange und ein Maßband. Das alles bekommen Sie hier im Baumarkt schon für weniger als 30 Euro. Wichtig ist: Wenn Sie ein Loch in die Wand bohren, schauen Sie vorher mit einem Suchgerät nach, ob dort ein Kabel oder ein Rohr ist. Das Gerät können Sie bei uns für 5 Euro am Tag leihen. Bei Strom und Gas gilt: Hände weg! Das darf nur ein Fachmann machen. Wenn der Wasserhahn tropft, können Sie die Dichtung meistens selbst wechseln. Drehen Sie aber vorher das Wasser ab. Heute probieren wir das gemeinsam: Jede Teilnehmerin und jeder Teilnehmer bekommt einen Wasserhahn zum Üben. Den dürfen Sie nach dem Kurs mit nach Hause nehmen. Der Kurs dauert zwei Stunden, danach gibt es Kaffee und Kuchen. Und jetzt fangen wir an.",
+  "it": [
+   [
+    "Die Grundausstattung kostet im Baumarkt …",
+    [
+     "mehr als 100 Euro.",
+     "weniger als 30 Euro.",
+     "genau 50 Euro."
+    ],
+    "b"
+   ],
+   [
+    "Bevor man ein Loch bohrt, soll man …",
+    [
+     "die Nachbarn fragen.",
+     "das Licht ausschalten.",
+     "nach Kabeln und Rohren suchen."
+    ],
+    "c"
+   ],
+   [
+    "Das Suchgerät kann man …",
+    [
+     "für 5 Euro am Tag leihen.",
+     "nur kaufen.",
+     "gratis mitnehmen."
+    ],
+    "a"
+   ],
+   [
+    "Arbeiten mit Strom und Gas darf …",
+    [
+     "jeder machen.",
+     "nur ein Fachmann machen.",
+     "man nach dem Kurs machen."
+    ],
+    "b"
+   ],
+   [
+    "Den Wasserhahn zum Üben dürfen die Teilnehmer …",
+    [
+     "im Baumarkt lassen.",
+     "nur zurückbringen.",
+     "nach dem Kurs mit nach Hause nehmen."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Nachbarn, Mira und Tobias. Sie hören das Gespräch einmal.",
+  "t": [
+   "Mira: Hallo Tobias! Wie läuft es in der neuen Wohnung?",
+   "Tobias: Es geht. Aber es gibt noch viel zu tun. Die Lampen im Wohnzimmer hängen noch nicht, und ich habe keine Bohrmaschine.",
+   "Mira: Die kannst du von mir haben. Ich brauche sie erst im Dezember wieder.",
+   "Tobias: Wirklich? Das wäre super. Kannst du sie mir heute Abend vorbeibringen?",
+   "Mira: Ja, gern. Aber sei vorsichtig beim Bohren. Bei mir war einmal ein Wasserrohr in der Wand.",
+   "Tobias: Oje! Und was hast du gemacht?",
+   "Mira: Ich habe sofort das Wasser abgedreht und die Hausverwaltung angerufen. Der Installateur war nach einer Stunde da, und die Hausverwaltung hat alles bezahlt.",
+   "Tobias: Zum Glück. Dann nehme ich lieber ein Suchgerät. Gibt es das im Baumarkt?",
+   "Mira: Ja, im Baumarkt an der Hauptstraße kann man es leihen. Es kostet nur ein paar Euro.",
+   "Tobias: Super, danke für den Tipp. Dann gehe ich gleich nach der Arbeit hin."
+  ],
+  "it": [
+   [
+    "Tobias hat keine Bohrmaschine.",
+    "R"
+   ],
+   [
+    "Mira braucht ihre Bohrmaschine schon nächste Woche wieder.",
+    "F"
+   ],
+   [
+    "Tobias holt die Bohrmaschine morgen bei Mira ab.",
+    "F"
+   ],
+   [
+    "Bei Mira war einmal ein Wasserrohr in der Wand.",
+    "R"
+   ],
+   [
+    "Die Hausverwaltung hat die Reparatur nicht bezahlt.",
+    "F"
+   ],
+   [
+    "Tobias möchte ein Suchgerät verwenden.",
+    "R"
+   ],
+   [
+    "Tobias geht nach der Arbeit in den Baumarkt.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Haus und Wohnung“ diskutiert mit Frau Haider, einer Installateurin, und Herrn Pernegger, einem Heimwerker, über das Thema „Handwerker oder selbst reparieren?“.",
+  "who": [
+   "Moderator",
+   "Frau Haider",
+   "Herr Pernegger"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Haus und Wohnung“. Heute fragen wir: Handwerker oder selbst reparieren? Bei mir sind Frau Haider, Installateurin aus Linz, und Herr Pernegger, der in seiner Freizeit fast alles selbst repariert. Herr Pernegger, warum rufen Sie nicht einfach einen Handwerker?",
+   "Herr Pernegger: Zuerst wegen des Geldes. Ein Handwerker kostet oft über 60 Euro pro Stunde. Außerdem macht es mir Spaß, und ich habe in meiner Garage eine eigene Werkstatt. Letztes Jahr habe ich sogar das Badezimmer selbst gefliest.",
+   "Frau Haider: Das ist wirklich schön. Aber ich sehe oft das Gegenteil. Viele Kunden rufen mich erst, wenn schon etwas kaputt ist. Dann wird die Reparatur meistens viel teurer.",
+   "Moderator: Ich bin ehrlich: Ich bin ein schlechter Heimwerker. Bei mir zu Hause hängt ein Regal seit einem Jahr schief, weil ich es nicht richtig an die Wand bekomme.",
+   "Frau Haider: Bei einem Regal ist das kein Problem. Gefährlich wird es bei Wasser, Gas und Strom. Da sollte man immer einen Fachmann holen.",
+   "Herr Pernegger: Da gebe ich Ihnen recht. Beim Strom habe ich immer einen Elektriker geholt. Das ist es mir wert.",
+   "Moderator: Frau Haider, worauf soll man achten, wenn man einen Handwerker sucht?",
+   "Frau Haider: Man sollte vorher fragen, was es kostet, und eine schriftliche Offerte verlangen. Und nach der Arbeit sollte man immer eine Rechnung nehmen, denn nur damit hat man später eine Garantie.",
+   "Herr Pernegger: Und ich würde noch Nachbarn und Freunde fragen. Die kennen oft einen guten Handwerker.",
+   "Moderator: Vielen Dank Ihnen beiden! Ich rufe nach der Sendung gleich einen Tischler an, damit mein Regal endlich gerade hängt. Danke für das Gespräch!"
+  ],
+  "it": [
+   [
+    "Er repariert in seiner Freizeit viel selbst, weil es ihm Spaß macht.",
+    "c"
+   ],
+   [
+    "Sie sagt, dass Reparaturen teurer werden, wenn man zu spät einen Fachmann ruft.",
+    "b"
+   ],
+   [
+    "Bei ihm hängt zu Hause ein Regal schief.",
+    "a"
+   ],
+   [
+    "Sie sagt, dass man bei Wasser, Gas und Strom einen Fachmann holen soll.",
+    "b"
+   ],
+   [
+    "Er hat bei Strom immer einen Elektriker geholt.",
+    "c"
+   ],
+   [
+    "Sie rät, eine schriftliche Offerte zu verlangen.",
+    "b"
+   ],
+   [
+    "Er empfiehlt, Nachbarn und Freunde nach einem Handwerker zu fragen.",
+    "c"
+   ],
+   [
+    "Er will nach der Sendung einen Tischler anrufen.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund ist in eine neue Wohnung gezogen. Sie / Er schreibt Ihnen, dass dort vieles nicht funktioniert und dass sie / er keinen Handwerker kennt.",
+  "points": [
+   "Beschreiben Sie: Wann haben Sie zuletzt etwas in Ihrer Wohnung reparieren lassen oder selbst repariert?",
+   "Begründen Sie: Warum ist es manchmal besser, einen Handwerker zu rufen?",
+   "Machen Sie einen Vorschlag, wie Sie Ihrer Freundin / Ihrem Freund helfen können."
+  ],
+  "model": "Liebe Nina,\nvielen Dank für deine Nachricht! Es tut mir leid, dass in deiner neuen Wohnung so viel kaputt ist. Letzten Monat ist bei mir die Dusche undicht geworden, und ich habe einen Installateur gerufen. Das war teuer, aber besser so, denn bei Wasser sollte man keine Fehler machen. Hast du Lust, am Samstag mit mir in den Baumarkt zu fahren? Ich helfe dir auch gern beim Aufhängen der Lampen, und ich kenne einen guten Elektriker.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Soll man Reparaturen lieber selbst machen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Klaus",
+   "when": "12.11. · 19:15 Uhr",
+   "text": "Ich rufe bei jedem Problem sofort einen Handwerker. Selbst reparieren ist gefährlich, und ich habe gar keine Zeit dafür. Geld spielt für mich keine Rolle."
+  },
+  "model": "Hallo Klaus,\nich verstehe deine Meinung, aber ich sehe das anders. Meiner Meinung nach kann man kleine Reparaturen gut selbst machen, weil es billiger ist und man dabei etwas lernt. Zum Beispiel habe ich letztes Jahr eine Lampe selbst montiert, und es hat nur eine halbe Stunde gedauert. Bei Strom und Gas hast du aber recht, da ist ein Fachmann sicherer.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben am Mittwoch einen Termin mit einem Installateur, Herrn Huber, der die Heizung in Ihrer Wohnung repariert. Sie können aber nicht zu Hause sein.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie nach einem neuen Termin."
+  ],
+  "model": "Sehr geehrter Herr Huber,\nleider kann ich am Mittwoch nicht zu Hause sein, weil ich an diesem Tag arbeiten muss. Es tut mir sehr leid. Könnten Sie bitte am Donnerstag oder am Freitag zu mir kommen?\nMit freundlichen Grüßen\nJahid Hasan"
+ }
+}
