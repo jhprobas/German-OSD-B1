@@ -1,0 +1,599 @@
+{
+ "name": "Garten und Balkon",
+ "L1": {
+  "head": "Linas Blog · Mein kleines Paradies",
+  "sub": "Sonntag, 20. Juni",
+  "body": [
+   "Seit April habe ich einen Schrebergarten am Stadtrand von Graz. Er ist nicht groß, nur 200 Quadratmeter, aber für mich ist er wie ein kleines Paradies. Ich habe ihn von einem älteren Herrn übernommen, der leider nicht mehr genug Kraft für die Arbeit hatte.",
+   "Am Anfang war alles ziemlich wild. Im Frühling habe ich zuerst das Unkraut entfernt und dann Salat, Tomaten und Karotten gepflanzt. Die Tomaten sind leider nichts geworden, weil es im Mai zu kalt war. Dafür war der Salat schon nach sechs Wochen reif, und ich habe jeden Tag frisch gegessen.",
+   "Der Verein verlangt 180 Euro Pacht im Jahr. Dafür bekommt man Wasser und Strom, und im Sommer gibt es ein gemeinsames Fest für alle Mitglieder. Dort habe ich schon viele nette Nachbarn kennengelernt, und eine Dame hat mir sogar Erdbeerpflanzen geschenkt.",
+   "Mein Tipp an euch: Fangt klein an! Pflanzt zuerst nur Gemüse, das leicht wächst, zum Beispiel Salat oder Radieschen. Eure Lina"
+  ],
+  "ex": [
+   "Lina schreibt über ihren Garten.",
+   "R"
+  ],
+  "it": [
+   [
+    "Der Garten liegt am Stadtrand von Graz.",
+    "R"
+   ],
+   [
+    "Lina hat den Garten schon seit zwei Jahren.",
+    "F"
+   ],
+   [
+    "Die Tomaten sind gut gewachsen.",
+    "F"
+   ],
+   [
+    "Der Salat war schon nach sechs Wochen reif.",
+    "R"
+   ],
+   [
+    "Für Wasser und Strom muss man extra bezahlen.",
+    "F"
+   ],
+   [
+    "Im Sommer gibt es ein Fest für alle Mitglieder.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Einen Balkon grün machen: Tipps für Anfänger",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Auch ein kleiner Balkon kann im Sommer zu einer grünen Oase werden. Wichtig ist zuerst die Frage: Wo scheint die Sonne? Auf einem Südbalkon wachsen Tomaten und Kräuter wie Basilikum sehr gut. Auf einem Nordbalkon, wo kaum Sonne hinkommt, passen besser Farne oder Efeu.",
+     "Wer viele Pflanzen hat, sollte im Sommer jeden Tag gießen, am besten früh am Morgen oder am Abend. Mittags verdunstet zu viel Wasser. Im Urlaub können Nachbarn helfen, oder man steckt umgedrehte Wasserflaschen in die Erde.",
+     "Vorsicht bei der Hausordnung: In vielen Häusern dürfen Blumenkästen nur auf der Innenseite des Geländers hängen. Sonst kann ein Kasten herunterfallen und jemanden verletzen."
+    ]
+   },
+   {
+    "head": "Gemeinsam gärtnern in der Stadt",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In Zürich gibt es immer mehr Gemeinschaftsgärten. Dort pflanzen Menschen ohne eigenen Garten gemeinsam Gemüse und Blumen. Man bezahlt in der Regel nur einen kleinen Beitrag von etwa 40 Franken im Jahr.",
+     "Die Mitglieder treffen sich einmal pro Woche zum gemeinsamen Gärtnern. Wer nicht kommen kann, meldet sich vorher bei der Gruppe. Das Gemüse wird am Ende geteilt.",
+     "Viele Teilnehmer sagen, dass sie nicht nur Gemüse ernten, sondern auch neue Freunde finden. Besonders beliebt sind die Sommerfeste, bei denen alle etwas zum Essen mitbringen. Neue Mitglieder sind jederzeit willkommen, aber oft gibt es eine Warteliste."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Gärtner arbeitet …",
+   [
+    "im Büro.",
+    "mit Pflanzen.",
+    "in der Bank."
+   ],
+   "b"
+  ],
+  "it": [
+   [
+    "Auf einem Südbalkon wachsen …",
+    [
+     "Tomaten und Kräuter gut.",
+     "nur Farne.",
+     "gar keine Pflanzen."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Im Sommer soll man …",
+    [
+     "nur einmal pro Woche gießen.",
+     "am liebsten mittags gießen.",
+     "früh am Morgen oder am Abend gießen."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Blumenkästen dürfen in vielen Häusern …",
+    [
+     "außen am Geländer hängen.",
+     "nur auf der Innenseite des Geländers hängen.",
+     "gar nicht hängen."
+    ],
+    "b",
+    0
+   ],
+   [
+    "In einem Gemeinschaftsgarten …",
+    [
+     "arbeitet jeder allein auf seinem Feld.",
+     "arbeitet nur ein Gärtner für alle.",
+     "pflanzen Menschen gemeinsam Gemüse und Blumen."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Der Beitrag beträgt …",
+    [
+     "etwa 40 Franken im Jahr.",
+     "etwa 40 Franken im Monat.",
+     "gar nichts."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Neue Mitglieder …",
+    [
+     "bekommen sofort einen Platz.",
+     "müssen oft auf der Warteliste warten.",
+     "dürfen nur im Sommer kommen."
+    ],
+    "b",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Fragen zum Thema Garten und Balkon. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Sommer möchte frisches Gemüse direkt vom Bauern kaufen, am liebsten am Wochenende.",
+   "c"
+  ],
+  "ads": [
+   [
+    "a",
+    "Gartencenter Grün",
+    "Pflanzen, Erde, Blumentöpfe und Samen. Beratung inklusive. Jeden Tag bis 18 Uhr geöffnet."
+   ],
+   [
+    "b",
+    "Gärtner Moser",
+    "Wir schneiden Hecken, mähen den Rasen und pflegen Ihren Garten. Auf Wunsch jede Woche."
+   ],
+   [
+    "c",
+    "Bio-Bauernmarkt",
+    "Frisches Gemüse und Obst direkt vom Bauern, jeden Samstag auf dem Hauptplatz."
+   ],
+   [
+    "d",
+    "Gartenverein Sonnenschein",
+    "Kleingärten ab 150 Euro Pacht im Jahr. Jetzt auf die Warteliste setzen!"
+   ],
+   [
+    "e",
+    "Baumschule Kern",
+    "Obstbäume und Sträucher für Ihren Garten. Lieferung und Pflanzen auf Wunsch."
+   ],
+   [
+    "f",
+    "Gartenkurs Volkshochschule",
+    "Kurs „Gemüse im Hochbeet“ am 12. März um 18 Uhr. Anmeldung online."
+   ],
+   [
+    "g",
+    "Gartenmöbel Alpin",
+    "Tische, Stühle und Sonnenschirme für Balkon und Terrasse. Im Winter bis zu 40 Prozent billiger."
+   ],
+   [
+    "h",
+    "Schädlingshilfe Rapid",
+    "Ameisen, Mäuse oder Wespen im Garten? Wir helfen schnell und diskret."
+   ],
+   [
+    "i",
+    "Kompost-Beratung der Stadt",
+    "Gratis-Infos zum Kompostieren. Jeden Mittwoch im Umweltamt."
+   ],
+   [
+    "j",
+    "Pflanzentausch",
+    "Jeden ersten Sonntag im Monat im Stadtpark: Tauschen Sie Ableger, Samen und Pflanzen. Gratis."
+   ]
+  ],
+  "it": [
+   [
+    "Frau Gruber hat einen Balkon und möchte im Winter günstig einen neuen Tisch und Stühle kaufen.",
+    "g"
+   ],
+   [
+    "Herr Demir hat keinen Garten und möchte einen Kleingarten pachten.",
+    "d"
+   ],
+   [
+    "Familie Huber möchte Samen und Töpfe für Kräuter kaufen und dazu eine Beratung bekommen.",
+    "a"
+   ],
+   [
+    "Frau Weber schafft es nicht mehr, ihre Hecke zu schneiden, und möchte, dass jede Woche jemand kommt.",
+    "b"
+   ],
+   [
+    "Herr Stein möchte lernen, wie man im Hochbeet Gemüse anbaut.",
+    "f"
+   ],
+   [
+    "Frau Lang möchte in ihrem Garten ein Schwimmbad bauen lassen.",
+    "0"
+   ],
+   [
+    "Tobias möchte seine Pflanzen gegen andere tauschen, ohne Geld auszugeben.",
+    "j"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Gärtnern in der Stadt“. Meint die Person, dass Gärtnern in der Stadt eine gute Idee ist?",
+  "ex": [
+   "Peter, 29, Dornbirn",
+   "Ich finde das keine gute Idee. Es gibt in der Stadt zu wenig Platz, und Gemüse bekommt man im Geschäft viel einfacher.",
+   "N"
+  ],
+  "it": [
+   [
+    "Hannes, 58, Villach",
+    "Ich wohne im dritten Stock und habe nur einen kleinen Balkon. Trotzdem wachsen dort Tomaten und Kräuter. Ich koche jetzt viel frischer, und das Gärtnern entspannt mich nach der Arbeit.",
+    "J"
+   ],
+   [
+    "Aylin, 31, Basel",
+    "Ich habe es versucht, aber ich habe keine Geduld. Meine Pflanzen sind immer nach zwei Wochen tot, weil ich das Gießen vergesse. Ich kaufe mein Gemüse lieber im Supermarkt.",
+    "N"
+   ],
+   [
+    "Gerhard, 63, Steyr",
+    "Seit ich in Pension bin, habe ich einen Kleingarten. Die Arbeit an der frischen Luft hält mich fit, und ich treffe jeden Tag nette Leute im Verein. Ich möchte nichts anderes mehr machen.",
+    "J"
+   ],
+   [
+    "Nadia, 24, Wien",
+    "Als Studentin habe ich weder Zeit noch Geld für einen Garten. Ich wohne in einer kleinen Wohnung ohne Balkon, und Zimmerpflanzen sterben bei mir sowieso. Für mich ist das nichts.",
+    "N"
+   ],
+   [
+    "Stefan, 39, Luzern",
+    "Für mich ist Gärtnern zu viel Arbeit. Man muss jeden Tag gießen, im Herbst alles wegräumen, und im Winter ist sowieso nichts los. Ich gehe lieber am Wochenende wandern.",
+    "N"
+   ],
+   [
+    "Elfriede, 71, Innsbruck",
+    "Mein Balkon ist mein Lieblingsplatz. Jeden Morgen trinke ich meinen Kaffee zwischen den Blumen. Meine Nachbarn sagen, dass ich den schönsten Balkon in der Straße habe, und das macht mich stolz.",
+    "J"
+   ],
+   [
+    "Marko, 45, Zürich",
+    "Wir haben im Hof einen Gemeinschaftsgarten gegründet. Die Kinder lernen, woher das Gemüse kommt, und die Nachbarn kennen sich endlich. Ich kann das nur empfehlen.",
+    "J"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie haben einen Kleingarten gepachtet und lesen die Regeln des Vereins. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Gartenordnung",
+  "sub": "Kleingartenverein Sonnenschein, Linz",
+  "body": [
+   "Ruhezeiten: Von 12 bis 14 Uhr und nach 19 Uhr sind laute Arbeiten wie Rasenmähen nicht erlaubt. Am Sonntag ist den ganzen Tag Ruhe.",
+   "Wasser: Das Wasser aus dem Vereinsbrunnen ist gratis. Bitte benutzen Sie es aber sparsam und lassen Sie den Schlauch nie allein laufen.",
+   "Hecken und Bäume: Hecken dürfen nicht höher als 1,50 Meter sein. Obstbäume dürfen Sie pflanzen, aber Sie müssen vorher den Vorstand fragen.",
+   "Müll: Gartenabfälle gehören in den Kompost. Plastik und anderen Müll nehmen Sie bitte wieder mit nach Hause.",
+   "Feuer: Grillen ist erlaubt, offenes Feuer nicht.",
+   "Gäste: Besucher sind jederzeit willkommen, aber sie müssen sich an dieselben Regeln halten."
+  ],
+  "it": [
+   [
+    "Laute Arbeiten sind …",
+    [
+     "am Sonntag den ganzen Tag erlaubt.",
+     "zwischen 12 und 14 Uhr nicht erlaubt.",
+     "nur am Abend erlaubt."
+    ],
+    "b"
+   ],
+   [
+    "Das Wasser aus dem Vereinsbrunnen …",
+    [
+     "ist gratis.",
+     "kostet einen Euro pro Liter.",
+     "darf man nicht benutzen."
+    ],
+    "a"
+   ],
+   [
+    "Hecken …",
+    [
+     "dürfen höher als zwei Meter sein.",
+     "muss man jede Woche schneiden.",
+     "dürfen nicht höher als 1,50 Meter sein."
+    ],
+    "c"
+   ],
+   [
+    "Gartenabfälle …",
+    [
+     "gehören in den Kompost.",
+     "nimmt der Verein mit.",
+     "darf man verbrennen."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Frau Berger, hier ist die Gärtnerei Winkler. Ihre bestellten Pflanzen sind da: zehn Rosen und drei Obstbäume. Sie können sie heute bis 17 Uhr oder morgen früh abholen. Wenn Sie möchten, bringen wir sie auch zu Ihnen nach Hause, das kostet 15 Euro. Bitte rufen Sie uns zurück.",
+   [
+    "Frau Berger kann ihre Pflanzen heute noch abholen.",
+    "R"
+   ],
+   [
+    "Was kostet die Lieferung nach Hause?",
+    [
+     "Die Lieferung ist gratis.",
+     "Die Lieferung kostet 5 Euro.",
+     "Die Lieferung kostet 15 Euro."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage im Gartencenter. Liebe Kundinnen und Kunden! Nur noch bis Samstag gibt es alle Blumenerden im Angebot: drei Säcke zum Preis von zwei. Außerdem beginnt am Sonntag um 14 Uhr ein Workshop zum Thema Kräuter auf dem Balkon. Der Workshop ist gratis, aber bitte melden Sie sich an der Kasse an.",
+   [
+    "Der Workshop findet am Samstag statt.",
+    "F"
+   ],
+   [
+    "Was ist im Angebot?",
+    [
+     "Blumenerde.",
+     "Gartenstühle.",
+     "Samen."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören den Wetterbericht im Radio. Heute Nacht wird es in ganz Tirol kalt, mit Temperaturen bis minus fünf Grad. Besonders in den Tälern gibt es Frost. Gartenbesitzer sollten empfindliche Pflanzen ins Haus holen oder mit einer Decke schützen. Morgen wird es sonnig, aber bis zum Nachmittag bleibt es kühl.",
+   [
+    "Heute Nacht gibt es Frost.",
+    "R"
+   ],
+   [
+    "Was sollen Gartenbesitzer tun?",
+    [
+     "Alle Pflanzen gießen.",
+     "Empfindliche Pflanzen schützen.",
+     "Neue Pflanzen kaufen."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Opa, hier ist Lena. Ich habe gerade im Garten die Tomaten gegossen, aber ich weiß nicht, ob ich zu viel Wasser gegeben habe. Die Blätter sind ein bisschen gelb. Kannst du mich bitte zurückrufen? Ich bin bis acht Uhr zu Hause.",
+   [
+    "Die Blätter von den Tomaten sind grün.",
+    "F"
+   ],
+   [
+    "Was soll der Opa tun?",
+    [
+     "Lena besuchen.",
+     "Neue Tomaten kaufen.",
+     "Lena zurückrufen."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Haben Sie Lust auf frisches Gemüse? Am Samstag eröffnet auf dem Marktplatz in Feldkirch der neue Bauernmarkt. Von 8 bis 13 Uhr gibt es Gemüse, Obst, Käse und Honig aus der Region. Die ersten hundert Kunden bekommen eine Tasche gratis. Parkplätze finden Sie hinter dem Rathaus.",
+   [
+    "Der Bauernmarkt beginnt am Samstag um 8 Uhr.",
+    "R"
+   ],
+   [
+    "Wo kann man parken?",
+    [
+     "Vor dem Markt.",
+     "Hinter dem Rathaus.",
+     "Nur im Parkhaus."
+    ],
+    "b"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie sind bei einem Vortrag an der Volkshochschule und hören den Gärtner Herrn Auer. Sie hören den Text einmal.",
+  "g": "m",
+  "t": "Guten Abend, meine Damen und Herren, und herzlich willkommen zum Vortrag „Der erste Gemüsegarten“ an der Volkshochschule Salzburg! Mein Name ist Peter Auer, ich bin Gärtner und arbeite seit zwanzig Jahren in der Stadtgärtnerei. Heute möchte ich Ihnen zeigen, wie Sie als Anfänger ohne große Probleme zu Ihrem eigenen Gemüse kommen. Zuerst die Frage: Wann fängt man an? Die meisten Pflanzen setzt man erst Mitte Mai nach draußen, weil es vorher noch Frost geben kann. Im März können Sie aber schon zu Hause auf der Fensterbank Samen in kleine Töpfe setzen. Für den Anfang empfehle ich Salat, Radieschen und Kräuter, denn diese Pflanzen wachsen schnell und brauchen wenig Pflege. Tomaten sind schwieriger, sie brauchen viel Sonne und Wasser. Ein großer Fehler ist, dass Anfänger zu viel gießen. Es ist besser, einmal richtig zu gießen als jeden Tag ein bisschen. Und noch ein Tipp: Verwenden Sie gute Erde, die im Gartencenter etwa 8 Euro pro Sack kostet. Das lohnt sich. Nach dem Vortrag beantworte ich gern Ihre Fragen, und im Foyer gibt es Samen zum Mitnehmen.",
+  "it": [
+   [
+    "Die meisten Pflanzen setzt man nach draußen …",
+    [
+     "im März.",
+     "Mitte Mai.",
+     "im Oktober."
+    ],
+    "b"
+   ],
+   [
+    "Für den Anfang empfiehlt Herr Auer …",
+    [
+     "Tomaten.",
+     "Kürbis.",
+     "Salat, Radieschen und Kräuter."
+    ],
+    "c"
+   ],
+   [
+    "Ein großer Fehler von Anfängern ist, dass sie …",
+    [
+     "zu viel gießen.",
+     "zu wenig Erde kaufen.",
+     "zu früh ernten."
+    ],
+    "a"
+   ],
+   [
+    "Ein Sack gute Erde kostet im Gartencenter …",
+    [
+     "etwa 3 Euro.",
+     "etwa 20 Euro.",
+     "etwa 8 Euro."
+    ],
+    "c"
+   ],
+   [
+    "Nach dem Vortrag gibt es im Foyer …",
+    [
+     "Samen zum Mitnehmen.",
+     "Kaffee und Kuchen.",
+     "ein Video."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Sophie und Daniel. Sie hören das Gespräch einmal.",
+  "t": [
+   "Sophie: Hallo Daniel! Du siehst müde aus. Warst du im Garten?",
+   "Daniel: Ja, ich war den ganzen Vormittag im Schrebergarten. Ich habe Kartoffeln gepflanzt.",
+   "Sophie: Kartoffeln? Ist es dafür nicht noch zu früh?",
+   "Daniel: Nein, Mitte April ist genau richtig. Ich habe es von meinem Nachbarn gelernt. Er hat seinen Garten schon seit dreißig Jahren.",
+   "Sophie: Ich würde auch gern etwas anbauen, aber ich habe nur einen Balkon.",
+   "Daniel: Das reicht doch! Du kannst Kräuter oder Erdbeeren in Töpfen pflanzen. Soll ich dir ein paar Pflanzen mitbringen?",
+   "Sophie: Gern! Aber ich habe keine Ahnung, was ich brauche.",
+   "Daniel: Du brauchst nur Töpfe, Erde und einen Platz mit Sonne. Hat dein Balkon Sonne?",
+   "Sophie: Am Nachmittag ja, am Vormittag nicht.",
+   "Daniel: Perfekt für Erdbeeren. Ich bringe dir morgen drei Pflanzen vorbei, und die Töpfe kaufen wir zusammen am Samstag."
+  ],
+  "it": [
+   [
+    "Daniel hat im Schrebergarten Kartoffeln gepflanzt.",
+    "R"
+   ],
+   [
+    "Daniel findet, dass Mitte April zu früh für Kartoffeln ist.",
+    "F"
+   ],
+   [
+    "Der Nachbar von Daniel hat seinen Garten seit dreißig Jahren.",
+    "R"
+   ],
+   [
+    "Sophie hat einen großen Garten.",
+    "F"
+   ],
+   [
+    "Sophie kann auf ihrem Balkon Kräuter oder Erdbeeren pflanzen.",
+    "R"
+   ],
+   [
+    "Daniel bringt Sophie morgen drei Pflanzen.",
+    "R"
+   ],
+   [
+    "Sophie und Daniel kaufen die Töpfe am Sonntag.",
+    "F"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Die Moderatorin der Radiosendung „Leben in der Stadt“ diskutiert mit Herrn Brandl, einem Schrebergärtner, und Frau Szabo, die auf ihrem Balkon Gemüse anbaut, über das Thema „Schrebergarten oder Balkon?“.",
+  "who": [
+   "Moderatorin",
+   "Herr Brandl",
+   "Frau Szabo"
+  ],
+  "t": [
+   "Moderatorin: Willkommen bei „Leben in der Stadt“. Heute fragen wir: Schrebergarten oder nur ein Balkon? Bei mir sind Herr Brandl, der seit zehn Jahren einen Kleingarten in Wien hat, und Frau Szabo, die auf ihrem Balkon Gemüse anbaut. Herr Brandl, was gefällt Ihnen am Schrebergarten?",
+   "Herr Brandl: Vor allem die Ruhe. Nach der Arbeit fahre ich mit dem Fahrrad hin, und dann bin ich in einer anderen Welt. Außerdem baue ich dort fast mein ganzes Gemüse selbst an, und im Sommer feiern wir mit den anderen Mitgliedern oft ein Fest.",
+   "Moderatorin: Ich muss gestehen: Bei mir sind bisher alle Pflanzen gestorben. Ich habe wohl keinen grünen Daumen.",
+   "Frau Szabo: Das kenne ich! Ich habe am Anfang oft das Gießen vergessen. Dann habe ich einen Kalender an den Kühlschrank gehängt, und jetzt denke ich jeden Morgen ans Gießen.",
+   "Moderatorin: Frau Szabo, ist ein Balkon nicht zu klein für Gemüse?",
+   "Frau Szabo: Nein, überhaupt nicht. Ich habe nur vier Quadratmeter, aber dort wachsen Tomaten, Paprika und Kräuter. Ich muss nicht weit fahren, und das gefällt mir.",
+   "Herr Brandl: Das ist ein Vorteil, das stimmt. Mein Garten kostet im Jahr 300 Euro Pacht, und ich brauche mit dem Rad 20 Minuten. Aber dafür habe ich viel mehr Platz, und mein Enkel kann dort spielen.",
+   "Moderatorin: Gibt es einen Tipp für Anfänger?",
+   "Herr Brandl: Fangen Sie klein an, und fragen Sie die Nachbarn um Rat. Viele Gärtner helfen gern.",
+   "Frau Szabo: Und kaufen Sie Pflanzen, die zu Ihrem Platz passen, also zu Sonne oder Schatten.",
+   "Moderatorin: Vielen Dank Ihnen beiden! Ich kaufe nach der Sendung gleich einen Kaktus. Der braucht wenig Wasser, und ich habe keine Ausrede mehr."
+  ],
+  "it": [
+   [
+    "Er fährt nach der Arbeit mit dem Fahrrad zu seinem Garten.",
+    "b"
+   ],
+   [
+    "Mit einem Kalender denkt sie ans Gießen.",
+    "c"
+   ],
+   [
+    "Bei ihr zu Hause sind bisher alle Pflanzen gestorben.",
+    "a"
+   ],
+   [
+    "Er zahlt 300 Euro Pacht im Jahr.",
+    "b"
+   ],
+   [
+    "Sie muss nicht weit fahren, um zu ihrem Gemüse zu kommen.",
+    "c"
+   ],
+   [
+    "Er rät, die Nachbarn um Rat zu fragen.",
+    "b"
+   ],
+   [
+    "Sie will nach der Sendung einen Kaktus kaufen.",
+    "a"
+   ],
+   [
+    "Sie rät, Pflanzen zu kaufen, die zu Sonne oder Schatten passen.",
+    "c"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund hat vor Kurzem einen Kleingarten gepachtet. Sie / Er schreibt Ihnen, dass sie / er keine Erfahrung hat und nicht weiß, was sie / er zuerst machen soll.",
+  "points": [
+   "Beschreiben Sie: Haben Sie schon einmal Pflanzen gepflegt oder einen Garten gehabt?",
+   "Begründen Sie: Warum macht Gärtnern vielen Menschen Spaß?",
+   "Machen Sie einen Vorschlag, wie Sie Ihrer Freundin / Ihrem Freund helfen können."
+  ],
+  "model": "Liebe Lina,\nvielen Dank für deine Nachricht! Ich freue mich, dass du jetzt einen Garten hast. Bei uns zu Hause hatten wir früher einen kleinen Garten, und ich habe oft mit meiner Mutter Gemüse gepflanzt. Gärtnern macht vielen Menschen Spaß, weil man an der frischen Luft ist und das Gemüse später selbst essen kann. Hast du Lust, am Samstag in ein Gartencenter zu gehen? Wir können zusammen Salat und Radieschen kaufen, denn die wachsen leicht.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Gärtnern in der Stadt“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Barbara",
+   "when": "20.04. · 18:30 Uhr",
+   "text": "Ich finde Gärtnern langweilig und viel zu viel Arbeit. Gemüse kaufe ich lieber im Supermarkt, das ist einfacher, und ich habe mehr Freizeit."
+  },
+  "model": "Hallo Barbara,\nich verstehe deine Meinung, aber ich sehe das anders. Meiner Meinung nach ist Gärtnern ein schönes Hobby, weil man sich dabei entspannt und frisches Gemüse hat. Zum Beispiel habe ich letztes Jahr auf meinem Balkon Kräuter gepflanzt, und es hat nur wenig Zeit gebraucht. Bei großen Gärten hast du aber recht, da ist es viel Arbeit.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben am Samstag einen Termin mit Frau Bauer vom Gartenverein, die Ihnen Ihren Kleingarten zeigen möchte. Sie sind aber krank und können nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie nach einem neuen Termin."
+  ],
+  "model": "Sehr geehrte Frau Bauer,\nleider kann ich am Samstag nicht kommen, weil ich krank bin. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel nächste Woche?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Seit April habe ich einen Schrebergarten am Stadtrand von Graz.",
+  "2": "Seit April habe ich einen Schrebergarten am Stadtrand von Graz.",
+  "3": "Die Tomaten sind leider nichts geworden, weil es im Mai zu kalt war.",
+  "4": "Dafür war der Salat schon nach sechs Wochen reif, und ich habe jeden Tag frisch gegessen.",
+  "5": "Dafür bekommt man Wasser und Strom, und im Sommer gibt es ein gemeinsames Fest für alle Mitglieder.",
+  "6": "Dafür bekommt man Wasser und Strom, und im Sommer gibt es ein gemeinsames Fest für alle Mitglieder.",
+  "7": "Auf einem Südbalkon wachsen Tomaten und Kräuter wie Basilikum sehr gut.",
+  "8": "Wer viele Pflanzen hat, sollte im Sommer jeden Tag gießen, am besten früh am Morgen oder am Abend.",
+  "9": "In vielen Häusern dürfen Blumenkästen nur auf der Innenseite des Geländers hängen.",
+  "10": "Dort pflanzen Menschen ohne eigenen Garten gemeinsam Gemüse und Blumen.",
+  "11": "Man bezahlt in der Regel nur einen kleinen Beitrag von etwa 40 Franken im Jahr.",
+  "12": "Neue Mitglieder sind jederzeit willkommen, aber oft gibt es eine Warteliste.",
+  "27": "Von 12 bis 14 Uhr und nach 19 Uhr sind laute Arbeiten wie Rasenmähen nicht erlaubt.",
+  "28": "Das Wasser aus dem Vereinsbrunnen ist gratis.",
+  "29": "Hecken dürfen nicht höher als 1,50 Meter sein.",
+  "30": "Gartenabfälle gehören in den Kompost."
+ }
+}

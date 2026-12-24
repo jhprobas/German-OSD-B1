@@ -129,3 +129,5 @@
 - 2026-12-23: 2.0 app: Tipps & Tricks (5 lessons with quizzes, own tips), streak day fixed for Dhaka time, onboarding text corrected; UX audit and test plan written (link in REDESIGN.md).
 - 2026-12-23: new practice set 29 „Handwerker und Reparaturen“
 - 2026-12-23: highlighter added to 2.0 (Lesen, Hören); proof sentences for all 28 own sets (448) in 1.x and 2.0; set 29 synced to 2.0.
+- 2026-12-24: quality check, fixed 0
+- 2026-12-24: new practice set 30 „Garten und Balkon“
