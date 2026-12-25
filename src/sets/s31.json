@@ -1,0 +1,599 @@
+{
+ "name": "Bibliothek und Bücher",
+ "L1": {
+  "head": "Maries Blog · Mein Leseplatz",
+  "sub": "Samstag, 14. November",
+  "body": [
+   "Seit drei Monaten gehe ich regelmäßig in die Stadtbibliothek in Linz. Früher habe ich alle Bücher im Internet gekauft, aber das war auf Dauer zu teuer. Eine Freundin hat mir dann erzählt, dass die Bibliothek viel mehr bietet als nur Bücher.",
+   "Die Jahreskarte kostet für Erwachsene 25 Euro, für Studenten nur 10 Euro. Damit darf ich zehn Medien gleichzeitig ausleihen, also Bücher, Filme oder Hörbücher. Nach vier Wochen muss ich alles zurückbringen. Wenn ich ein Buch länger brauche, kann ich es online verlängern.",
+   "Besonders gut gefällt mir der Lesesaal im ersten Stock. Dort ist es ruhig, und man kann auch kostenlos im Internet arbeiten. Am Donnerstag gibt es außerdem manchmal eine Lesung mit einem Autor, und im Café nebenan trinke ich danach gern einen Kaffee.",
+   "Mein Tipp an euch: Fragt am Anfang die Mitarbeiter nach Hilfe. Sie finden für jeden das passende Buch! Eure Marie"
+  ],
+  "ex": [
+   "Marie schreibt über die Bibliothek.",
+   "R"
+  ],
+  "it": [
+   [
+    "Marie geht seit drei Monaten in die Stadtbibliothek.",
+    "R"
+   ],
+   [
+    "Die Jahreskarte kostet für alle 10 Euro.",
+    "F"
+   ],
+   [
+    "Marie darf zehn Medien gleichzeitig ausleihen.",
+    "R"
+   ],
+   [
+    "Man muss die Medien nach zwei Wochen zurückbringen.",
+    "F"
+   ],
+   [
+    "Im Lesesaal ist es laut.",
+    "F"
+   ],
+   [
+    "Am Donnerstag gibt es manchmal eine Lesung.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Lesen mit Kindern: Tipps für Eltern",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Kinder, die früh Bücher kennenlernen, lernen später leichter lesen. Experten empfehlen deshalb, schon mit kleinen Kindern jeden Abend zehn Minuten vorzulesen. Das muss nicht immer ein langes Buch sein, auch Bilderbücher sind gut.",
+     "Viele Bibliotheken haben eine eigene Kinderabteilung. Dort dürfen Kinder bis 14 Jahre die Jahreskarte gratis bekommen. Außerdem gibt es jeden Mittwoch um 16 Uhr eine Vorlesestunde, bei der Kinder zuhören und mitmachen können.",
+     "Wichtig ist, dass das Kind selbst entscheidet, welches Buch es mitnehmen möchte. Wer zu Hause nicht genug Platz hat, kann Bücher leihen statt kaufen. Denn Kinder wachsen schnell, und ihre Interessen ändern sich oft."
+    ]
+   },
+   {
+    "head": "Bücherschränke in der Stadt",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In Bern gibt es immer mehr öffentliche Bücherschränke. Man findet sie zum Beispiel an Bahnhöfen, in Parks oder vor Supermärkten. Jeder darf dort ein Buch mitnehmen oder eigene Bücher hineinstellen. Das ist völlig gratis, und man braucht keinen Ausweis.",
+     "Die Idee kommt aus dem Ausland, aber in der Schweiz ist sie sehr beliebt geworden. Viele Menschen bringen alte Romane, Kochbücher oder Kinderbücher vorbei. Nur Zeitschriften und kaputte Bücher sind nicht erlaubt.",
+     "Freiwillige kontrollieren die Schränke einmal pro Woche und räumen auf. Wenn ein Schrank zu voll ist, nehmen sie einige Bücher heraus und bringen sie in ein Altersheim. Die Stadt Bern bezahlt nur die Schränke, die Arbeit machen die Nachbarn."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Bibliothekar arbeitet …",
+   [
+    "in einer Bibliothek.",
+    "in einem Restaurant.",
+    "auf einer Baustelle."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Experten empfehlen, kleinen Kindern …",
+    [
+     "nur am Wochenende vorzulesen.",
+     "keine Bilderbücher zu geben.",
+     "jeden Abend zehn Minuten vorzulesen."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Die Jahreskarte in der Kinderabteilung …",
+    [
+     "kostet 14 Euro.",
+     "bekommen Kinder bis 14 Jahre gratis.",
+     "gibt es nur für Erwachsene."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Die Vorlesestunde findet … statt.",
+    [
+     "jeden Montag um 16 Uhr",
+     "einmal im Monat",
+     "jeden Mittwoch um 16 Uhr"
+    ],
+    "c",
+    0
+   ],
+   [
+    "In einem öffentlichen Bücherschrank …",
+    [
+     "darf man Bücher mitnehmen und hineinstellen.",
+     "muss man eine Gebühr bezahlen.",
+     "bekommt man nur Zeitschriften."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Nicht erlaubt sind …",
+    [
+     "Romane.",
+     "Zeitschriften und kaputte Bücher.",
+     "Kochbücher."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Die Schränke kontrollieren …",
+    [
+     "Mitarbeiter der Stadt jeden Tag.",
+     "niemand.",
+     "Freiwillige einmal pro Woche."
+    ],
+    "c",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Fragen zum Thema Bücher und Lesen. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Herr Maier sucht gebrauchte Bücher zu einem kleinen Preis, am liebsten Krimis.",
+   "c"
+  ],
+  "ads": [
+   [
+    "a",
+    "Stadtbibliothek Graz",
+    "Bücher, Filme und Hörbücher ausleihen. Jahreskarte nur 20 Euro. Von Montag bis Samstag geöffnet."
+   ],
+   [
+    "b",
+    "Buchhandlung Lesezeit",
+    "Neue Bücher, Zeitschriften und Geschenke. Wir bestellen jedes Buch für Sie, in zwei Tagen ist es da."
+   ],
+   [
+    "c",
+    "Antiquariat Fuchs",
+    "Gebrauchte Bücher ab einem Euro, viele Krimis und Romane. Kaufen, tauschen, verkaufen."
+   ],
+   [
+    "d",
+    "Lesung im Rathaus",
+    "Die Autorin Anna Berger liest aus ihrem neuen Roman. Freitag, 19 Uhr. Eintritt frei."
+   ],
+   [
+    "e",
+    "Leseclub für Senioren",
+    "Jeden zweiten Dienstag treffen wir uns im Café Central und sprechen über Bücher. Alle sind willkommen."
+   ],
+   [
+    "f",
+    "Deutschkurs Lesen und Schreiben",
+    "Kurs für Anfänger und Fortgeschrittene. Beginn am 8. Januar, Anmeldung bis 20. Dezember."
+   ],
+   [
+    "g",
+    "Kinderbuchwelt",
+    "Bilderbücher, Märchen und Spiele für Kinder von 0 bis 10 Jahren. Vorlesestunde jeden Samstag um 10 Uhr."
+   ],
+   [
+    "h",
+    "E-Book-Portal",
+    "Tausende E-Books und Hörbücher für das Handy. Der erste Monat ist gratis, danach 9 Euro pro Monat."
+   ],
+   [
+    "i",
+    "Bücherflohmarkt",
+    "Am ersten Samstag im Monat auf dem Domplatz. Alle Bücher kosten nur 50 Cent."
+   ],
+   [
+    "j",
+    "Schreibwerkstatt",
+    "Möchten Sie eigene Geschichten schreiben? Workshop mit einer Autorin, jeden Mittwoch um 18 Uhr."
+   ]
+  ],
+  "it": [
+   [
+    "Familie Kovac möchte, dass ihre kleine Tochter jeden Samstag Geschichten hört.",
+    "g"
+   ],
+   [
+    "Herr Hofer ist Rentner und möchte mit anderen Leuten über Bücher sprechen.",
+    "e"
+   ],
+   [
+    "Frau Meier möchte auf dem Handy Hörbücher hören und nicht in die Stadt fahren.",
+    "h"
+   ],
+   [
+    "Lukas möchte eine Autorin live hören, aber er möchte kein Eintrittsgeld bezahlen.",
+    "d"
+   ],
+   [
+    "Amira möchte besser Deutsch lesen und schreiben lernen.",
+    "f"
+   ],
+   [
+    "Herr Bauer möchte im Urlaub eine Reise nach Italien buchen.",
+    "0"
+   ],
+   [
+    "Frau Lehner möchte am Wochenende viele Bücher zu einem sehr kleinen Preis kaufen.",
+    "i"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Lesen heute“. Meint die Person, dass Lesen auch heute noch wichtig ist?",
+  "ex": [
+   "Peter, 29, Dornbirn",
+   "Für mich ist Lesen sehr wichtig. Ich lese jeden Tag eine Stunde im Zug, und das macht mir großen Spaß.",
+   "J"
+  ],
+  "it": [
+   [
+    "Hannes, 58, Villach",
+    "Ich lese jeden Abend mindestens eine halbe Stunde, am liebsten Romane. Nach einem langen Arbeitstag entspannt mich das mehr als Fernsehen. Außerdem lerne ich beim Lesen viele neue Wörter und Ideen kennen.",
+    "J"
+   ],
+   [
+    "Aylin, 31, Basel",
+    "Ich finde, dass Bücher heute nicht mehr nötig sind. Wenn ich etwas wissen will, schaue ich ein kurzes Video im Internet. Das geht schneller, und ein Buch brauche ich dafür nicht.",
+    "N"
+   ],
+   [
+    "Gerhard, 63, Steyr",
+    "Ich besuche seit vielen Jahren jede Woche die Bibliothek. Dort treffe ich Freunde, und wir tauschen Tipps für neue Bücher aus. Ohne Lesen wäre mein Leben viel ärmer, und das gilt für alle Menschen.",
+    "J"
+   ],
+   [
+    "Nadia, 24, Wien",
+    "Für mich ist Lesen nicht mehr so wichtig. Als Studentin muss ich schon den ganzen Tag Texte lesen. Abends will ich nur noch Musik hören oder mit Freunden ausgehen, und ein Buch nehme ich in meiner Freizeit nicht mehr in die Hand.",
+    "N"
+   ],
+   [
+    "Stefan, 39, Luzern",
+    "Ich glaube, dass Lesen früher wichtig war, aber heute zählen Videos und Bilder viel mehr. Meine Kinder lesen kaum, und trotzdem sind sie gut in der Schule. Ich finde das in Ordnung.",
+    "N"
+   ],
+   [
+    "Elfriede, 71, Innsbruck",
+    "Ich habe meinen Enkeln schon als Babys vorgelesen. Heute sind sie zehn und zwölf und lesen selbst sehr gern. Wer gut lesen kann, versteht die Welt besser, und das ist heute genauso wichtig wie früher.",
+    "J"
+   ],
+   [
+    "Marko, 45, Zürich",
+    "In meinem Beruf muss ich viele Mails und Berichte lesen, aber ein Buch? Dafür habe ich keine Zeit, und ich vermisse nichts. Lesen in der Freizeit ist für mich überflüssig.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie haben eine Bibliothekskarte bekommen und lesen die Regeln der Bibliothek. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Benutzungsordnung",
+  "sub": "Stadtbibliothek Salzburg",
+  "body": [
+   "Öffnungszeiten: Montag bis Freitag von 10 bis 19 Uhr, am Samstag von 9 bis 13 Uhr. Am Sonntag ist die Bibliothek geschlossen.",
+   "Ausleihe: Sie dürfen bis zu acht Medien gleichzeitig ausleihen. Die Leihfrist beträgt drei Wochen und kann zweimal online verlängert werden.",
+   "Gebühren: Wenn Sie ein Buch zu spät zurückbringen, kostet das 20 Cent pro Tag. Für verlorene Bücher müssen Sie den Preis bezahlen.",
+   "Ruhe: Im Lesesaal bitte leise sprechen. Handys müssen auf lautlos gestellt sein.",
+   "Essen und Trinken: Getränke in Flaschen sind erlaubt, Essen nicht. Im Erdgeschoss gibt es ein Café.",
+   "Taschen: Große Taschen und Rucksäcke bitte in den Schließfächern lassen. Das Schließfach kostet einen Euro, den Sie zurückbekommen."
+  ],
+  "it": [
+   [
+    "Am Samstag …",
+    [
+     "ist die Bibliothek bis 19 Uhr geöffnet.",
+     "ist die Bibliothek geschlossen.",
+     "ist die Bibliothek bis 13 Uhr geöffnet."
+    ],
+    "c"
+   ],
+   [
+    "Wer ein Buch zu spät zurückbringt, …",
+    [
+     "muss 20 Cent pro Tag bezahlen.",
+     "darf keine Bücher mehr ausleihen.",
+     "bezahlt nichts."
+    ],
+    "a"
+   ],
+   [
+    "Im Lesesaal …",
+    [
+     "darf man laut telefonieren.",
+     "muss man leise sprechen.",
+     "darf man essen."
+    ],
+    "b"
+   ],
+   [
+    "Große Taschen …",
+    [
+     "darf man mit in den Lesesaal nehmen.",
+     "gibt man an der Kasse ab.",
+     "muss man in ein Schließfach legen."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Herr Wagner, hier ist die Stadtbibliothek. Das Buch, das Sie vorbestellt haben, ist jetzt da. Sie können es bis nächsten Freitag an der Information abholen. Danach geben wir es an die nächste Person weiter. Die Bibliothek ist bis 18 Uhr geöffnet. Bitte bringen Sie Ihre Karte mit.",
+   [
+    "Das Buch von Herrn Wagner ist schon da.",
+    "R"
+   ],
+   [
+    "Bis wann kann Herr Wagner das Buch abholen?",
+    [
+     "Bis morgen.",
+     "Bis nächsten Freitag.",
+     "Bis Ende des Monats."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage in der Bibliothek. Liebe Besucherinnen und Besucher! In zehn Minuten schließt die Bibliothek heute früher, nämlich schon um 16 Uhr, weil wir ein Fest für die Mitarbeiter haben. Bitte geben Sie jetzt Ihre Bücher an der Kasse ab. Morgen ist die Bibliothek wieder wie gewohnt bis 19 Uhr geöffnet.",
+   [
+    "Die Bibliothek schließt morgen auch um 16 Uhr.",
+    "F"
+   ],
+   [
+    "Warum schließt die Bibliothek heute früher?",
+    [
+     "Wegen eines Festes.",
+     "Wegen eines Problems mit dem Strom.",
+     "Wegen schlechten Wetters."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Radiosendung. Heute Abend um 19 Uhr liest die bekannte Autorin Clara Weiss im Literaturhaus in Wien aus ihrem neuen Roman. Die Lesung dauert etwa eine Stunde, danach kann man der Autorin Fragen stellen. Karten kosten 8 Euro, Studenten zahlen nur 4 Euro. Man kann an der Abendkasse bezahlen.",
+   [
+    "Nach der Lesung kann man Fragen stellen.",
+    "R"
+   ],
+   [
+    "Was kostet eine Karte für Studenten?",
+    [
+     "4 Euro.",
+     "8 Euro.",
+     "Nichts."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Mama, hier ist Tim. Ich bin gerade in der Bibliothek, und ich habe meine Karte vergessen. Kannst du bitte meine Karte vorbeibringen? Sie liegt auf meinem Schreibtisch. Ich lerne noch bis fünf Uhr hier. Danke!",
+   [
+    "Tim lernt zu Hause.",
+    "F"
+   ],
+   [
+    "Was soll die Mama tun?",
+    [
+     "Tim abholen.",
+     "Die Karte zur Bibliothek bringen.",
+     "Ein Buch kaufen."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Lust auf ein gutes Buch? Am Samstag findet im Stadtpark in Bregenz der große Bücherflohmarkt statt. Von 9 bis 15 Uhr gibt es tausende Bücher für Kinder und Erwachsene. Jedes Buch kostet nur einen Euro. Bei Regen findet der Flohmarkt in der Turnhalle statt.",
+   [
+    "Jedes Buch kostet zwei Euro.",
+    "F"
+   ],
+   [
+    "Wo findet der Flohmarkt bei Regen statt?",
+    [
+     "Im Stadtpark.",
+     "In der Turnhalle.",
+     "Gar nicht."
+    ],
+    "b"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie machen eine Führung durch die Stadtbibliothek und hören die Bibliothekarin Frau Aigner. Sie hören den Text einmal.",
+  "g": "f",
+  "t": "Guten Morgen, liebe Gäste, und herzlich willkommen in der Stadtbibliothek Innsbruck! Mein Name ist Sabine Aigner, ich bin Bibliothekarin und arbeite seit fünfzehn Jahren hier. Ich zeige Ihnen jetzt die wichtigsten Bereiche. Hier im Erdgeschoss finden Sie die Romane, die Krimis und die Zeitungen. Die Kinderabteilung ist im ersten Stock, und im zweiten Stock gibt es den Lesesaal und die Computer. Die Computer sind gratis, aber Sie dürfen sie nur eine Stunde pro Tag benutzen. Wenn Sie ein Buch ausleihen möchten, brauchen Sie die Bibliothekskarte. Sie kostet 20 Euro im Jahr. Mit der Karte können Sie auch Filme und Hörbücher ausleihen. Ein Tipp: Auf unserer Internetseite können Sie nachsehen, ob ein Buch gerade frei ist, und Sie können es dort auch vorbestellen. Das spart Zeit. Noch eine Information: Jeden ersten Montag im Monat bleibt die Bibliothek wegen einer Besprechung bis zwölf Uhr geschlossen. Wenn Sie Fragen haben, kommen Sie nach der Führung zu mir an die Information. Dort bekommen Sie auch einen Plan vom Haus.",
+  "it": [
+   [
+    "Die Kinderabteilung ist …",
+    [
+     "im Erdgeschoss.",
+     "im zweiten Stock.",
+     "im ersten Stock."
+    ],
+    "c"
+   ],
+   [
+    "Die Computer darf man …",
+    [
+     "nur am Vormittag benutzen.",
+     "den ganzen Tag benutzen.",
+     "nur eine Stunde pro Tag benutzen."
+    ],
+    "c"
+   ],
+   [
+    "Die Bibliothekskarte kostet …",
+    [
+     "20 Euro im Jahr.",
+     "20 Euro im Monat.",
+     "10 Euro im Jahr."
+    ],
+    "a"
+   ],
+   [
+    "Auf der Internetseite kann man …",
+    [
+     "Bücher kaufen.",
+     "ein Buch vorbestellen.",
+     "Filme ansehen."
+    ],
+    "b"
+   ],
+   [
+    "Jeden ersten Montag im Monat …",
+    [
+     "ist die Bibliothek den ganzen Tag geschlossen.",
+     "gibt es eine Lesung.",
+     "ist die Bibliothek bis zwölf Uhr geschlossen."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Julia und Markus. Sie hören das Gespräch einmal.",
+  "t": [
+   "Julia: Hallo Markus! Was liest du denn da?",
+   "Markus: Hallo Julia! Das ist ein Krimi, den ich gestern aus der Bibliothek geholt habe. Er ist ziemlich spannend.",
+   "Julia: Du gehst in die Bibliothek? Ich kaufe meine Bücher immer im Internet.",
+   "Markus: Das ist doch teuer! Die Bibliothekskarte kostet nur 20 Euro im Jahr, und ich lese ungefähr ein Buch pro Woche.",
+   "Julia: Stimmt, das ist wirklich viel billiger. Aber ich habe keine Zeit, in die Stadt zu fahren.",
+   "Markus: Du kannst auch E-Books online ausleihen. Das geht mit der Karte, und du musst nicht aus dem Haus gehen.",
+   "Julia: Echt? Das wusste ich nicht. Gibt es da auch Hörbücher?",
+   "Markus: Ja, sehr viele. Ich höre sie im Zug auf dem Weg zur Arbeit.",
+   "Julia: Das klingt super. Kommst du am Samstag mit mir in die Bibliothek? Dann melde ich mich an.",
+   "Markus: Gern! Ich muss sowieso ein Buch zurückbringen. Treffen wir uns um zehn Uhr vor dem Eingang?"
+  ],
+  "it": [
+   [
+    "Markus liest gerade einen Krimi.",
+    "R"
+   ],
+   [
+    "Markus hat das Buch im Internet gekauft.",
+    "F"
+   ],
+   [
+    "Julia kauft ihre Bücher meistens im Internet.",
+    "R"
+   ],
+   [
+    "Die Bibliothekskarte kostet 20 Euro im Monat.",
+    "F"
+   ],
+   [
+    "Man kann mit der Karte auch E-Books ausleihen.",
+    "R"
+   ],
+   [
+    "Markus hört Hörbücher zu Hause.",
+    "F"
+   ],
+   [
+    "Julia und Markus treffen sich am Samstag.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Die Moderatorin der Radiosendung „Lesen und Leben“ diskutiert mit Herrn Pichler, einem Buchhändler, und Frau Dragic, die in ihrer Freizeit viel liest, über das Thema „Papier oder Bildschirm?“.",
+  "who": [
+   "Moderatorin",
+   "Herr Pichler",
+   "Frau Dragic"
+  ],
+  "t": [
+   "Moderatorin: Willkommen bei „Lesen und Leben“. Heute fragen wir: Papier oder Bildschirm? Bei mir sind Herr Pichler, der seit zwanzig Jahren eine Buchhandlung in Graz hat, und Frau Dragic, die in ihrer Freizeit sehr viel liest. Herr Pichler, warum lesen Sie lieber auf Papier?",
+   "Herr Pichler: Ein Buch hat einen besonderen Geruch, und ich kann es in die Hand nehmen. Außerdem tun mir die Augen weh, wenn ich lange auf einen Bildschirm schaue. Meine Kunden sagen das auch oft.",
+   "Moderatorin: Ich muss gestehen, dass ich fast nur noch auf dem Handy lese. Auf dem Weg zur Arbeit habe ich ja kaum Platz für ein dickes Buch.",
+   "Frau Dragic: Das verstehe ich gut. Ich habe auch ein E-Book-Gerät, und ich nehme es in den Urlaub mit. Dort sind hundert Bücher drauf, und es wiegt weniger als ein einziges Taschenbuch.",
+   "Moderatorin: Frau Dragic, lesen Sie dann gar keine Bücher aus Papier mehr?",
+   "Frau Dragic: Doch, zu Hause schon. Ich leihe sie in der Bibliothek aus, denn Bücher zu kaufen wäre für mich zu teuer. Ich lese ungefähr drei Bücher pro Monat.",
+   "Herr Pichler: Das ist ein Vorteil, das stimmt. Aber ein Buch aus Papier kann man verschenken, und es braucht keinen Strom.",
+   "Moderatorin: Haben Sie einen Tipp für Menschen, die wenig lesen?",
+   "Herr Pichler: Fangen Sie mit einem kurzen Buch an, und lesen Sie jeden Abend nur zehn Minuten.",
+   "Frau Dragic: Und lesen Sie das, was Ihnen Spaß macht, auch einen Comic oder eine Zeitschrift.",
+   "Moderatorin: Vielen Dank Ihnen beiden! Ich gehe nach der Sendung gleich in die Bibliothek und leihe mir ein richtiges Buch aus."
+  ],
+  "it": [
+   [
+    "Er mag den Geruch von Büchern.",
+    "b"
+   ],
+   [
+    "Sie nimmt im Urlaub ein E-Book-Gerät mit.",
+    "c"
+   ],
+   [
+    "Sie liest fast nur noch auf dem Handy.",
+    "a"
+   ],
+   [
+    "Ihm tun von einem Bildschirm die Augen weh.",
+    "b"
+   ],
+   [
+    "Sie leiht Bücher in der Bibliothek aus.",
+    "c"
+   ],
+   [
+    "Er rät, jeden Abend zehn Minuten zu lesen.",
+    "b"
+   ],
+   [
+    "Sie will nach der Sendung ein Buch ausleihen.",
+    "a"
+   ],
+   [
+    "Sie rät, auch Comics oder Zeitschriften zu lesen.",
+    "c"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund möchte mehr lesen, weiß aber nicht, womit sie / er anfangen soll. Sie / Er schreibt Ihnen und fragt um Rat.",
+  "points": [
+   "Beschreiben Sie: Was lesen Sie gern und wie oft?",
+   "Begründen Sie: Warum ist Lesen für viele Menschen wichtig?",
+   "Machen Sie einen Vorschlag, wie Sie Ihrer Freundin / Ihrem Freund helfen können."
+  ],
+  "model": "Liebe Marta,\nvielen Dank für deine Nachricht! Ich lese gern Krimis und Zeitungen, ungefähr eine Stunde am Tag. Lesen ist für viele Menschen wichtig, weil man dabei entspannt und viele neue Wörter lernt. Hast du Lust, am Samstag mit mir in die Bibliothek zu gehen? Dort kannst du ohne viel Geld Bücher ausleihen, und wir finden bestimmt ein kurzes Buch für den Anfang.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Lesen heute“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Thomas",
+   "when": "12.11. · 20:15 Uhr",
+   "text": "Ich finde, dass Bücher heute nicht mehr wichtig sind. Alles steht im Internet, und Lesen kostet nur Zeit. Ich schaue lieber Videos."
+  },
+  "model": "Hallo Thomas,\nich verstehe deine Meinung, aber ich sehe das anders. Meiner Meinung nach sind Bücher auch heute noch wichtig, weil man beim Lesen ruhiger wird und sich besser konzentrieren kann. Zum Beispiel lese ich jeden Abend zwanzig Minuten, und danach schlafe ich viel besser. Bei Informationen hast du aber recht: Im Internet findet man sie schnell.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben am Samstag einen Termin für eine Führung durch die Stadtbibliothek bei Frau Huber. Sie sind aber krank und können nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie nach einem neuen Termin."
+  ],
+  "model": "Sehr geehrte Frau Huber,\nleider kann ich am Samstag nicht zur Führung kommen, weil ich krank bin. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel nächste Woche?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Seit drei Monaten gehe ich regelmäßig in die Stadtbibliothek in Linz.",
+  "2": "Die Jahreskarte kostet für Erwachsene 25 Euro, für Studenten nur 10 Euro.",
+  "3": "Damit darf ich zehn Medien gleichzeitig ausleihen, also Bücher, Filme oder Hörbücher.",
+  "4": "Nach vier Wochen muss ich alles zurückbringen.",
+  "5": "Dort ist es ruhig, und man kann auch kostenlos im Internet arbeiten.",
+  "6": "Am Donnerstag gibt es außerdem manchmal eine Lesung mit einem Autor, und im Café nebenan trinke ich danach gern einen Kaffee.",
+  "7": "Experten empfehlen deshalb, schon mit kleinen Kindern jeden Abend zehn Minuten vorzulesen.",
+  "8": "Dort dürfen Kinder bis 14 Jahre die Jahreskarte gratis bekommen.",
+  "9": "Außerdem gibt es jeden Mittwoch um 16 Uhr eine Vorlesestunde, bei der Kinder zuhören und mitmachen können.",
+  "10": "Jeder darf dort ein Buch mitnehmen oder eigene Bücher hineinstellen.",
+  "11": "Nur Zeitschriften und kaputte Bücher sind nicht erlaubt.",
+  "12": "Freiwillige kontrollieren die Schränke einmal pro Woche und räumen auf.",
+  "27": "Montag bis Freitag von 10 bis 19 Uhr, am Samstag von 9 bis 13 Uhr.",
+  "28": "Wenn Sie ein Buch zu spät zurückbringen, kostet das 20 Cent pro Tag.",
+  "29": "Im Lesesaal bitte leise sprechen.",
+  "30": "Große Taschen und Rucksäcke bitte in den Schließfächern lassen."
+ }
+}

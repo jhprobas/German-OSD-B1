@@ -131,3 +131,5 @@
 - 2026-12-23: highlighter added to 2.0 (Lesen, Hören); proof sentences for all 28 own sets (448) in 1.x and 2.0; set 29 synced to 2.0.
 - 2026-12-24: quality check, fixed 0
 - 2026-12-24: new practice set 30 „Garten und Balkon“
+- 2026-12-25: quality check, fixed 0
+- 2026-12-25: new practice set 31 „Bibliothek und Bücher“
