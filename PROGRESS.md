@@ -134,3 +134,4 @@
 - 2026-12-25: quality check, fixed 0
 - 2026-12-25: new practice set 31 „Bibliothek und Bücher“
 - 2026-12-26: quality check, fixed 0
+- 2026-12-26: new practice set 32 „Wandern und Berge“

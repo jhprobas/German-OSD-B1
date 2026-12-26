@@ -1,0 +1,599 @@
+{
+ "name": "Wandern und Berge",
+ "L1": {
+  "head": "Tinas Blog · Mein erster Berg",
+  "sub": "Sonntag, 9. August",
+  "body": [
+   "Letzten Samstag bin ich zum ersten Mal in den Bergen gewandert. Mein Kollege Daniel wandert seit zehn Jahren und hat mich einfach mitgenommen. Wir sind um sieben Uhr mit dem Zug nach Hallstatt gefahren, denn mit dem Auto hätten wir keinen Parkplatz gefunden.",
+   "Der Weg nach oben war nicht schwer, aber lang: Wir sind vier Stunden gegangen, mit zwei Pausen. Zum Glück hatte ich gute Schuhe, die ich vorher im Sportgeschäft gekauft habe. Die Verkäuferin hat mir auch Wandersocken empfohlen, und das war eine sehr gute Idee.",
+   "Oben auf der Hütte haben wir Suppe mit Brot gegessen und den Ausblick genossen. Der Hüttenwirt hat uns gesagt, dass man am Nachmittag mit Gewittern rechnen muss. Deshalb sind wir schon um ein Uhr wieder nach unten gegangen.",
+   "Am Abend war ich sehr müde, aber glücklich. Im nächsten Monat gehe ich wieder, und diesmal nehme ich meine Schwester mit. Eure Tina"
+  ],
+  "ex": [
+   "Tina schreibt über eine Wanderung.",
+   "R"
+  ],
+  "it": [
+   [
+    "Daniel hat Tina zur Wanderung mitgenommen.",
+    "R"
+   ],
+   [
+    "Tina und Daniel sind mit dem Auto nach Hallstatt gefahren.",
+    "F"
+   ],
+   [
+    "Tina hat ihre Wanderschuhe von Daniel geliehen.",
+    "F"
+   ],
+   [
+    "Der Hüttenwirt hat vor Gewittern am Nachmittag gewarnt.",
+    "R"
+   ],
+   [
+    "Tina geht im nächsten Monat allein wandern.",
+    "F"
+   ],
+   [
+    "Auf der Hütte haben Tina und Daniel Suppe gegessen.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Sicher wandern: Tipps der Bergrettung",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Jedes Jahr gehen in Österreich viele Menschen in den Bergen wandern, aber nicht alle sind gut vorbereitet. Die Bergrettung rät deshalb, vor jeder Tour in den Wetterbericht zu schauen, denn im Gebirge kann sich das Wetter schnell ändern.",
+     "Außerdem sollte man nie allein gehen, wenn man den Weg nicht kennt. Wer doch allein unterwegs ist, soll zu Hause sagen, wohin er geht und wann er zurückkommt. Mit einem vollen Akku im Handy kann man im Notfall die Nummer 112 anrufen.",
+     "Auch die Kleidung ist wichtig. Man braucht feste Schuhe, eine warme Jacke und eine Regenjacke, auch wenn die Sonne scheint. Zu Mittag sollte man etwas essen und genug Wasser trinken, mindestens einen Liter pro Person."
+    ]
+   },
+   {
+    "head": "Gelb ist der richtige Weg",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In der Schweiz gibt es mehr als 65 000 Kilometer Wanderwege. Man erkennt sie an gelben Wegweisern, auf denen steht, wie lange man bis zum nächsten Ziel braucht. Die Zeit wird in Stunden und Minuten angegeben, nicht in Kilometern.",
+     "Die Wege sind in drei Gruppen eingeteilt. Gelbe Wege sind einfach und auch für Familien geeignet. Rot-weiße Wege sind Bergwanderwege, dort braucht man gute Schuhe und etwas Erfahrung. Blau-weiße Wege sind Alpinwanderwege und nur für geübte Wanderer gedacht.",
+     "Wer unsicher ist, fragt am besten im Tourismusbüro. Dort bekommt man gratis eine Karte, und die Mitarbeiter geben Tipps für das Wetter und die Wege."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Wanderführer …",
+   [
+    "geht mit Gästen in den Bergen.",
+    "arbeitet in einer Bank.",
+    "verkauft Brot."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Die Bergrettung empfiehlt, …",
+    [
+     "zu Hause zu bleiben, wenn die Sonne scheint.",
+     "vor der Tour den Wetterbericht anzusehen.",
+     "immer allein zu gehen."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Wer allein wandert, soll …",
+    [
+     "zu Hause sagen, wohin er geht.",
+     "das Handy zu Hause lassen.",
+     "keine Pause machen."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Beim Wandern soll man …",
+    [
+     "nichts essen.",
+     "nur am Abend Wasser trinken.",
+     "genug Wasser trinken."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Auf den gelben Wegweisern steht, …",
+    [
+     "wie lange man bis zum nächsten Ziel braucht.",
+     "wie hoch der Berg ist.",
+     "wie viel die Hütte kostet."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Gelbe Wege sind …",
+    [
+     "nur für geübte Wanderer.",
+     "für Kinder verboten.",
+     "einfach und für Familien geeignet."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Blau-weiße Wege …",
+    [
+     "sind besonders einfach.",
+     "sind nur für geübte Wanderer gedacht.",
+     "gibt es nur für Familien."
+    ],
+    "b",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Fragen zum Thema Wandern. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Herr Gruber möchte neue Wanderschuhe kaufen, aber nicht viel Geld bezahlen.",
+   "b"
+  ],
+  "ads": [
+   [
+    "a",
+    "Alpenverein Wien",
+    "Wanderungen für Anfänger jeden Sonntag. Treffpunkt um 8 Uhr am Westbahnhof. Mitglieder zahlen nichts, Gäste 5 Euro."
+   ],
+   [
+    "b",
+    "Sport Berger",
+    "Wanderschuhe, Rucksäcke und Jacken. Diese Woche sind alle Wanderschuhe 30 Prozent billiger."
+   ],
+   [
+    "c",
+    "Berghütte Edelweiß",
+    "Übernachten mit Frühstück ab 35 Euro. Warme Küche bis 20 Uhr. Reservierung auf unserer Internetseite."
+   ],
+   [
+    "d",
+    "Seilbahn Hochkogel",
+    "Mit der Gondel in zehn Minuten auf 1800 Meter. Kinder bis 6 Jahre fahren gratis."
+   ],
+   [
+    "e",
+    "Wanderführer Peter",
+    "Geführte Tagestouren in kleinen Gruppen. Wir zeigen Ihnen die schönsten Wege in Tirol. Anmeldung bis Freitag."
+   ],
+   [
+    "f",
+    "Bergwetter aktuell",
+    "Der Wetterbericht für alle Berge in Österreich. Auch als App für das Handy. Gratis."
+   ],
+   [
+    "g",
+    "Erste Hilfe in den Bergen",
+    "Was tun bei einem Unfall? Kurs am Samstag von 9 bis 13 Uhr. Preis: 40 Euro."
+   ],
+   [
+    "h",
+    "Märchenweg",
+    "Ein Weg mit Spielstationen für Kinder von 4 bis 10 Jahren. Dauer nur eineinhalb Stunden. Eintritt frei."
+   ],
+   [
+    "i",
+    "Wanderkarten Weber",
+    "Karten und Bücher für ganz Österreich und die Schweiz. Auch gebraucht."
+   ],
+   [
+    "j",
+    "Fotokurs Natur",
+    "Lernen Sie, Landschaften zu fotografieren. Kurs mit Ausflug am Sonntag um 10 Uhr."
+   ]
+  ],
+  "it": [
+   [
+    "Familie Schmid hat zwei kleine Kinder und möchte einen kurzen Spaziergang mit Spielen machen.",
+    "h"
+   ],
+   [
+    "Frau Yilmaz kennt die Berge nicht und möchte mit einem Experten eine Tour machen.",
+    "e"
+   ],
+   [
+    "Herr Kern möchte vor dem Ausflug am Sonntag das Wetter auf dem Handy ansehen.",
+    "f"
+   ],
+   [
+    "Eine Gruppe möchte eine Nacht in den Bergen bleiben und dort auch warm essen.",
+    "c"
+   ],
+   [
+    "Lena möchte lernen, wie man bei einem Unfall in den Bergen hilft.",
+    "g"
+   ],
+   [
+    "Mia ist neu in Wien und möchte jeden Sonntag mit anderen Leuten wandern gehen.",
+    "a"
+   ],
+   [
+    "Herr Weiß möchte im Winter einen Skikurs buchen.",
+    "0"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Wandern“. Findet die Person Wandern als Hobby gut?",
+  "ex": [
+   "Peter, 34, Zell am See",
+   "Ich wandere jeden Sonntag. Nach einer Woche im Büro tut mir die frische Luft gut, und ich kann den Kopf frei machen. Für mich gibt es kein besseres Hobby.",
+   "J"
+  ],
+  "it": [
+   [
+    "Karin, 52, Graz",
+    "Seit zehn Jahren gehe ich mit meinem Mann jeden Sonntag wandern. In der Natur kann ich mich wunderbar erholen, und ich bleibe fit. Das kann ich nur empfehlen.",
+    "J"
+   ],
+   [
+    "Murat, 28, Zürich",
+    "Ich finde Wandern langweilig. Stundenlang bergauf gehen, und oben ist man müde und hat Hunger. Ich fahre lieber mit dem Rad oder gehe ins Fitnessstudio. Das macht mir mehr Spaß.",
+    "N"
+   ],
+   [
+    "Sabine, 41, Bregenz",
+    "Ich war letztes Jahr zweimal wandern. Es war nass und kalt, und wir haben uns verirrt. Seitdem bleibe ich lieber zu Hause. Wandern ist nichts für mich.",
+    "N"
+   ],
+   [
+    "Franz, 66, Bad Ischl",
+    "Mit meinen Freunden gehe ich schon immer in die Berge. Es kostet fast nichts, und man sieht schöne Landschaften. Auch mit 66 Jahren wandere ich noch gern, nur etwas langsamer.",
+    "J"
+   ],
+   [
+    "Tobias, 35, Basel",
+    "Wandern ist mir zu teuer. Man braucht Schuhe, Jacke und Rucksack und muss oft noch eine Fahrkarte bezahlen. Ich gebe mein Geld lieber für andere Dinge aus. Außerdem habe ich am Wochenende keine Zeit.",
+    "N"
+   ],
+   [
+    "Ayse, 47, Linz",
+    "Unsere ganze Familie wandert gern. Die Kinder laufen schon mit fünf Jahren mit, und wir erzählen uns unterwegs viel. Nach der Wanderung essen wir immer auf einer Hütte, das ist wie ein kleiner Urlaub.",
+    "J"
+   ],
+   [
+    "Georg, 59, Chur",
+    "Ich finde, dass Wandern überschätzt wird. Man geht stundenlang im Kreis und sieht am Ende nur Bäume. Ich besuche lieber Museen und andere Städte.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie übernachten auf einer Berghütte und lesen die Hausordnung. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Hausordnung",
+  "sub": "Berghütte Almblick, Tirol",
+  "body": [
+   "Essen: Frühstück: von 6.30 bis 8.00 Uhr. Das Abendessen gibt es um 18.30 Uhr.",
+   "Nachtruhe: Ab 22 Uhr bitte leise sein. Das Licht im Schlafraum wird um 22 Uhr ausgemacht.",
+   "Schuhe: Wanderschuhe bitte im Schuhraum lassen. Im Haus trägt man Hausschuhe, die Sie an der Rezeption leihen können.",
+   "Wasser: Das Wasser auf der Hütte ist knapp. Duschen kostet drei Euro für fünf Minuten.",
+   "Bezahlung: Bitte nur mit Bargeld bezahlen. Kreditkarten werden nicht angenommen.",
+   "Abreise: Bitte verlassen Sie Ihr Bett bis 9 Uhr und nehmen Sie Ihren Müll mit ins Tal."
+  ],
+  "it": [
+   [
+    "Das Frühstück gibt es …",
+    [
+     "von 6.30 bis 8.00 Uhr.",
+     "erst um 10 Uhr.",
+     "nur auf Bestellung."
+    ],
+    "a"
+   ],
+   [
+    "Wanderschuhe …",
+    [
+     "darf man im Schlafraum tragen.",
+     "muss man mitnehmen und waschen.",
+     "lässt man im Schuhraum."
+    ],
+    "c"
+   ],
+   [
+    "Duschen …",
+    [
+     "ist gratis.",
+     "kostet drei Euro.",
+     "gibt es nur am Morgen."
+    ],
+    "b"
+   ],
+   [
+    "Bezahlen kann man …",
+    [
+     "nur mit Bargeld.",
+     "mit Kreditkarte.",
+     "auch mit dem Handy."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Frau Berger, hier ist Peter Huber, Ihr Wanderführer. Die Wanderung am Sonntag findet leider nicht statt, weil für den ganzen Tag Regen und Gewitter angesagt ist. Wir machen die Tour am nächsten Samstag. Treffpunkt ist wie geplant um acht Uhr beim Bahnhof. Bitte rufen Sie mich nur an, wenn Sie am Samstag keine Zeit haben.",
+   [
+    "Die Wanderung findet am Sonntag statt.",
+    "F"
+   ],
+   [
+    "Wann ist der neue Termin?",
+    [
+     "Am nächsten Sonntag.",
+     "Am nächsten Samstag.",
+     "Am Montag."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage an der Bergbahn. Liebe Gäste! Wegen des starken Windes fährt die Seilbahn heute nicht auf den Gipfel. Sie fährt nur bis zur Mittelstation. Dort gibt es ein Restaurant und einen kleinen Spielplatz. Wenn Sie die Fahrkarte schon gekauft haben, bekommen Sie an der Kasse Ihr Geld zurück.",
+   [
+    "Die Seilbahn fährt heute bis zur Mittelstation.",
+    "R"
+   ],
+   [
+    "Warum fährt die Bahn nicht auf den Gipfel?",
+    [
+     "Wegen des starken Windes.",
+     "Wegen einer Reparatur.",
+     "Wegen Schnee."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören den Wetterbericht im Radio. Und nun das Wetter für morgen in den Bergen. Am Vormittag scheint noch die Sonne, aber ab Mittag ziehen von Westen Wolken auf, und am Nachmittag gibt es in den Alpen Gewitter. Die Temperatur liegt im Tal bei 24 Grad, auf 2000 Metern nur bei 10 Grad. Wanderer sollten also früh losgehen.",
+   [
+    "Am Nachmittag gibt es in den Alpen Gewitter.",
+    "R"
+   ],
+   [
+    "Was sollten Wanderer tun?",
+    [
+     "Zu Hause bleiben.",
+     "Eine Sonnenbrille kaufen.",
+     "Früh losgehen."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Papa, hier ist Nina. Wir sind jetzt auf der Hütte, und es ist wunderschön. Der Weg war länger, als wir gedacht haben, deshalb kommen wir erst um acht Uhr abends zurück. Kannst du uns bitte am Bahnhof abholen? Mein Handy hat nur noch wenig Akku, ich rufe also später nicht mehr an.",
+   [
+    "Nina ruft aus dem Büro an.",
+    "F"
+   ],
+   [
+    "Was soll der Papa tun?",
+    [
+     "Nina am Bahnhof abholen.",
+     "Nina später anrufen.",
+     "Eine Hütte reservieren."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Brauchen Sie neue Wanderschuhe? Dann kommen Sie zu Sport Berger in der Hauptstraße! Nur diese Woche sind alle Wanderschuhe und Rucksäcke 30 Prozent billiger. Unsere Verkäufer testen die Schuhe mit Ihnen, und Sie bekommen gratis ein Paar Wandersocken. Wir haben von Montag bis Samstag von 9 bis 18 Uhr für Sie geöffnet.",
+   [
+    "Das Geschäft ist auch am Samstag geöffnet.",
+    "R"
+   ],
+   [
+    "Was bekommt man gratis?",
+    [
+     "Eine Jacke.",
+     "Einen Rucksack.",
+     "Ein Paar Wandersocken."
+    ],
+    "c"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie machen eine geführte Wanderung im Nationalpark Hohe Tauern und hören die Wanderführerin Frau Kofler. Sie hören den Text einmal.",
+  "g": "f",
+  "t": "Guten Morgen, liebe Wanderfreunde, und herzlich willkommen! Mein Name ist Maria Kofler, ich bin Wanderführerin und arbeite seit zwölf Jahren im Nationalpark Hohe Tauern. Heute gehen wir zusammen zu einer Almhütte an einem kleinen See. Die Tour dauert etwa sechs Stunden, mit einer Mittagspause. Wir starten hier am Parkplatz um neun Uhr und sind gegen drei Uhr wieder zurück. Der Weg ist nicht schwer, aber es geht einige Stunden bergauf. Bitte bleiben Sie immer in der Gruppe. Wasser haben Sie hoffentlich dabei, denn auf dem Weg gibt es keine Quelle. Das Mittagessen können Sie auf der Hütte kaufen, eine Suppe kostet sieben Euro. Wenn Sie ein Foto machen möchten, sagen Sie bitte Bescheid, dann warten wir. Und noch etwas: Hunde dürfen Sie gern mitnehmen, aber im Nationalpark nur an der Leine. So, jetzt geht es los!",
+  "it": [
+   [
+    "Die Wanderung dauert …",
+    [
+     "etwa vier Stunden.",
+     "etwa sechs Stunden.",
+     "den ganzen Tag bis zum Abend."
+    ],
+    "b"
+   ],
+   [
+    "Die Gruppe startet …",
+    [
+     "um neun Uhr am Parkplatz.",
+     "um acht Uhr an der Hütte.",
+     "um zehn Uhr am Bahnhof."
+    ],
+    "a"
+   ],
+   [
+    "Auf dem Weg gibt es …",
+    [
+     "ein Restaurant.",
+     "viele Quellen.",
+     "keine Quelle."
+    ],
+    "c"
+   ],
+   [
+    "Eine Suppe auf der Hütte kostet …",
+    [
+     "sieben Euro.",
+     "neun Euro.",
+     "fünf Euro."
+    ],
+    "a"
+   ],
+   [
+    "Hunde sind im Nationalpark …",
+    [
+     "ohne Leine erlaubt.",
+     "verboten.",
+     "nur an der Leine erlaubt."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Lisa und Jonas. Sie hören das Gespräch einmal.",
+  "t": [
+   "Lisa: Hallo Jonas! Du siehst müde aus. Was hast du am Wochenende gemacht?",
+   "Jonas: Hallo Lisa! Ich war am Samstag mit meinem Bruder wandern, auf einem Berg bei Bregenz. Wir sind schon um sechs Uhr aufgestanden.",
+   "Lisa: Um sechs Uhr am Samstag? Das wäre mir zu früh. War es denn schön?",
+   "Jonas: Sehr schön! Das Wetter war perfekt, und oben hatten wir einen tollen Blick auf den Bodensee. Nur der Rückweg war anstrengend, weil mir die Füße wehgetan haben.",
+   "Lisa: Hattest du keine Wanderschuhe an?",
+   "Jonas: Doch, aber sie sind noch ganz neu. Ich habe sie erst letzte Woche gekauft.",
+   "Lisa: Das ist der Fehler! Neue Schuhe soll man zuerst ein paar Tage in der Stadt tragen. Ich möchte nächsten Sonntag auch wandern gehen, aber ich habe niemanden, der mitkommt.",
+   "Jonas: Ich komme gern mit! Am Sonntag habe ich Zeit. Wohin möchtest du denn?",
+   "Lisa: Ich dachte an den Weg am See entlang, der ist nicht so steil. Das dauert ungefähr drei Stunden.",
+   "Jonas: Perfekt. Dann nehme ich meine alten Schuhe mit. Treffen wir uns um neun Uhr am Bahnhof?"
+  ],
+  "it": [
+   [
+    "Jonas war am Samstag wandern.",
+    "R"
+   ],
+   [
+    "Jonas war allein unterwegs.",
+    "F"
+   ],
+   [
+    "Das Wetter war gut.",
+    "R"
+   ],
+   [
+    "Auf dem Rückweg haben Jonas die Füße wehgetan.",
+    "R"
+   ],
+   [
+    "Die Wanderschuhe von Jonas sind alt.",
+    "F"
+   ],
+   [
+    "Lisa möchte am Sonntag wandern gehen.",
+    "R"
+   ],
+   [
+    "Lisa und Jonas treffen sich um zehn Uhr am Bahnhof.",
+    "F"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Die Moderatorin der Radiosendung „Sport und Freizeit“ diskutiert mit Herrn Steiner, einem Bergführer, und Frau Novak, die mit ihrer Familie gern wandert, über das Thema „Wandern: ein Hobby für alle?“.",
+  "who": [
+   "Moderatorin",
+   "Herr Steiner",
+   "Frau Novak"
+  ],
+  "t": [
+   "Moderatorin: Willkommen bei „Sport und Freizeit“. Heute fragen wir: Ist Wandern ein Hobby für alle? Bei mir sind Herr Steiner, der seit zwanzig Jahren als Bergführer in Tirol arbeitet, und Frau Novak, die jedes Wochenende mit ihrer Familie wandert. Herr Steiner, was ist das Schönste am Wandern?",
+   "Herr Steiner: Für mich ist es die Ruhe. Im Beruf bin ich oft mit Gruppen unterwegs, aber am liebsten gehe ich allein in den frühen Morgenstunden los. Dann ist noch niemand auf dem Weg, und ich höre nur die Vögel.",
+   "Moderatorin: Ich muss gestehen, dass ich noch nie in den Bergen war. Ich habe Angst, dass ich nicht fit genug bin.",
+   "Frau Novak: Das ist ein häufiger Irrtum. Man muss nicht fit sein, um zu beginnen. Wir haben mit kurzen Wegen angefangen, und jetzt schaffen wir auch sechs Stunden. Meine Tochter ist erst acht und wandert schon ganz selbstständig mit.",
+   "Moderatorin: Und was brauche ich, wenn ich mit dem Wandern anfange?",
+   "Herr Steiner: Das Wichtigste sind gute Schuhe. Alles andere kann man leihen oder gebraucht kaufen. Ich sehe leider oft Leute in Turnschuhen, und das ist gefährlich.",
+   "Frau Novak: Und genug zu essen und zu trinken. Wir nehmen immer Äpfel und Nüsse mit. Eine Wanderung mit leerem Magen macht keinen Spaß.",
+   "Moderatorin: Haben Sie noch einen Tipp für Anfänger?",
+   "Herr Steiner: Gehen Sie langsam. Wer zu schnell geht, ist nach einer Stunde müde.",
+   "Frau Novak: Und suchen Sie sich einen Weg mit einer Hütte am Ziel. Das motiviert!",
+   "Moderatorin: Dann probiere ich es nächstes Wochenende gleich aus. Vielen Dank Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Er geht am liebsten allein und früh am Morgen los.",
+    "b"
+   ],
+   [
+    "Sie hat Angst, dass sie nicht fit genug ist.",
+    "a"
+   ],
+   [
+    "Ihre Tochter wandert schon mit.",
+    "c"
+   ],
+   [
+    "Er sagt, dass gute Schuhe das Wichtigste sind.",
+    "b"
+   ],
+   [
+    "Sie nimmt beim Wandern immer Äpfel und Nüsse mit.",
+    "c"
+   ],
+   [
+    "Er rät, am Anfang langsam zu gehen.",
+    "b"
+   ],
+   [
+    "Sie war noch nie in den Bergen.",
+    "a"
+   ],
+   [
+    "Sie rät, einen Weg mit einer Hütte am Ziel zu wählen.",
+    "c"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland besucht Sie im Sommer und möchte gern mit Ihnen wandern gehen. Sie / Er schreibt Ihnen und fragt, was sie / er planen soll.",
+  "points": [
+   "Beschreiben Sie: Welche Wege oder Berge gibt es in Ihrer Nähe?",
+   "Begründen Sie: Warum ist Wandern ein gutes Hobby?",
+   "Machen Sie einen Vorschlag für einen Tag und sagen Sie, was man mitnehmen soll."
+  ],
+  "model": "Lieber Tom,\nvielen Dank für deine Nachricht! Ich freue mich sehr auf deinen Besuch. In meiner Nähe gibt es einen schönen Weg am Fluss und einen kleinen Berg mit einer Hütte. Wandern ist ein gutes Hobby, weil man frische Luft hat und dabei fit bleibt. Hast du Lust, am Samstag mit mir zu wandern? Du brauchst gute Schuhe, eine Jacke und Wasser. Ich bringe Brot und Äpfel mit.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Wandern“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Katrin",
+   "when": "08.08. · 21:10 Uhr",
+   "text": "Ich finde, dass Wandern nur etwas für alte Leute ist. Junge Menschen brauchen Action und Musik. Stundenlang im Wald zu gehen, ist doch Zeitverschwendung."
+  },
+  "model": "Hallo Katrin,\nich verstehe deine Meinung, aber ich sehe das anders. Meiner Meinung nach ist Wandern für alle Altersgruppen gut, weil man draußen ist und den Kopf frei bekommt. Zum Beispiel gehe ich oft mit Freunden in die Berge, und wir haben dabei sehr viel Spaß. Bei Action hast du aber recht: Das gibt es beim Klettern auch. Insgesamt finde ich, dass man Wandern einmal probieren sollte.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben für Sonntag eine geführte Wanderung bei Herrn Berger gebucht. Sie können aber nicht kommen, weil Ihr Kind krank ist.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie, ob Sie an einem anderen Tag mitgehen können."
+  ],
+  "model": "Sehr geehrter Herr Berger,\nleider kann ich am Sonntag nicht an der Wanderung teilnehmen, weil mein Sohn krank ist. Es tut mir sehr leid. Könnte ich vielleicht an einem anderen Tag mitgehen?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Mein Kollege Daniel wandert seit zehn Jahren und hat mich einfach mitgenommen.",
+  "2": "Wir sind um sieben Uhr mit dem Zug nach Hallstatt gefahren, denn mit dem Auto hätten wir keinen Parkplatz gefunden.",
+  "3": "Zum Glück hatte ich gute Schuhe, die ich vorher im Sportgeschäft gekauft habe.",
+  "4": "Der Hüttenwirt hat uns gesagt, dass man am Nachmittag mit Gewittern rechnen muss.",
+  "5": "Im nächsten Monat gehe ich wieder, und diesmal nehme ich meine Schwester mit.",
+  "6": "Oben auf der Hütte haben wir Suppe mit Brot gegessen und den Ausblick genossen.",
+  "7": "Die Bergrettung rät deshalb, vor jeder Tour in den Wetterbericht zu schauen, denn im Gebirge kann sich das Wetter schnell ändern.",
+  "8": "Wer doch allein unterwegs ist, soll zu Hause sagen, wohin er geht und wann er zurückkommt.",
+  "9": "Zu Mittag sollte man etwas essen und genug Wasser trinken, mindestens einen Liter pro Person.",
+  "10": "Man erkennt sie an gelben Wegweisern, auf denen steht, wie lange man bis zum nächsten Ziel braucht.",
+  "11": "Gelbe Wege sind einfach und auch für Familien geeignet.",
+  "12": "Blau-weiße Wege sind Alpinwanderwege und nur für geübte Wanderer gedacht.",
+  "27": "Frühstück: von 6.30 bis 8.00 Uhr.",
+  "28": "Wanderschuhe bitte im Schuhraum lassen.",
+  "29": "Duschen kostet drei Euro für fünf Minuten.",
+  "30": "Bitte nur mit Bargeld bezahlen."
+ }
+}
