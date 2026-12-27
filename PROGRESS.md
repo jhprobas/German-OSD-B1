@@ -136,3 +136,4 @@
 - 2026-12-26: quality check, fixed 0
 - 2026-12-26: new practice set 32 „Wandern und Berge“
 - 2026-12-27: quality check, fixed 0
+- 2026-12-27: new practice set 33 „Radfahren und Fahrrad“

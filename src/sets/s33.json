@@ -1,0 +1,598 @@
+{
+ "name": "Radfahren und Fahrrad",
+ "L1": {
+  "head": "Jonas’ Blog · Mit dem Rad zur Arbeit",
+  "sub": "Montag, 14. Mai",
+  "body": [
+   "Seit drei Wochen fahre ich jeden Tag mit dem Fahrrad ins Büro. Früher habe ich die U-Bahn genommen, aber die ist am Morgen immer voll, und ich habe oft zehn Minuten auf die nächste Bahn gewartet. Mit dem Rad brauche ich für den Weg nur 25 Minuten, also genauso lang wie mit der U-Bahn.",
+   "Mein Fahrrad habe ich gebraucht gekauft, weil ein neues Rad zu teuer war. Mein Nachbar Herr Wagner hat es vorher repariert und mir einen Helm geschenkt. Das war sehr nett von ihm. Im Büro gibt es einen sicheren Platz für Fahrräder, und es gibt sogar eine Dusche.",
+   "Nur bei Regen bin ich nicht gern unterwegs. Dann nehme ich doch wieder die U-Bahn. Nächstes Wochenende möchte ich mit meiner Freundin Lisa eine Radtour an der Donau machen. Sie hat schon eine Karte besorgt. Euer Jonas"
+  ],
+  "ex": [
+   "Jonas schreibt über das Radfahren.",
+   "R"
+  ],
+  "it": [
+   [
+    "Jonas fährt seit drei Wochen mit dem Rad zur Arbeit.",
+    "R"
+   ],
+   [
+    "Mit dem Rad braucht Jonas länger als mit der U-Bahn.",
+    "F"
+   ],
+   [
+    "Jonas hat sein Fahrrad neu gekauft.",
+    "F"
+   ],
+   [
+    "Herr Wagner hat Jonas einen Helm geschenkt.",
+    "R"
+   ],
+   [
+    "Bei Regen fährt Jonas lieber mit dem Rad.",
+    "F"
+   ],
+   [
+    "Jonas möchte mit Lisa eine Radtour an der Donau machen.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Fahrrad in der Stadt: Was ist erlaubt?",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "In vielen Städten Österreichs fahren immer mehr Menschen mit dem Rad. Damit alle sicher unterwegs sind, gibt es klare Regeln. Wer am Abend oder in der Nacht fährt, braucht ein Licht vorne und ein rotes Licht hinten. Ohne Licht muss man bis zu 70 Euro Strafe bezahlen.",
+     "Kinder bis 12 Jahre müssen einen Helm tragen. Für Erwachsene ist der Helm nicht Pflicht, aber die Polizei empfiehlt ihn trotzdem. Auf dem Gehsteig darf man nicht fahren, außer das Kind ist jünger als acht Jahre.",
+     "Wichtig ist auch das Handy: Beim Radfahren darf man nicht telefonieren, wenn man das Handy in der Hand hält. Wer ein Handy braucht, bleibt kurz stehen."
+    ]
+   },
+   {
+    "head": "Leihräder in Zürich",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In Zürich kann man an mehr als 100 Stationen ein Leihrad mieten. Man braucht dafür nur eine App auf dem Handy. Die ersten 30 Minuten kosten einen Franken, danach zahlt man 50 Rappen für jede weitere Viertelstunde.",
+     "Die Räder gibt es auch mit Elektromotor. Mit diesen Rädern kommt man leicht auch bergauf, aber sie sind etwas teurer. Wer das Rad am Ende der Fahrt nicht an einer Station zurückgibt, muss eine Gebühr von fünf Franken bezahlen.",
+     "Besonders Touristen und Studenten benutzen die Leihräder. Für Kinder unter 16 Jahren sind sie nicht erlaubt."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Leihrad …",
+   [
+    "kann man mieten.",
+    "muss man kaufen.",
+    "ist nur für Kinder."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Am Abend braucht ein Fahrrad …",
+    [
+     "keine Lichter.",
+     "ein Licht vorne und hinten.",
+     "nur ein Licht hinten."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Kinder bis 12 Jahre …",
+    [
+     "dürfen nicht Rad fahren.",
+     "müssen einen Helm tragen.",
+     "brauchen eine Genehmigung."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Wer mit dem Rad fährt, …",
+    [
+     "soll das Handy in der Hand halten.",
+     "darf immer auf dem Gehsteig fahren.",
+     "darf nicht mit dem Handy in der Hand telefonieren."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Für ein Leihrad in Zürich braucht man …",
+    [
+     "eine App auf dem Handy.",
+     "einen Ausweis aus Papier.",
+     "ein eigenes Schloss."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Wer das Leihrad nicht zurückgibt, …",
+    [
+     "fährt gratis.",
+     "bekommt ein neues Rad.",
+     "bezahlt eine Gebühr."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Leihräder …",
+    [
+     "sind für Kinder unter 16 Jahren nicht erlaubt.",
+     "gibt es nur ohne Motor.",
+     "gibt es nur in den Bergen."
+    ],
+    "a",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Fragen zum Thema Fahrrad. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Huber hat einen Platten am Fahrrad und braucht schnell Hilfe.",
+   "c"
+  ],
+  "ads": [
+   [
+    "a",
+    "Radclub Linz",
+    "Gemeinsame Ausflüge jeden Samstag. Treffpunkt um 9 Uhr am Hauptplatz. Auch für Anfänger. Gäste zahlen nichts."
+   ],
+   [
+    "b",
+    "Fahrradbörse Süd",
+    "Gebrauchte Räder ab 80 Euro. Jedes Rad wird vor dem Verkauf geprüft. Ein Jahr Garantie."
+   ],
+   [
+    "c",
+    "Rad-Express",
+    "Reparatur in einer Stunde, auch am Samstag. Platten, Bremsen, Licht. Faire Preise."
+   ],
+   [
+    "d",
+    "Radtour an der Donau",
+    "Sieben Tage von Passau bis Wien. Wir transportieren Ihr Gepäck. Übernachtung im Hotel inklusive."
+   ],
+   [
+    "e",
+    "Helm und Mehr",
+    "Helme für Kinder und Erwachsene. Heute 20 Prozent Rabatt für alle Helme. Auch Fahrradschlösser und Lampen."
+   ],
+   [
+    "f",
+    "Fahrradkurs für Erwachsene",
+    "Sie können nicht Rad fahren? Wir zeigen es Ihnen! Kurs am Wochenende, nur 6 Personen pro Gruppe."
+   ],
+   [
+    "g",
+    "E-Bike Verleih Salzburg",
+    "Elektrofahrräder für einen Tag oder eine Woche. Mit Karte und Helm. Ideal für Ausflüge in den Bergen."
+   ],
+   [
+    "h",
+    "Radwege Österreich",
+    "Die besten Routen auf einer Karte. Bücher und Karten ab 10 Euro. Versand auch in die Schweiz."
+   ],
+   [
+    "i",
+    "Fahrradtaxi Wien",
+    "Mit dem Fahrradtaxi durch die Stadt. Sehen Sie Wien einmal anders. Nur im Sommer."
+   ],
+   [
+    "j",
+    "Sportfotografie",
+    "Foto-Workshop für Sportfans. Lernen Sie, bewegte Bilder zu machen. Samstag um 14 Uhr."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Berisha möchte ein günstiges Fahrrad kaufen, das schon gefahren wurde.",
+    "b"
+   ],
+   [
+    "Frau Kovač will einen Tag lang mit einem Elektrorad in den Bergen fahren.",
+    "g"
+   ],
+   [
+    "Die Familie Maier sucht für die Kinder neue Helme und möchte beim Kauf sparen.",
+    "e"
+   ],
+   [
+    "Die Gruppe möchte eine Woche lang an einem Fluss radeln, ohne die Taschen zu tragen.",
+    "d"
+   ],
+   [
+    "Tamara ist 35 Jahre alt und kann noch nicht Rad fahren. Sie möchte es lernen.",
+    "f"
+   ],
+   [
+    "Herr Ivanov sucht Anschluss und möchte jeden Samstag mit anderen Leuten radeln.",
+    "a"
+   ],
+   [
+    "Frau Schmid möchte sich einen Laptop für die Arbeit kaufen.",
+    "0"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Radfahren in der Stadt“. Findet die Person Radfahren in der Stadt gut?",
+  "ex": [
+   "Paul, 31, Wien",
+   "Ich fahre jeden Tag mit dem Rad zur Arbeit. Das ist schneller als mit dem Auto, und ich bleibe fit. Die Stadt hat auch viele neue Radwege. Für mich ist das die beste Lösung.",
+   "J"
+  ],
+  "it": [
+   [
+    "Elif, 38, Graz",
+    "Mit meinen zwei Kindern fahre ich jeden Tag mit dem Rad in den Kindergarten. Wir sind schnell, wir sparen Geld, und wir haben unterwegs viel Spaß. Ich möchte das nie mehr ändern.",
+    "J"
+   ],
+   [
+    "Walter, 63, Linz",
+    "Ich finde, dass die Radfahrer in der Stadt gefährlich sind. Sie fahren zu schnell und halten sich nicht an die Regeln. Ich gehe lieber zu Fuß oder nehme den Bus. Mit dem Rad möchte ich nicht fahren.",
+    "N"
+   ],
+   [
+    "Sandra, 29, Zürich",
+    "Ich habe kein Auto und brauche keines. Mit dem Rad bin ich in der Stadt überall schneller als mit dem Tram. Und im Sommer ist es einfach schön, im Freien zu sein.",
+    "J"
+   ],
+   [
+    "Mehmet, 45, Salzburg",
+    "In meiner Stadt gibt es fast keine Radwege. Ich hatte letztes Jahr einen Unfall und möchte nicht mehr in der Stadt fahren. Für Radfahrer ist es hier einfach zu gefährlich.",
+    "N"
+   ],
+   [
+    "Anja, 52, Innsbruck",
+    "Im Winter ist es zu kalt, und im Sommer ist es zu heiß. Ich fahre lieber mit dem Auto, da bin ich trocken und habe es warm. Radfahren in der Stadt ist nichts für mich.",
+    "N"
+   ],
+   [
+    "Lukas, 24, Basel",
+    "Als Student habe ich wenig Geld. Das Rad kostet nichts im Betrieb, und ich bin überall pünktlich. Ich finde, dass jede Stadt noch mehr Radwege bauen sollte.",
+    "J"
+   ],
+   [
+    "Rosa, 70, Klagenfurt",
+    "Früher bin ich auch gern Rad gefahren, aber heute ist mir der Verkehr zu laut und zu stressig. Ich fahre nur noch am Sonntag im Park, aber nicht mehr in der Stadt.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten ein Fahrrad mieten und lesen die Regeln des Verleihs. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Mietbedingungen",
+  "sub": "Radverleih Donauweg, Krems",
+  "body": [
+   "Öffnungszeiten: Täglich von 9 bis 18 Uhr, von November bis März geschlossen.",
+   "Preise: Ein Tag kostet 15 Euro. Für zwei Tage zahlen Sie 25 Euro. Kinder bis 10 Jahre mieten gratis, wenn ein Erwachsener mitfährt.",
+   "Kaution: Bitte hinterlegen Sie 50 Euro oder Ihren Ausweis. Sie bekommen die Kaution bei der Rückgabe zurück.",
+   "Helm: Helme können Sie gratis dazu mieten. Für Kinder unter 12 Jahren ist der Helm Pflicht.",
+   "Rückgabe: Bitte geben Sie das Rad bis 18 Uhr zurück. Bei Verspätung kostet jede Stunde 5 Euro.",
+   "Schaden: Bei einem Platten rufen Sie bitte die Nummer auf dem Rad an. Wir helfen Ihnen schnell."
+  ],
+  "it": [
+   [
+    "Der Verleih ist …",
+    [
+     "täglich von 9 bis 18 Uhr geöffnet.",
+     "nur am Wochenende geöffnet.",
+     "das ganze Jahr geöffnet."
+    ],
+    "a"
+   ],
+   [
+    "Kinder bis 10 Jahre …",
+    [
+     "zahlen den vollen Preis.",
+     "mieten gratis, wenn ein Erwachsener mitfährt.",
+     "dürfen nicht mitfahren."
+    ],
+    "b"
+   ],
+   [
+    "Als Kaution …",
+    [
+     "bezahlt man 100 Euro.",
+     "braucht man nichts.",
+     "gibt man 50 Euro oder den Ausweis."
+    ],
+    "c"
+   ],
+   [
+    "Bei einer Verspätung …",
+    [
+     "kostet jede Stunde 5 Euro.",
+     "zahlt man nichts.",
+     "verliert man die Kaution."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, Herr Lang, hier ist die Fahrradwerkstatt Mayer. Ihr Fahrrad ist fertig. Wir haben die Bremsen repariert und einen neuen Reifen montiert. Sie können das Rad ab morgen abholen, wir haben von acht bis siebzehn Uhr geöffnet. Die Rechnung beträgt 48 Euro. Sie können auch mit Karte bezahlen.",
+   [
+    "Das Fahrrad ist noch nicht fertig.",
+    "F"
+   ],
+   [
+    "Wie viel kostet die Reparatur?",
+    [
+     "48 Euro.",
+     "84 Euro.",
+     "40 Euro."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage im Zug. Liebe Fahrgäste! In diesem Zug gibt es im letzten Wagen Platz für Fahrräder. Bitte stellen Sie Ihr Rad dort ab und halten Sie es fest. Für Fahrräder brauchen Sie eine Fahrradkarte, die Sie beim Zugbegleiter kaufen können. Am Wochenende sind die Plätze oft voll, wir bitten um Ihr Verständnis.",
+   [
+    "Die Fahrräder stehen im letzten Wagen.",
+    "R"
+   ],
+   [
+    "Wo kann man eine Fahrradkarte kaufen?",
+    [
+     "Am Bahnhof.",
+     "Beim Zugbegleiter.",
+     "Im Internet."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören den Wetterbericht im Radio. Das Wetter für das Wochenende: Am Samstag ist es sonnig und warm, bis 26 Grad. Am Sonntag kommt am Nachmittag Regen, und die Temperatur sinkt auf 15 Grad. Wer eine Radtour plant, sollte also lieber am Samstag fahren. Am Montag wird es wieder besser.",
+   [
+    "Am Samstag regnet es.",
+    "F"
+   ],
+   [
+    "Wann sollte man eine Radtour machen?",
+    [
+     "Am Sonntag.",
+     "Am Samstag.",
+     "Am Montag."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Mama, hier ist Tim. Mein Fahrrad hat einen Platten, deshalb komme ich zu spät zum Abendessen. Ich schiebe das Rad jetzt zur Werkstatt, die ist nur zehn Minuten entfernt. Du musst nicht auf mich warten. Ich esse später.",
+   [
+    "Tim hat ein Problem mit seinem Fahrrad.",
+    "R"
+   ],
+   [
+    "Was macht Tim jetzt?",
+    [
+     "Er geht zur Werkstatt.",
+     "Er ruft die Polizei.",
+     "Er fährt nach Hause."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Sind Sie bereit für den Frühling? Bei Rad und Tat in der Bahnhofstraße finden Sie die schönsten Fahrräder des Jahres! Nur diese Woche bekommen Sie beim Kauf eines neuen Rades einen Helm gratis dazu. Unsere Verkäufer beraten Sie gern. Wir haben von Montag bis Freitag von 9 bis 18 Uhr und samstags bis 13 Uhr geöffnet.",
+   [
+    "Das Geschäft hat am Samstag den ganzen Tag geöffnet.",
+    "F"
+   ],
+   [
+    "Was bekommt man beim Kauf gratis?",
+    [
+     "Eine Jacke.",
+     "Einen Helm.",
+     "Ein Schloss."
+    ],
+    "b"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie machen eine Radtour in Oberösterreich und hören die Tourführerin Frau Aigner. Sie hören den Text einmal.",
+  "g": "f",
+  "t": "Guten Morgen, liebe Radfahrer, und herzlich willkommen! Mein Name ist Eva Aigner, und ich begleite Sie heute auf unserer Tour entlang der Donau. Wir fahren etwa 40 Kilometer. Das sind ungefähr vier Stunden, mit einer Pause. Wir starten hier am Hauptplatz um halb zehn und sind gegen zwei Uhr wieder zurück. Der Weg ist ganz flach, und es gibt kaum Autos. Bitte fahren Sie immer hintereinander und halten Sie Abstand. Ihr Rad haben Sie ja schon bekommen, aber bitte prüfen Sie noch einmal die Bremsen. Die Mittagspause machen wir in einem Gasthaus am Fluss. Dort kostet das Tagesmenü zwölf Euro. Wer ein Foto machen möchte, ruft bitte kurz. Und noch etwas: Wenn jemand müde ist, kann er mit dem Schiff zurückfahren. Das kostet acht Euro. So, dann los!",
+  "it": [
+   [
+    "Die Radtour dauert …",
+    [
+     "etwa vier Stunden.",
+     "den ganzen Tag.",
+     "nur eine Stunde."
+    ],
+    "a"
+   ],
+   [
+    "Die Gruppe startet …",
+    [
+     "um neun Uhr an der Donau.",
+     "um halb zehn am Hauptplatz.",
+     "um zehn Uhr am Bahnhof."
+    ],
+    "b"
+   ],
+   [
+    "Der Weg ist …",
+    [
+     "sehr steil.",
+     "voll mit Autos.",
+     "ganz flach."
+    ],
+    "c"
+   ],
+   [
+    "Das Tagesmenü im Gasthaus kostet …",
+    [
+     "zwölf Euro.",
+     "acht Euro.",
+     "zwanzig Euro."
+    ],
+    "a"
+   ],
+   [
+    "Wer müde ist, kann …",
+    [
+     "bei der Gruppe bleiben.",
+     "mit dem Schiff zurückfahren.",
+     "mit dem Taxi fahren."
+    ],
+    "b"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Nadia und Felix. Sie hören das Gespräch einmal.",
+  "t": [
+   "Nadia: Hallo Felix! Wie war dein Urlaub?",
+   "Felix: Hallo Nadia! Sehr schön, danke. Ich war eine Woche mit dem Rad in Südtirol unterwegs, zusammen mit meiner Schwester.",
+   "Nadia: Mit dem Rad? Das ist doch anstrengend! Wie viele Kilometer seid ihr am Tag gefahren?",
+   "Felix: Etwa 50 Kilometer. Aber wir hatten Elektroräder, deshalb war es gar nicht schwer, auch bergauf. Das Gepäck hat das Hotel transportiert.",
+   "Nadia: Und wie war das Wetter?",
+   "Felix: Leider nicht so gut. Es hat an zwei Tagen geregnet. Aber die anderen Tage waren sonnig, und wir haben viele schöne Orte gesehen.",
+   "Nadia: Das klingt toll. Ich möchte im Sommer auch eine Radtour machen. Aber ich habe noch kein Rad.",
+   "Felix: Mein Bruder verkauft sein altes Rad, es ist fast neu. Ich kann ihn fragen. Soll ich dir Bescheid sagen?",
+   "Nadia: Ja, gern! Rufst du mich am Donnerstag an? Ich habe dann frei.",
+   "Felix: Gut, dann rufe ich dich am Donnerstag am Abend an."
+  ],
+  "it": [
+   [
+    "Felix war im Urlaub mit dem Rad unterwegs.",
+    "R"
+   ],
+   [
+    "Felix war allein in Südtirol.",
+    "F"
+   ],
+   [
+    "Felix und seine Schwester hatten Elektroräder.",
+    "R"
+   ],
+   [
+    "Das Hotel hat das Gepäck transportiert.",
+    "R"
+   ],
+   [
+    "Das Wetter war die ganze Woche schön.",
+    "F"
+   ],
+   [
+    "Nadia hat schon ein Fahrrad.",
+    "F"
+   ],
+   [
+    "Felix ruft Nadia am Donnerstag an.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Alltag und Umwelt“ diskutiert mit Frau Bauer, die in einer Stadtverwaltung arbeitet, und Herrn Demir, der täglich mit dem Rad zur Arbeit fährt, über das Thema „Radfahren in der Stadt: Wie kann es besser werden?“.",
+  "who": [
+   "Moderator",
+   "Frau Bauer",
+   "Herr Demir"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Alltag und Umwelt“. Heute fragen wir: Wie können wir das Radfahren in der Stadt besser machen? Bei mir sind Frau Bauer, die bei der Stadtverwaltung für den Verkehr arbeitet, und Herr Demir, der jeden Tag mit dem Rad fährt. Frau Bauer, was plant die Stadt?",
+   "Frau Bauer: Wir bauen in den nächsten zwei Jahren 30 Kilometer neue Radwege. Besonders wichtig sind sichere Wege zu Schulen, damit auch Kinder allein fahren können.",
+   "Moderator: Ich muss gestehen, dass ich selbst kein Fahrrad habe. Ich nehme immer das Auto, weil es bequem ist.",
+   "Herr Demir: Das verstehe ich, aber das ist ein häufiger Irrtum. In der Stadt ist man mit dem Rad oft schneller, besonders im Stau. Ich brauche für zwölf Kilometer nur 35 Minuten.",
+   "Moderator: Und was kostet es, wenn man mit dem Radfahren anfängt?",
+   "Frau Bauer: Das ist günstig. Ein gutes gebrauchtes Rad bekommt man schon ab 150 Euro. Für den Anfang reicht das völlig.",
+   "Herr Demir: Wichtig ist ein gutes Schloss. Leider werden in der Stadt viele Räder gestohlen. Ein Schloss kostet 30 Euro, aber ein neues Rad viel mehr.",
+   "Moderator: Haben Sie noch einen Tipp für Anfänger?",
+   "Frau Bauer: Fahren Sie am Anfang auf ruhigen Wegen. Mit der Zeit werden Sie sicherer.",
+   "Herr Demir: Und tragen Sie unbedingt einen Helm. Das ist nicht nur für Kinder wichtig.",
+   "Moderator: Dann probiere ich es am nächsten Wochenende gleich aus. Vielen Dank Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Sie sagt, dass die Stadt neue Radwege baut.",
+    "b"
+   ],
+   [
+    "Er fährt immer mit dem Auto, weil es bequem ist.",
+    "a"
+   ],
+   [
+    "Er braucht mit dem Rad im Stau weniger Zeit als mit dem Auto.",
+    "c"
+   ],
+   [
+    "Sie sagt, dass ein gebrauchtes Fahrrad günstig ist.",
+    "b"
+   ],
+   [
+    "Er rät, ein gutes Schloss zu kaufen.",
+    "c"
+   ],
+   [
+    "Sie empfiehlt Anfängern ruhige Wege.",
+    "b"
+   ],
+   [
+    "Er hat selbst kein Fahrrad.",
+    "a"
+   ],
+   [
+    "Er sagt, dass man unbedingt einen Helm tragen soll.",
+    "c"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland besucht Sie im Frühling und möchte gern mit Ihnen eine Radtour machen. Sie / Er schreibt Ihnen und fragt, was sie / er mitbringen soll.",
+  "points": [
+   "Beschreiben Sie: Welche Radwege gibt es in Ihrer Nähe?",
+   "Begründen Sie: Warum ist Radfahren ein gutes Hobby?",
+   "Machen Sie einen Vorschlag für einen Tag und sagen Sie, was man mitnehmen soll."
+  ],
+  "model": "Lieber Tom,\nvielen Dank für deine Nachricht! Ich freue mich sehr auf deinen Besuch. In meiner Nähe gibt es einen schönen Radweg am Fluss. Er ist flach und hat kaum Verkehr. Radfahren ist ein gutes Hobby, weil man draußen ist und dabei fit bleibt. Hast du Lust, am Sonntag mit mir zu fahren? Du brauchst nur eine Jacke und Wasser. Ein Fahrrad kannst du von meinem Bruder leihen. Ich bringe Brot und Äpfel mit.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Radfahren in der Stadt“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Peter",
+   "when": "12.05. · 20:30 Uhr",
+   "text": "Ich finde, dass Radfahren in der Stadt viel zu gefährlich ist. Wer wirklich sicher sein will, nimmt das Auto oder den Bus. Radwege sind Geldverschwendung."
+  },
+  "model": "Hallo Peter,\nich verstehe deine Meinung, aber ich sehe das anders. Meiner Meinung nach ist das Rad in der Stadt oft die beste Lösung, weil man schnell ist und keinen Parkplatz suchen muss. Zum Beispiel fahre ich jeden Tag zur Arbeit und habe noch nie einen Unfall gehabt. Bei der Sicherheit hast du aber recht: Ein Helm und gute Radwege sind wichtig. Deshalb finde ich, dass die Stadt noch mehr Radwege bauen sollte.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben für Samstag ein Fahrrad bei Frau Berger gemietet. Sie können aber nicht kommen, weil Sie arbeiten müssen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie, ob Sie das Rad an einem anderen Tag abholen können."
+  ],
+  "model": "Sehr geehrte Frau Berger,\nleider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Es tut mir sehr leid. Könnte ich das Fahrrad vielleicht an einem anderen Tag abholen?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Seit drei Wochen fahre ich jeden Tag mit dem Fahrrad ins Büro.",
+  "2": "Mit dem Rad brauche ich für den Weg nur 25 Minuten, also genauso lang wie mit der U-Bahn.",
+  "3": "Mein Fahrrad habe ich gebraucht gekauft, weil ein neues Rad zu teuer war.",
+  "4": "Mein Nachbar Herr Wagner hat es vorher repariert und mir einen Helm geschenkt.",
+  "5": "Nur bei Regen bin ich nicht gern unterwegs.",
+  "6": "Nächstes Wochenende möchte ich mit meiner Freundin Lisa eine Radtour an der Donau machen.",
+  "7": "Wer am Abend oder in der Nacht fährt, braucht ein Licht vorne und ein rotes Licht hinten.",
+  "8": "Kinder bis 12 Jahre müssen einen Helm tragen.",
+  "9": "Beim Radfahren darf man nicht telefonieren, wenn man das Handy in der Hand hält.",
+  "10": "Man braucht dafür nur eine App auf dem Handy.",
+  "11": "Wer das Rad am Ende der Fahrt nicht an einer Station zurückgibt, muss eine Gebühr von fünf Franken bezahlen.",
+  "12": "Für Kinder unter 16 Jahren sind sie nicht erlaubt.",
+  "27": "Öffnungszeiten: Täglich von 9 bis 18 Uhr, von November bis März geschlossen.",
+  "28": "Kinder bis 10 Jahre mieten gratis, wenn ein Erwachsener mitfährt.",
+  "29": "Kaution: Bitte hinterlegen Sie 50 Euro oder Ihren Ausweis.",
+  "30": "Bei Verspätung kostet jede Stunde 5 Euro."
+ }
+}
