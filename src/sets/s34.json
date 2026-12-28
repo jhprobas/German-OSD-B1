@@ -1,0 +1,601 @@
+{
+ "name": "Restaurant und Café",
+ "L1": {
+  "head": "Mias Blog · Mein neuer Job im Café",
+  "sub": "Freitag, 3. Juni",
+  "body": [
+   "Seit einer Woche arbeite ich als Kellnerin im Café Central in Wien. Das Café ist sehr bekannt, und schon am Vormittag sind fast alle Tische besetzt. Ich arbeite von Dienstag bis Samstag, jeweils von acht bis vierzehn Uhr.",
+   "Meine Kollegin Frau Novak hat mir am ersten Tag alles gezeigt. Sie war sehr geduldig, weil ich die Namen der Kaffeesorten noch nicht kannte. Am liebsten mag ich die Melange, das ist ein Kaffee mit viel Milchschaum. Die Gäste bestellen sie am häufigsten, besonders zum Frühstück.",
+   "Das Trinkgeld ist nicht hoch, aber die Stimmung ist gut. Nur am Samstag bin ich nach der Arbeit oft sehr müde, weil dann besonders viele Touristen kommen. Nächste Woche möchte ich mit Frau Novak Kuchen backen lernen. Eure Mia"
+  ],
+  "ex": [
+   "Mia schreibt über ihre Arbeit.",
+   "R"
+  ],
+  "it": [
+   [
+    "Mia arbeitet seit einer Woche im Café Central.",
+    "R"
+   ],
+   [
+    "Mia arbeitet auch am Sonntag.",
+    "F"
+   ],
+   [
+    "Frau Novak war am ersten Tag geduldig.",
+    "R"
+   ],
+   [
+    "Die Melange bestellen die Gäste am häufigsten.",
+    "R"
+   ],
+   [
+    "Am Samstag kommen nur wenige Touristen ins Café.",
+    "F"
+   ],
+   [
+    "Mia kann schon Kuchen backen.",
+    "F"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Trinkgeld in Österreich",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "In Österreich ist es üblich, im Restaurant Trinkgeld zu geben. Normalerweise gibt man fünf bis zehn Prozent der Rechnung. Wer mit der Bedienung zufrieden war, rundet den Betrag auf. Zum Beispiel sagt man bei 18,40 Euro einfach „Zwanzig“, und der Kellner behält den Rest.",
+     "Man legt das Trinkgeld nicht auf den Tisch, sondern sagt den Betrag beim Bezahlen. In Cafés gibt man oft nur ein bis zwei Euro.",
+     "Wichtig: Das Trinkgeld ist freiwillig, und es gehört der Person, die bedient hat."
+    ]
+   },
+   {
+    "head": "Restaurant-Tipp: Gasthof zur Linde",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "Im Gasthof zur Linde in Luzern kocht die Familie Meier seit vierzig Jahren Gerichte aus der Region. Das Restaurant ist von Mittwoch bis Sonntag geöffnet, am Montag und Dienstag ist Ruhetag. Am Abend sollte man einen Tisch reservieren, weil das Lokal nur 30 Plätze hat.",
+     "Besonders beliebt ist das Mittagsmenü: Suppe, Hauptspeise und Dessert kosten 22 Franken. Für Kinder gibt es kleine Portionen zum halben Preis. Vegetarier finden jeden Tag mindestens zwei Gerichte auf der Karte.",
+     "Im Sommer kann man auch im Garten sitzen. Hunde sind im Garten erlaubt, im Restaurant aber nicht."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Restaurant …",
+   [
+    "serviert Essen und Getränke.",
+    "verkauft Autos.",
+    "ist eine Schule."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Im Restaurant gibt man in Österreich …",
+    [
+     "kein Trinkgeld.",
+     "fünf bis zehn Prozent der Rechnung.",
+     "immer 20 Euro."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Das Trinkgeld …",
+    [
+     "legt man auf den Tisch.",
+     "muss man vor dem Essen zahlen.",
+     "sagt man beim Bezahlen."
+    ],
+    "c",
+    0
+   ],
+   [
+    "In Cafés gibt man oft …",
+    [
+     "nur ein bis zwei Euro.",
+     "fünfzig Euro.",
+     "gar nichts."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Der Gasthof zur Linde ist geschlossen am …",
+    [
+     "Samstag und Sonntag.",
+     "Montag und Dienstag.",
+     "Mittwoch."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Am Abend sollte man …",
+    [
+     "draußen essen.",
+     "nichts bestellen.",
+     "einen Tisch reservieren."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Hunde …",
+    [
+     "sind im ganzen Restaurant erlaubt.",
+     "sind im Garten erlaubt.",
+     "sind nie erlaubt."
+    ],
+    "b",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen haben Fragen zum Thema Essen und Trinken. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Lehner möchte ihren Geburtstag mit 40 Gästen feiern und braucht einen großen Raum.",
+   "d"
+  ],
+  "ads": [
+   [
+    "a",
+    "Café Sonnenschein",
+    "Frühstück bis 14 Uhr. Frische Semmeln, Eier und Kaffee. Täglich ab 7 Uhr geöffnet. Hunde willkommen."
+   ],
+   [
+    "b",
+    "Pizzeria Napoli",
+    "Pizza zum Mitnehmen oder Liefern. Ab 20 Euro Bestellwert keine Lieferkosten. Bestellen Sie online."
+   ],
+   [
+    "c",
+    "Kochkurs Wien",
+    "Lernen Sie österreichische Küche: Schnitzel, Knödel und Strudel. Jeden Donnerstag um 18 Uhr. Höchstens acht Personen."
+   ],
+   [
+    "d",
+    "Gasthof Bergblick",
+    "Festsaal für bis zu 60 Personen. Ideal für Geburtstage und Hochzeiten. Menü ab 25 Euro."
+   ],
+   [
+    "e",
+    "Vegan Kitchen Graz",
+    "Alle Gerichte ohne Fleisch und Milch. Mittagsmenü 9,50 Euro. Auch Kuchen und Smoothies. Montag bis Freitag."
+   ],
+   [
+    "f",
+    "Eiscafé Venezia",
+    "Eis aus eigener Herstellung. Über 30 Sorten. Täglich bis 22 Uhr. Sitzplätze am Fluss."
+   ],
+   [
+    "g",
+    "Kellner gesucht",
+    "Das Restaurant Zum Hirschen sucht Kellnerinnen und Kellner für das Wochenende. Erfahrung ist nicht nötig. Ein Anruf genügt."
+   ],
+   [
+    "h",
+    "Restaurant Seeblick",
+    "Mit Terrasse direkt am See. Fisch aus der Region. Reservierung online. Montag Ruhetag."
+   ],
+   [
+    "i",
+    "Bäckerei Hofer",
+    "Brot und Gebäck frisch aus dem Ofen. Ab 6 Uhr geöffnet. Alle Waren nur zum Mitnehmen."
+   ],
+   [
+    "j",
+    "Weinfest in Krems",
+    "Am Samstag Wein aus der Region und Musik. Eintritt frei. Beginn um 16 Uhr."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Yilmaz möchte zu Hause Pizza essen und bestellt gern im Internet.",
+    "b"
+   ],
+   [
+    "Anna möchte lernen, wie man österreichisch kocht, und hat nur am Abend Zeit.",
+    "c"
+   ],
+   [
+    "Die Familie Egger will im Sommer am Wasser zu Abend essen und Fisch probieren.",
+    "h"
+   ],
+   [
+    "Tobias isst kein Fleisch und keine Milchprodukte und sucht unter der Woche ein günstiges Mittagessen.",
+    "e"
+   ],
+   [
+    "Frau Peric möchte am Wochenende im Restaurant arbeiten, hat aber noch keine Erfahrung.",
+    "g"
+   ],
+   [
+    "Lena möchte am Vormittag mit ihrem Hund frühstücken.",
+    "a"
+   ],
+   [
+    "Herr Schuster braucht ein neues Auto.",
+    "0"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Essen gehen: Restaurant oder zu Hause?“. Findet die Person Restaurantbesuche gut?",
+  "ex": [
+   "Karin, 34, Wien",
+   "Ich gehe jeden Freitag mit meinem Mann essen. Das Essen ist gut, und wir müssen nicht kochen oder abwaschen. Für uns ist das ein schöner Abend.",
+   "J"
+  ],
+  "it": [
+   [
+    "Stefan, 41, Salzburg",
+    "Im Restaurant ist es mir zu laut, und alles ist viel zu teuer. Ich koche lieber selbst, das schmeckt besser und kostet weniger. Ich gehe nur zu Geburtstagen in ein Restaurant.",
+    "N"
+   ],
+   [
+    "Ayşe, 27, Linz",
+    "Nach der Arbeit habe ich keine Lust zu kochen. Deshalb esse ich oft mit Kolleginnen im Restaurant. Wir reden viel und lachen zusammen, das gefällt mir sehr.",
+    "J"
+   ],
+   [
+    "Herbert, 68, Bregenz",
+    "Früher war ich oft im Gasthaus, aber heute finde ich die Preise unmöglich. Für eine Suppe und ein Schnitzel zahle ich fast 20 Euro. Das ist es mir nicht wert.",
+    "N"
+   ],
+   [
+    "Marta, 33, Bern",
+    "Ich liebe es, neue Gerichte zu probieren. Am Wochenende suche ich mir immer ein Restaurant aus einem anderen Land aus. So lerne ich andere Kulturen kennen, ohne zu reisen.",
+    "J"
+   ],
+   [
+    "Dieter, 55, Graz",
+    "Mit meiner Familie gehe ich einmal im Monat ins Restaurant. Die Kinder freuen sich, und ich muss nichts vorbereiten. Besonders gern sind wir in kleinen Gasthäusern.",
+    "J"
+   ],
+   [
+    "Nina, 22, Innsbruck",
+    "Ich bin Studentin und habe wenig Geld. Restaurants sind für mich Luxus. Ich esse zu Hause oder nehme mir etwas von zu Hause mit an die Uni.",
+    "N"
+   ],
+   [
+    "Franz, 60, Villach",
+    "Nach dem Essen im Restaurant fühle ich mich immer schlecht, weil die Portionen so groß sind. Ich bleibe lieber zu Hause und esse leicht. Restaurants sind nichts für mich.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten mit Freunden in einem Café feiern und lesen die Informationen. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Feiern im Café",
+  "sub": "Café Wiener Platz, Innsbruck",
+  "body": [
+   "Öffnungszeiten: Montag bis Samstag von 8 bis 22 Uhr, am Sonntag ist das Café geschlossen.",
+   "Reservierung: Für Gruppen ab 8 Personen bitten wir um eine Reservierung mindestens drei Tage vorher.",
+   "Preise: Das Frühstücksbuffet kostet 14 Euro, für Kinder unter sechs Jahren ist es gratis.",
+   "Torte: Eigene Torten dürfen Sie nicht mitbringen. Gegen 2 Euro pro Person servieren wir Ihnen gern unsere Hausmachertorte.",
+   "Zahlung: Sie können bar oder mit Karte bezahlen. Rechnungen für Firmen schicken wir per E-Mail."
+  ],
+  "it": [
+   [
+    "Das Café ist …",
+    [
+     "täglich geöffnet.",
+     "am Sonntag geschlossen.",
+     "nur am Abend geöffnet."
+    ],
+    "b"
+   ],
+   [
+    "Eine Reservierung braucht man …",
+    [
+     "für alle Gäste.",
+     "nur am Sonntag.",
+     "für Gruppen ab 8 Personen."
+    ],
+    "c"
+   ],
+   [
+    "Das Frühstücksbuffet …",
+    [
+     "ist für Kinder unter sechs Jahren gratis.",
+     "kostet für alle 14 Euro.",
+     "gibt es nur am Wochenende."
+    ],
+    "a"
+   ],
+   [
+    "Eigene Torten …",
+    [
+     "darf man mitbringen.",
+     "dürfen nicht mitgebracht werden.",
+     "kosten 2 Euro."
+    ],
+    "b"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag, hier ist das Restaurant Zum Goldenen Hirschen. Sie haben für Samstag einen Tisch für vier Personen reserviert. Leider schließen wir am Samstag schon um 20 Uhr, weil wir eine private Feier haben. Sie können aber gern schon um 17 Uhr kommen. Bitte rufen Sie uns an, wenn das nicht passt.",
+   [
+    "Die Gäste haben einen Tisch für vier Personen reserviert.",
+    "R"
+   ],
+   [
+    "Wann können die Gäste am Samstag kommen?",
+    [
+     "Schon um 17 Uhr.",
+     "Erst um 20 Uhr.",
+     "Gar nicht."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage in einer Kantine. Liebe Gäste, heute gibt es in unserer Kantine eine kleine Änderung. Das Tagesmenü mit Fisch ist leider ausverkauft. Wir bieten Ihnen stattdessen ein Gemüsecurry mit Reis an. Die Preise bleiben gleich. Die Kasse ist heute nur bis 13 Uhr geöffnet, danach bezahlen Sie bitte am Eingang.",
+   [
+    "Das Menü mit Fisch gibt es noch.",
+    "F"
+   ],
+   [
+    "Was bekommt man statt des Fischs?",
+    [
+     "Eine Suppe.",
+     "Ein Schnitzel.",
+     "Ein Gemüsecurry mit Reis."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Sarah, hier ist Mark. Ich bin schon im Café am Marktplatz, aber du bist noch nicht da. Ich habe einen Tisch am Fenster genommen und bestelle schon einen Kaffee mit Milch für dich, wie immer. Wenn du den Bus verpasst hast, nimm bitte ein Taxi. Ich warte gern.",
+   [
+    "Mark sitzt schon im Café.",
+    "R"
+   ],
+   [
+    "Was bestellt Mark für Sarah?",
+    [
+     "Einen Tee.",
+     "Einen Kaffee mit Milch.",
+     "Ein Wasser."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Haben Sie Hunger? Dann besuchen Sie die neue Pizzeria Bella in der Hauptstraße! Von Montag bis Freitag gibt es zwischen 11 und 14 Uhr ein Mittagsmenü für nur acht Euro. Am Wochenende bekommen Kinder eine kleine Pizza gratis. Wir freuen uns auf Sie.",
+   [
+    "Das Mittagsmenü gibt es auch am Samstag.",
+    "F"
+   ],
+   [
+    "Was kostet das Mittagsmenü?",
+    [
+     "Elf Euro.",
+     "Vierzehn Euro.",
+     "Acht Euro."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Ansage im Restaurant. Guten Abend, meine Damen und Herren, hier spricht Ihr Kellner Herr Berger. Unser Restaurant ist heute genau zwanzig Jahre alt. Deshalb bekommt jeder Gast heute ein Dessert gratis. Der Koch empfiehlt außerdem die Forelle aus dem Salzkammergut mit Kartoffeln. Wir wünschen Ihnen einen schönen Abend.",
+   [
+    "Das Restaurant feiert heute Geburtstag.",
+    "R"
+   ],
+   [
+    "Was bekommen die Gäste gratis?",
+    [
+     "Ein Dessert.",
+     "Einen Wein.",
+     "Ein Brot."
+    ],
+    "a"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie nehmen an einem Kochkurs teil und hören den Koch Herrn Gruber. Sie hören den Text einmal.",
+  "g": "m",
+  "t": "Guten Abend, liebe Kursteilnehmer, und herzlich willkommen im Kochkurs „Österreichische Küche“! Mein Name ist Peter Gruber, ich bin Koch im Hotel Alpenblick. Heute kochen wir drei Gerichte: eine Gulaschsuppe, ein Wiener Schnitzel und zum Dessert einen Apfelstrudel. Der Kurs dauert drei Stunden. Wir beginnen um 18 Uhr und essen um 20 Uhr gemeinsam. Die Zutaten sind schon vorbereitet, Sie müssen nur Ihre Schürze anziehen. Sie finden die Schürzen im Schrank links. Bitte waschen Sie sich zuerst die Hände. Wenn Sie Fragen haben, rufen Sie mich einfach. Am Ende bekommt jeder die Rezepte per E-Mail. Und wer möchte, kann Reste in einer Dose mit nach Hause nehmen. Der Kurs kostet heute 35 Euro, die Getränke bezahlen Sie extra. Dann fangen wir an!",
+  "it": [
+   [
+    "Der Kurs beginnt …",
+    [
+     "um 17 Uhr.",
+     "um 18 Uhr.",
+     "um 20 Uhr."
+    ],
+    "b"
+   ],
+   [
+    "Das Dessert ist …",
+    [
+     "ein Eis.",
+     "ein Kuchen.",
+     "ein Apfelstrudel."
+    ],
+    "c"
+   ],
+   [
+    "Die Schürzen sind …",
+    [
+     "im Schrank links.",
+     "an der Tür.",
+     "im Auto."
+    ],
+    "a"
+   ],
+   [
+    "Die Rezepte bekommt man …",
+    [
+     "auf Papier.",
+     "per E-Mail.",
+     "im Geschäft."
+    ],
+    "b"
+   ],
+   [
+    "Der Kurs kostet …",
+    [
+     "25 Euro.",
+     "35 Euro, Getränke inklusive.",
+     "35 Euro, Getränke extra."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Lena und Murat. Sie hören das Gespräch einmal.",
+  "t": [
+   "Lena: Hallo Murat! Hast du schon etwas für Samstag geplant?",
+   "Murat: Hallo Lena! Ja, ich habe für meine Eltern einen Tisch im Restaurant Seeblick reserviert. Sie feiern ihren 30. Hochzeitstag.",
+   "Lena: Wie schön! Ist das Restaurant gut?",
+   "Murat: Sehr gut, besonders der Fisch. Aber es ist ziemlich teuer. Ein Hauptgericht kostet etwa 25 Euro. Deshalb gehen wir nur zu besonderen Anlässen hin.",
+   "Lena: Habt ihr einen Tisch drinnen oder draußen?",
+   "Murat: Draußen auf der Terrasse. Der Wetterbericht sagt, dass es am Samstag sonnig wird. Wenn es regnet, sitzen wir drinnen.",
+   "Lena: Und kommt dein Bruder auch?",
+   "Murat: Leider nicht, er arbeitet in Hamburg und hat keine Zeit. Aber meine Schwester kommt mit ihrem Mann. Wir sind also zu fünft.",
+   "Lena: Ich wünsche euch einen schönen Abend! Grüß deine Eltern von mir.",
+   "Murat: Danke, mache ich. Und nächste Woche gehen wir zwei zusammen ins Café, ich lade dich ein.",
+   "Lena: Gern!"
+  ],
+  "it": [
+   [
+    "Murat hat für seine Eltern einen Tisch reserviert.",
+    "R"
+   ],
+   [
+    "Das Restaurant Seeblick ist sehr billig.",
+    "F"
+   ],
+   [
+    "Murats Familie geht oft in dieses Restaurant.",
+    "F"
+   ],
+   [
+    "Bei schönem Wetter sitzen sie auf der Terrasse.",
+    "R"
+   ],
+   [
+    "Murats Bruder kommt auch zum Essen.",
+    "F"
+   ],
+   [
+    "Am Samstag essen fünf Personen im Restaurant.",
+    "R"
+   ],
+   [
+    "Murat lädt Lena nächste Woche ins Café ein.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Alltag und Genuss“ diskutiert mit Frau Hofer, die in Graz ein Restaurant führt, und Herrn Kern, der oft im Restaurant isst, über das Thema „Essen gehen: Lohnt sich das noch?“.",
+  "who": [
+   "Moderator",
+   "Frau Hofer",
+   "Herr Kern"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Alltag und Genuss“. Heute fragen wir: Essen gehen – lohnt sich das noch? Bei mir sind Frau Hofer, die in Graz ein Restaurant führt, und Herr Kern, der fast jede Woche auswärts isst. Frau Hofer, wie läuft das Geschäft?",
+   "Frau Hofer: Im Moment ist es schwierig. Die Preise für Lebensmittel sind gestiegen, deshalb mussten wir die Preise auf der Karte erhöhen. Manche Gäste kommen seltener.",
+   "Moderator: Ich muss gestehen, dass ich selbst nur zweimal im Monat auswärts esse. Ich koche lieber zu Hause.",
+   "Herr Kern: Das kann ich verstehen. Aber für mich ist ein Restaurant mehr als nur Essen. Ich treffe dort Freunde, und wir haben Zeit zum Reden. Das ist mir wichtig.",
+   "Moderator: Worauf achten Sie bei der Auswahl?",
+   "Herr Kern: Auf frische Zutaten aus der Region. Ich finde, dass kleine Gasthäuser oft besser sind als große Ketten.",
+   "Frau Hofer: Da kann ich zustimmen. Wir kaufen unser Gemüse beim Bauern in der Nähe. Außerdem haben wir seit diesem Jahr mehr vegetarische Gerichte, weil viele Gäste das wollen.",
+   "Moderator: Und wie sieht es mit dem Personal aus?",
+   "Frau Hofer: Das ist unser größtes Problem. Wir suchen schon seit Monaten zwei Köche und finden niemanden. Die Arbeitszeiten am Abend und am Wochenende sind für viele nicht attraktiv.",
+   "Herr Kern: Dafür sollten die Restaurants aber besser bezahlen. Ich gebe auch gern mehr Trinkgeld, wenn der Service gut ist.",
+   "Moderator: Haben Sie noch einen Tipp für unsere Hörer?",
+   "Frau Hofer: Reservieren Sie am Wochenende immer einen Tisch. Dann sind wir gut vorbereitet.",
+   "Herr Kern: Und probieren Sie das Tagesmenü, das ist meistens günstiger und frisch gekocht.",
+   "Moderator: Dann gehe ich am Wochenende gleich einmal essen. Danke Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Sie sagt, dass die Preise auf der Karte höher geworden sind.",
+    "b"
+   ],
+   [
+    "Er trifft im Restaurant gern Freunde.",
+    "c"
+   ],
+   [
+    "Er kocht lieber zu Hause.",
+    "a"
+   ],
+   [
+    "Er findet kleine Gasthäuser oft besser als große Ketten.",
+    "c"
+   ],
+   [
+    "Sie kauft das Gemüse bei einem Bauern in der Nähe.",
+    "b"
+   ],
+   [
+    "Sie sucht schon seit Monaten zwei Köche.",
+    "b"
+   ],
+   [
+    "Er gibt gern mehr Trinkgeld, wenn der Service gut ist.",
+    "c"
+   ],
+   [
+    "Er sagt, dass er am Wochenende essen gehen wird.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland besucht Sie nächste Woche und möchte gern mit Ihnen essen gehen. Sie / Er schreibt Ihnen und fragt, was Sie vorschlagen.",
+  "points": [
+   "Beschreiben Sie: Welche Restaurants oder Cafés gibt es in Ihrer Nähe?",
+   "Begründen Sie: Warum gehen Sie gern essen?",
+   "Machen Sie einen Vorschlag für einen Tag und eine Uhrzeit."
+  ],
+  "model": "Liebe Sofia,\nvielen Dank für deine Nachricht! Ich freue mich schon sehr auf deinen Besuch. In meiner Nähe gibt es ein gemütliches Café mit gutem Kuchen und ein kleines Restaurant mit österreichischen Gerichten. Ich gehe gern essen, weil ich mit Freunden in Ruhe reden kann und nicht kochen muss. Hast du Lust, am Freitag um 19 Uhr mit mir ins Restaurant zu gehen? Danach können wir noch einen Kaffee trinken. Ich reserviere einen Tisch.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Essen gehen: Lohnt sich das noch?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Maria",
+   "when": "08.06. · 19:45 Uhr",
+   "text": "Ich finde, dass Essen gehen heute viel zu teuer ist. Zu Hause schmeckt es besser, und man spart viel Geld. Restaurants sind nur etwas für reiche Leute."
+  },
+  "model": "Hallo Maria,\nich verstehe deine Meinung, aber ich sehe das anders. Meiner Meinung nach lohnt sich ein Restaurantbesuch manchmal, weil man mit Freunden Zeit verbringt und nicht kochen muss. Zum Beispiel esse ich einmal im Monat mit Kollegen im Restaurant, und das Tagesmenü kostet nur etwa zehn Euro. Bei den Preisen hast du aber recht: Am Abend ist es oft teuer. Deshalb finde ich, dass man öfter das Tagesmenü probieren sollte.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben für Freitag einen Tisch im Restaurant von Herrn Wagner reserviert. Sie können aber nicht kommen, weil Sie krank sind.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Fragen Sie, ob Sie den Tisch für nächste Woche reservieren können."
+  ],
+  "model": "Sehr geehrter Herr Wagner,\nleider kann ich am Freitag nicht kommen, weil ich krank bin. Es tut mir sehr leid. Könnte ich den Tisch vielleicht für nächste Woche reservieren?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Seit einer Woche arbeite ich als Kellnerin im Café Central in Wien.",
+  "2": "Ich arbeite von Dienstag bis Samstag, jeweils von acht bis vierzehn Uhr.",
+  "3": "Sie war sehr geduldig, weil ich die Namen der Kaffeesorten noch nicht kannte.",
+  "4": "Die Gäste bestellen sie am häufigsten, besonders zum Frühstück.",
+  "5": "Nur am Samstag bin ich nach der Arbeit oft sehr müde, weil dann besonders viele Touristen kommen.",
+  "6": "Nächste Woche möchte ich mit Frau Novak Kuchen backen lernen.",
+  "7": "Normalerweise gibt man fünf bis zehn Prozent der Rechnung.",
+  "8": "Man legt das Trinkgeld nicht auf den Tisch, sondern sagt den Betrag beim Bezahlen.",
+  "9": "In Cafés gibt man oft nur ein bis zwei Euro.",
+  "10": "Das Restaurant ist von Mittwoch bis Sonntag geöffnet, am Montag und Dienstag ist Ruhetag.",
+  "11": "Am Abend sollte man einen Tisch reservieren, weil das Lokal nur 30 Plätze hat.",
+  "12": "Hunde sind im Garten erlaubt, im Restaurant aber nicht.",
+  "27": "Öffnungszeiten: Montag bis Samstag von 8 bis 22 Uhr, am Sonntag ist das Café geschlossen.",
+  "28": "Reservierung: Für Gruppen ab 8 Personen bitten wir um eine Reservierung mindestens drei Tage vorher.",
+  "29": "Preise: Das Frühstücksbuffet kostet 14 Euro, für Kinder unter sechs Jahren ist es gratis.",
+  "30": "Torte: Eigene Torten dürfen Sie nicht mitbringen."
+ }
+}
