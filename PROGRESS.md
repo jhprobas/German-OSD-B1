@@ -140,3 +140,4 @@
 - 2026-12-28: quality check, fixed 0
 - 2026-12-28: new practice set 34 „Restaurant und Café“
 - 2026-12-29: quality check, fixed 0
+- 2026-12-29: new practice set 35 „Feste und Bräuche“

@@ -1,0 +1,599 @@
+{
+ "name": "Feste und Bräuche",
+ "L1": {
+  "head": "Toms Blog · Mein erster Fasching",
+  "sub": "Dienstag, 14. Februar",
+  "body": [
+   "Seit drei Monaten wohne ich in Innsbruck, und letzte Woche habe ich zum ersten Mal den Fasching erlebt. In meiner Heimat Kanada gibt es so etwas nicht. Am Samstag hat mich meine Kollegin Birgit zu einem Umzug in der Innenstadt mitgenommen.",
+   "Viele Menschen trugen bunte Kostüme, und auf den Wagen spielte laute Musik. Ich war als Pirat verkleidet, das Kostüm hat mir Birgit geliehen. Besonders lustig fand ich die Krapfen, das sind runde Süßigkeiten mit Marmelade, die man zu dieser Zeit isst. Ich habe gleich drei gegessen.",
+   "Die Kinder bekamen Bonbons von den Wagen, aber ich habe leider keine gefangen. Nächstes Jahr möchte ich wieder hingehen, dann bringe ich meine Eltern mit. Euer Tom"
+  ],
+  "ex": [
+   "Tom schreibt über ein Fest.",
+   "R"
+  ],
+  "it": [
+   [
+    "Tom wohnt seit drei Monaten in Innsbruck.",
+    "R"
+   ],
+   [
+    "In Kanada gibt es auch einen Fasching.",
+    "F"
+   ],
+   [
+    "Birgit hat Tom das Kostüm geliehen.",
+    "R"
+   ],
+   [
+    "Tom hat nur einen Krapfen gegessen.",
+    "F"
+   ],
+   [
+    "Tom hat viele Bonbons gefangen.",
+    "F"
+   ],
+   [
+    "Tom möchte nächstes Jahr wieder zum Umzug gehen.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Der Advent in Österreich",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "In Österreich beginnt die Weihnachtszeit schon vier Wochen vor dem 24. Dezember. Das nennt man Advent. In dieser Zeit gibt es in fast jeder Stadt einen Christkindlmarkt, wo man Punsch, Kekse und Geschenke kaufen kann. Der Markt am Wiener Rathausplatz ist der größte des Landes.",
+     "Viele Familien haben zu Hause einen Adventkranz mit vier Kerzen. An jedem Sonntag im Advent zündet man eine Kerze mehr an. Am 6. Dezember kommt der Nikolaus und bringt den Kindern kleine Geschenke.",
+     "Wichtig: Die Geschenke am Heiligen Abend bringt in Österreich traditionell das Christkind, nicht der Weihnachtsmann."
+    ]
+   },
+   {
+    "head": "Der Nationalfeiertag in der Schweiz",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "Am 1. August feiert die Schweiz ihren Nationalfeiertag. In fast jedem Dorf gibt es am Abend ein Fest mit Musik, Essen und Feuerwerk. Viele Familien hängen schon Tage vorher Fahnen an ihre Häuser.",
+     "Besonders schön ist das Fest auf dem Land. Dort zünden die Leute große Feuer auf den Bergen an, die man von weitem sehen kann. Die Kinder gehen mit bunten Lampions durch die Straßen.",
+     "Wenn es lange nicht geregnet hat, ist Feuerwerk in manchen Regionen verboten. Dann feiert man nur mit Musik und Essen."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Fest ist …",
+   [
+    "eine Feier, bei der viele Menschen zusammen sind.",
+    "ein Beruf.",
+    "ein Auto."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Der Advent beginnt …",
+    [
+     "zwei Wochen vor dem 24. Dezember.",
+     "vier Wochen vor dem 24. Dezember.",
+     "am 6. Dezember."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Auf dem Christkindlmarkt kann man …",
+    [
+     "Autos und Möbel kaufen.",
+     "nur Essen und Trinken kaufen.",
+     "Punsch, Kekse und Geschenke kaufen."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Beim Adventkranz zündet man …",
+    [
+     "jeden Sonntag eine Kerze mehr an.",
+     "am Heiligen Abend alle Kerzen an.",
+     "nur eine Kerze an."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Am 1. August …",
+    [
+     "beginnt die Schule.",
+     "ist ein Sportfest.",
+     "feiert die Schweiz ihren Nationalfeiertag."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Viele Familien hängen schon Tage vorher …",
+    [
+     "Fahnen an ihre Häuser.",
+     "Lampions in den Garten.",
+     "Bilder an die Wand."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Wenn es lange nicht geregnet hat, …",
+    [
+     "feiert man gar nicht.",
+     "ist Feuerwerk in manchen Regionen verboten.",
+     "gibt es noch mehr Feuerwerk."
+    ],
+    "b",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen suchen etwas für ein Fest. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Familie Berger möchte im Dezember mit den Kindern über einen Markt gehen und Punsch trinken.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Weihnachtsmarkt Salzburg",
+    "Punsch, Kekse und Handwerk. Kinderkarussell und Musik. Täglich von 10 bis 20 Uhr. Eintritt frei."
+   ],
+   [
+    "b",
+    "Partyservice Meier",
+    "Wir liefern Essen und Getränke für Ihre Feier. Von 10 bis 200 Personen. Auch Geschirr zum Leihen."
+   ],
+   [
+    "c",
+    "Kostümverleih Wien",
+    "Faschingskostüme für Kinder und Erwachsene. Leihen ab 12 Euro. Montag bis Samstag geöffnet."
+   ],
+   [
+    "d",
+    "Tanzstudio Walzer",
+    "Walzer lernen vor dem Ball. Kurs für Paare. Jeden Mittwoch um 19 Uhr. Anmeldung im Studio."
+   ],
+   [
+    "e",
+    "Silvester im Hotel Alpenrose",
+    "Festmenü, Musik und Feuerwerk. Übernachtung inklusive. Ab 180 Euro pro Person."
+   ],
+   [
+    "f",
+    "Dorffest Hallstatt",
+    "Am Sonntag Blasmusik, Tracht und Kinderspiele. Beginn um 11 Uhr. Bei Regen in der Turnhalle."
+   ],
+   [
+    "g",
+    "Helfer gesucht",
+    "Der Verein Sommerfest Neudorf sucht Freiwillige für Auf- und Abbau. Ein Anruf genügt."
+   ],
+   [
+    "h",
+    "Blumen Berger",
+    "Frische Blumen zu Hochzeit, Muttertag und Geburtstag. Lieferung nach Hause möglich."
+   ],
+   [
+    "i",
+    "Ostermarkt Graz",
+    "Bemalte Eier, Osterlämmer und Schinken. Vom 20. März bis Ostermontag, täglich 9 bis 18 Uhr."
+   ],
+   [
+    "j",
+    "Konzert im Park",
+    "Am Samstag Open-Air-Konzert. Eintritt frei. Bitte bringen Sie eine Decke mit. Beginn um 18 Uhr."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Aksoy plant eine große Geburtstagsfeier zu Hause und sucht jemanden, der das Essen bringt.",
+    "b"
+   ],
+   [
+    "Peter und Jana möchten Silvester mit Musik und Feuerwerk im Hotel feiern.",
+    "e"
+   ],
+   [
+    "Lisa möchte zu einer Faschingsparty gehen und hat noch kein Kostüm.",
+    "c"
+   ],
+   [
+    "Frau Weiss möchte beim Sommerfest in ihrem Dorf ehrenamtlich mithelfen.",
+    "g"
+   ],
+   [
+    "Das Ehepaar Gruber möchte vor der Hochzeit seiner Tochter Walzer lernen.",
+    "d"
+   ],
+   [
+    "Herr Kovac möchte seiner Mutter zum Muttertag Blumen nach Hause schicken lassen.",
+    "h"
+   ],
+   [
+    "Frau Huber sucht ein Zimmer zur Miete.",
+    "0"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Feste und Traditionen: Sind sie noch wichtig?“. Findet die Person Feste und Traditionen gut?",
+  "ex": [
+   "Hannelore, 63, Wien",
+   "Ich liebe den Advent. Jedes Jahr backe ich mit meinen Enkeln Kekse, und wir singen Lieder. Diese Traditionen sind für mich sehr wichtig.",
+   "J"
+  ],
+  "it": [
+   [
+    "Michael, 29, Linz",
+    "Weihnachten ist mir zu stressig. Man muss viele Geschenke kaufen, alle Verwandten besuchen und viel kochen. Ich fahre lieber in den Urlaub und feiere gar nicht.",
+    "N"
+   ],
+   [
+    "Selin, 36, Graz",
+    "Im Sommer gibt es in unserem Haus ein Hoffest. Alle Nachbarn kommen, und ich lerne immer neue Leute kennen. Ich möchte kein Fest verpassen.",
+    "J"
+   ],
+   [
+    "Georg, 71, Salzburg",
+    "Früher hat man in der Familie noch richtig gefeiert. Heute hat jeder ständig sein Handy in der Hand, und niemand redet mehr. Ich finde, die Feste sind nicht mehr schön.",
+    "N"
+   ],
+   [
+    "Katharina, 24, Bern",
+    "Ich gehe gern zur Fasnacht. Wir machen schon Wochen vorher Kostüme und treffen uns mit Freunden. Das macht mir viel Spaß, und es ist ein toller Brauch.",
+    "J"
+   ],
+   [
+    "Robert, 47, St. Pölten",
+    "Am Wochenende bin ich lieber zu Hause. Auf Festen ist es laut, und ich muss mit vielen Leuten reden, die ich nicht kenne. Das ist nichts für mich.",
+    "N"
+   ],
+   [
+    "Daniela, 39, Innsbruck",
+    "Meine Kinder freuen sich schon auf Ostern. Wir färben Eier und suchen sie im Garten. Für Kinder sind solche Feste wichtig, finde ich.",
+    "J"
+   ],
+   [
+    "Josef, 58, Eisenstadt",
+    "Feste kosten nur Geld. Zu Ostern und Weihnachten sind alle Geschäfte voll, und alles wird teurer. Ich brauche das nicht und feiere lieber ganz ruhig.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten mit Ihrer Familie ein Stadtfest besuchen und lesen die Informationen. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Stadtfest Villach",
+  "sub": "Informationen für Besucher",
+  "body": [
+   "Termin: Das Stadtfest findet am Samstag, dem 18. Juni, von 14 bis 24 Uhr statt.",
+   "Eintritt: Der Eintritt ist frei. Für das Kinderprogramm zahlen Sie 3 Euro pro Kind.",
+   "Anreise: Parken Sie bitte nicht in der Innenstadt, sondern am Bahnhof. Von dort fährt alle zehn Minuten ein Gratisbus.",
+   "Programm: Um 20 Uhr beginnt das Konzert auf dem Hauptplatz. Bei Regen findet es in der Stadthalle statt.",
+   "Essen: Es gibt viele Stände mit regionalen Spezialitäten. Bezahlen kann man nur bar."
+  ],
+  "it": [
+   [
+    "Das Stadtfest …",
+    [
+     "beginnt um 20 Uhr.",
+     "findet nur am Sonntag statt.",
+     "dauert von 14 bis 24 Uhr."
+    ],
+    "c"
+   ],
+   [
+    "Der Eintritt …",
+    [
+     "ist frei.",
+     "kostet für alle 3 Euro.",
+     "ist nur für Kinder frei."
+    ],
+    "a"
+   ],
+   [
+    "Zum Fest kommt man am besten …",
+    [
+     "mit dem Auto bis zum Hauptplatz.",
+     "mit dem Gratisbus vom Bahnhof.",
+     "mit dem Fahrrad von der Stadthalle."
+    ],
+    "b"
+   ],
+   [
+    "Bei Regen …",
+    [
+     "fällt das Fest aus.",
+     "ist das Kinderprogramm gratis.",
+     "findet das Konzert in der Stadthalle statt."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Hallo Frau Kramer, hier spricht Doris Winkler vom Musikverein Neudorf. Unser Sommerfest findet nicht am Samstag statt, sondern erst am Sonntag, weil für Samstag Regen angesagt ist. Wir beginnen um 11 Uhr mit Musik im Zelt. Können Sie Kuchen mitbringen? Bitte rufen Sie mich bis Donnerstag zurück.",
+   [
+    "Das Sommerfest findet am Samstag statt.",
+    "F"
+   ],
+   [
+    "Was soll Frau Kramer mitbringen?",
+    [
+     "Kuchen.",
+     "Getränke.",
+     "Stühle."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage in der Straßenbahn. Liebe Fahrgäste, wegen des Christkindlmarkts hält die Linie 2 vom 25. November bis zum 24. Dezember nicht am Hauptplatz. Bitte steigen Sie an der Haltestelle Theaterstraße aus. Von dort sind es nur fünf Minuten zu Fuß zum Markt. Wir bitten um Ihr Verständnis.",
+   [
+    "Die Linie 2 hält wegen des Marktes nicht am Hauptplatz.",
+    "R"
+   ],
+   [
+    "Wo sollen die Fahrgäste aussteigen?",
+    [
+     "Am Bahnhof.",
+     "Am Hauptplatz.",
+     "An der Haltestelle Theaterstraße."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Tina, hier ist Jonas. Ich rufe wegen Omas Geburtstag an. Wir feiern am Samstag um 15 Uhr bei meinen Eltern in Steyr. Ich kann dich leider nicht zu Hause abholen, weil mein Auto in der Werkstatt ist. Nimm bitte den Zug um 13.30 Uhr, dann hole ich dich am Bahnhof ab. Ruf mich an, wenn es nicht klappt.",
+   [
+    "Jonas holt Tina zu Hause ab.",
+    "F"
+   ],
+   [
+    "Wie soll Tina nach Steyr kommen?",
+    [
+     "Mit dem Bus.",
+     "Mit dem Zug.",
+     "Mit dem Auto."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Fasching im Kaufhaus Huber! Diese Woche finden Sie bei uns Masken, Perücken und Kostüme für die ganze Familie. Alle Kinderkostüme sind um 20 Prozent billiger. Außerdem schminken wir Kinder am Samstag zwischen 10 und 12 Uhr gratis. Kommen Sie vorbei!",
+   [
+    "Am Samstag werden Kinder gratis geschminkt.",
+    "R"
+   ],
+   [
+    "Was ist diese Woche billiger?",
+    [
+     "Alle Kinderkostüme.",
+     "Alle Masken.",
+     "Alle Perücken."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Ansage im Tourismusbüro. Guten Tag, Sie sind mit dem Tourismusbüro Bregenz verbunden. Unser Büro ist im Moment leider geschlossen. Karten für die Festspiele gibt es auch online. Wir sind am Montag um 9 Uhr wieder für Sie da. Wir wünschen Ihnen noch einen schönen Tag.",
+   [
+    "Das Tourismusbüro ist im Moment geöffnet.",
+    "F"
+   ],
+   [
+    "Wann ist das Büro wieder geöffnet?",
+    [
+     "Am Sonntag um 9 Uhr.",
+     "Am Montag um 9 Uhr.",
+     "Am Montag um 18 Uhr."
+    ],
+    "b"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie sind auf einem Dorffest und hören die Bürgermeisterin Frau Brunner. Sie hören den Text einmal.",
+  "g": "f",
+  "t": "Liebe Neudorferinnen und Neudorfer, liebe Gäste, herzlich willkommen zu unserem Dorffest! Mein Name ist Eva Brunner, ich bin die Bürgermeisterin. Das Fest dauert zwei Tage, heute und morgen. Heute spielt ab 19 Uhr die Blasmusik, und morgen gibt es ab 10 Uhr ein Frühstück mit Musik. Für die Kinder haben wir eine Hüpfburg und ein Kasperltheater, beides finden Sie hinter der Schule. Für das Essen brauchen Sie Bons, die man am Eingang kaufen kann. Ein Bon kostet zwei Euro. Bitte werfen Sie den Müll in die gelben Tonnen, damit unser Dorf sauber bleibt. Parken Sie bitte nicht vor der Kirche, sondern auf der Wiese neben dem Sportplatz. Den Gewinn des Festes spenden wir dem Kindergarten für neue Spielsachen. Ich danke allen Helferinnen und Helfern und wünsche Ihnen viel Spaß!",
+  "it": [
+   [
+    "Die Blasmusik spielt …",
+    [
+     "heute um 19 Uhr.",
+     "morgen um 10 Uhr.",
+     "nur am Nachmittag."
+    ],
+    "a"
+   ],
+   [
+    "Die Hüpfburg steht …",
+    [
+     "vor der Kirche.",
+     "auf dem Sportplatz.",
+     "hinter der Schule."
+    ],
+    "c"
+   ],
+   [
+    "Ein Bon kostet …",
+    [
+     "einen Euro.",
+     "zwei Euro.",
+     "fünf Euro."
+    ],
+    "b"
+   ],
+   [
+    "Parken soll man …",
+    [
+     "vor der Kirche.",
+     "hinter der Schule.",
+     "auf der Wiese neben dem Sportplatz."
+    ],
+    "c"
+   ],
+   [
+    "Das Geld vom Fest bekommt …",
+    [
+     "der Kindergarten.",
+     "die Feuerwehr.",
+     "die Kirche."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Sophie und Emre. Sie hören das Gespräch einmal.",
+  "t": [
+   "Sophie: Hallo Emre! Wie feierst du dieses Jahr Silvester?",
+   "Emre: Hallo Sophie! Ich fahre mit ein paar Freunden nach Salzburg. Wir haben eine kleine Wohnung in der Altstadt gemietet.",
+   "Sophie: Toll! Was habt ihr vor?",
+   "Emre: Zuerst kochen wir zusammen. Es gibt Raclette, das ist einfach, und alle können mitmachen. Um Mitternacht gehen wir dann auf die Straße und sehen das Feuerwerk.",
+   "Sophie: Ist es nicht sehr voll in der Stadt?",
+   "Emre: Ja, sehr. Aber das gehört zu Silvester dazu. Und der Walzer auf dem Platz ist immer lustig. Ich kann zwar nicht tanzen, aber das ist egal.",
+   "Sophie: Dann viel Spaß! Ich bleibe zu Hause. Meine Eltern kommen zu Besuch, und wir spielen Karten.",
+   "Emre: Das klingt auch schön. Was gibt es bei euch zu essen?",
+   "Sophie: Wie jedes Jahr Würstel mit Kartoffelsalat. Und um Mitternacht essen wir Linsen, die sollen Glück bringen.",
+   "Emre: Das kenne ich! Meine Oma macht das auch. Ich wünsche dir einen guten Rutsch!",
+   "Sophie: Danke, dir auch!"
+  ],
+  "it": [
+   [
+    "Emre fährt zu Silvester nach Salzburg.",
+    "R"
+   ],
+   [
+    "Die Freunde schlafen in einem Hotel.",
+    "F"
+   ],
+   [
+    "Vor Mitternacht kochen die Freunde zusammen.",
+    "R"
+   ],
+   [
+    "Emre kann sehr gut tanzen.",
+    "F"
+   ],
+   [
+    "Sophie bleibt zu Silvester zu Hause.",
+    "R"
+   ],
+   [
+    "Sophie isst zu Silvester Fisch.",
+    "F"
+   ],
+   [
+    "Emres Oma isst zu Silvester auch Linsen.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Wir feiern!“ spricht mit Frau Pichler, die in Tirol einen Trachtenverein leitet, und Herrn Aydin, der vor zehn Jahren nach Wien gezogen ist, über das Thema „Feste und Bräuche: Was ist uns wichtig?“.",
+  "who": [
+   "Moderator",
+   "Frau Pichler",
+   "Herr Aydin"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Wir feiern!“. Heute geht es um Feste und Bräuche. Bei mir sind Frau Pichler, die in Tirol einen Trachtenverein leitet, und Herr Aydin, der vor zehn Jahren nach Wien gezogen ist. Frau Pichler, welches Fest ist für Sie das wichtigste?",
+   "Frau Pichler: Für mich ist das der Erntedank im Herbst. Da gehen wir alle in Tracht zur Kirche, und danach feiern wir auf dem Dorfplatz. Das machen wir seit über hundert Jahren.",
+   "Moderator: Ich muss gestehen, dass ich eine Tracht nur einmal im Jahr anziehe, nämlich beim Kirtag in meinem Heimatort. Herr Aydin, Sie kommen aus der Türkei. Feiern Sie auch österreichische Feste?",
+   "Herr Aydin: Ja, sehr gern. Besonders den Advent mag ich, weil man da viel Zeit mit Freunden verbringt. Die Feste aus meiner Heimat feiere ich natürlich auch, zum Beispiel das Zuckerfest. Dann kommen meine Familie und viele Freunde zu uns, und die Kinder bekommen Geschenke.",
+   "Frau Pichler: Das finde ich schön. Bei uns im Verein machen auch Kinder aus anderen Ländern mit, und das gefällt mir sehr.",
+   "Moderator: Gibt es auch Probleme?",
+   "Frau Pichler: Ja, leider. Viele junge Leute haben keine Zeit mehr für den Verein, weil sie am Wochenende arbeiten oder lernen. Wir suchen schon lange neue Mitglieder.",
+   "Herr Aydin: Ich glaube, der Stress ist ein Problem. Zu Weihnachten muss alles perfekt sein: das Essen, die Geschenke, der Baum. Ich finde, man sollte mehr Zeit füreinander haben und weniger Geld ausgeben.",
+   "Moderator: Da stimme ich zu. Ich schenke meiner Familie seit zwei Jahren nur noch selbst gemachte Sachen. Haben Sie noch einen Tipp für unsere Hörer?",
+   "Frau Pichler: Besuchen Sie doch einmal ein kleines Dorffest in Ihrer Nähe. Dort sind alle willkommen, und man kommt schnell ins Gespräch.",
+   "Herr Aydin: Und laden Sie Ihre Nachbarn ein, wenn Sie selbst ein Fest feiern. So lernt man sich kennen.",
+   "Moderator: Danke für die guten Tipps und danke Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Sie sagt, dass der Erntedank das wichtigste Fest für sie ist.",
+    "b"
+   ],
+   [
+    "Er feiert auch Feste aus seiner Heimat.",
+    "c"
+   ],
+   [
+    "Er zieht nur einmal im Jahr eine Tracht an.",
+    "a"
+   ],
+   [
+    "Sie sagt, dass im Verein auch Kinder aus anderen Ländern mitmachen.",
+    "b"
+   ],
+   [
+    "Er mag den Advent besonders gern.",
+    "c"
+   ],
+   [
+    "Sie sucht schon lange neue Vereinsmitglieder.",
+    "b"
+   ],
+   [
+    "Er findet, dass man zu Weihnachten weniger Geld ausgeben sollte.",
+    "c"
+   ],
+   [
+    "Er schenkt seiner Familie nur noch selbst gemachte Sachen.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland möchte im Dezember zu Besuch kommen und fragt Sie, wie man bei Ihnen Weihnachten feiert.",
+  "points": [
+   "Beschreiben Sie: Wie feiert man Weihnachten bei Ihnen?",
+   "Begründen Sie: Welches Fest mögen Sie am liebsten und warum?",
+   "Machen Sie einen Vorschlag: Was können Sie im Dezember gemeinsam unternehmen?"
+  ],
+  "model": "Lieber Marco,\nvielen Dank für deine Nachricht! Ich freue mich schon sehr auf deinen Besuch im Dezember. Bei uns beginnt die Weihnachtszeit schon vier Wochen vorher. Am 24. Dezember essen wir mit der Familie und geben uns Geschenke. Mein liebstes Fest ist trotzdem der Advent, weil ich gern über die Weihnachtsmärkte gehe und Punsch trinke. Hast du Lust, am zweiten Wochenende mit mir auf den Christkindlmarkt zu gehen? Danach können wir bei mir Kekse backen. Schreib mir bald, wann du ankommst.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Radio eine Diskussion zum Thema „Feste und Bräuche: Was ist uns wichtig?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Thomas",
+   "when": "20.12. · 18:30 Uhr",
+   "text": "Ich finde, dass man Feste heute nicht mehr braucht. Weihnachten und Ostern sind nur Stress und kosten viel Geld. Ich bleibe lieber zu Hause und ruhe mich aus."
+  },
+  "model": "Hallo Thomas,\nich verstehe, dass Feste manchmal stressig sind, aber ich sehe das anders. Meiner Meinung nach sind Feste wichtig, weil man dann Zeit mit der Familie und mit Freunden verbringt. Zum Beispiel backe ich im Advent mit meiner Schwester Kekse, und das macht mir viel Spaß. Bei den Kosten hast du aber recht: Man muss nicht viel Geld ausgeben. Deshalb finde ich, dass kleine Feste oft am schönsten sind.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben Ihre Nachbarin Frau Huber zu einem Fest am Samstag eingeladen. Sie müssen das Fest verschieben, weil Ihr Kind krank ist.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Schlagen Sie einen neuen Termin vor."
+  ],
+  "model": "Sehr geehrte Frau Huber,\nleider muss ich das Fest am Samstag verschieben, weil mein Kind krank ist. Es tut mir sehr leid. Könnten wir das Fest vielleicht am nächsten Samstag um 18 Uhr feiern?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Seit drei Monaten wohne ich in Innsbruck, und letzte Woche habe ich zum ersten Mal den Fasching erlebt.",
+  "2": "In meiner Heimat Kanada gibt es so etwas nicht.",
+  "3": "Ich war als Pirat verkleidet, das Kostüm hat mir Birgit geliehen.",
+  "4": "Ich habe gleich drei gegessen.",
+  "5": "Die Kinder bekamen Bonbons von den Wagen, aber ich habe leider keine gefangen.",
+  "6": "Nächstes Jahr möchte ich wieder hingehen, dann bringe ich meine Eltern mit.",
+  "7": "In Österreich beginnt die Weihnachtszeit schon vier Wochen vor dem 24. Dezember.",
+  "8": "In dieser Zeit gibt es in fast jeder Stadt einen Christkindlmarkt, wo man Punsch, Kekse und Geschenke kaufen kann.",
+  "9": "An jedem Sonntag im Advent zündet man eine Kerze mehr an.",
+  "10": "Am 1. August feiert die Schweiz ihren Nationalfeiertag.",
+  "11": "Viele Familien hängen schon Tage vorher Fahnen an ihre Häuser.",
+  "12": "Wenn es lange nicht geregnet hat, ist Feuerwerk in manchen Regionen verboten.",
+  "27": "Termin: Das Stadtfest findet am Samstag, dem 18. Juni, von 14 bis 24 Uhr statt.",
+  "28": "Eintritt: Der Eintritt ist frei.",
+  "29": "Von dort fährt alle zehn Minuten ein Gratisbus.",
+  "30": "Bei Regen findet es in der Stadthalle statt."
+ }
+}
