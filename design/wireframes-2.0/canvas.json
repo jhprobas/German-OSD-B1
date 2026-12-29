@@ -527,6 +527,20 @@
    "w": 390,
    "h": 844,
    "title": "Lesen: Text markieren"
+  },
+  "Tipps-Rhythmus-MF.dc.html": {
+   "x": 0,
+   "y": 25960,
+   "w": 390,
+   "h": 844,
+   "title": "Tipp: ich, mich, mir im Rhythmus"
+  },
+  "Konjugation-Trick-MF.dc.html": {
+   "x": 470,
+   "y": 25960,
+   "w": 390,
+   "h": 844,
+   "title": "Quiz: Trick nach einem Fehler"
   }
  },
  "order": [
@@ -603,7 +617,9 @@
   "Tipps-Quiz-MF.dc.html",
   "Tipps-Neu-MF.dc.html",
   "Tipps-Desktop-MF.dc.html",
-  "Lesen-Markieren-MF.dc.html"
+  "Lesen-Markieren-MF.dc.html",
+  "Tipps-Rhythmus-MF.dc.html",
+  "Konjugation-Trick-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -883,6 +899,20 @@
    "x": 470,
    "y": 24676,
    "text": "Textmarker\n\n• The pen sits in the top bar, always in reach.\n\n• Yellow bar = marking is on. Taps mark words and never pick an answer.\n\n• Tap for one word, swipe for several, tap again to remove. Scrolling still works.\n\n• After hand-in, the sentence that proves each answer is shown in yellow, now in all practice sets.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row20": {
+   "x": 0,
+   "y": 25660,
+   "text": "Tricks im Üben: Rhythmus und Trick nach einem Fehler",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux20": {
+   "x": 940,
+   "y": 25960,
+   "text": "Tricks im Üben\n\n• Rhythm table: one word lights up per beat, the learner says it with the voice.\n\n• \"Aus dem Kopf\" hides Akkusativ and Dativ: say it first, then see it.\n\n• After a mistake in a verb quiz, a yellow card gives a memory trick and a link to practise it. It never shows after a right answer.",
    "kind": "note",
    "maxW": 560
   }
