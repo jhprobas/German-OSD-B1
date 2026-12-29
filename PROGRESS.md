@@ -139,3 +139,4 @@
 - 2026-12-27: new practice set 33 „Radfahren und Fahrrad“
 - 2026-12-28: quality check, fixed 0
 - 2026-12-28: new practice set 34 „Restaurant und Café“
+- 2026-12-29: quality check, fixed 0
