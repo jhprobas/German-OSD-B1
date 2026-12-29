@@ -541,6 +541,20 @@
    "w": 390,
    "h": 844,
    "title": "Quiz: Trick nach einem Fehler"
+  },
+  "Heute-Trick-MF.dc.html": {
+   "x": 0,
+   "y": 27260,
+   "w": 390,
+   "h": 844,
+   "title": "Heute: Trick des Tages"
+  },
+  "Heute-Trick-Antwort-MF.dc.html": {
+   "x": 470,
+   "y": 27260,
+   "w": 390,
+   "h": 844,
+   "title": "Heute: Trick beantwortet"
   }
  },
  "order": [
@@ -619,7 +633,9 @@
   "Tipps-Desktop-MF.dc.html",
   "Lesen-Markieren-MF.dc.html",
   "Tipps-Rhythmus-MF.dc.html",
-  "Konjugation-Trick-MF.dc.html"
+  "Konjugation-Trick-MF.dc.html",
+  "Heute-Trick-MF.dc.html",
+  "Heute-Trick-Antwort-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -913,6 +929,20 @@
    "x": 940,
    "y": 25960,
    "text": "Tricks im Üben\n\n• Rhythm table: one word lights up per beat, the learner says it with the voice.\n\n• \"Aus dem Kopf\" hides Akkusativ and Dativ: say it first, then see it.\n\n• After a mistake in a verb quiz, a yellow card gives a memory trick and a link to practise it. It never shows after a right answer.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row21": {
+   "x": 0,
+   "y": 26960,
+   "text": "Heute: Trick des Tages",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux21": {
+   "x": 940,
+   "y": 27260,
+   "text": "Trick des Tages\n\n• One question a day from the Tipps lessons, under the streak.\n\n• Guess first. The rule, the English sentence and the sound appear after the answer.\n\n• A new lesson every day. After the answer it stays until midnight.",
    "kind": "note",
    "maxW": 560
   }

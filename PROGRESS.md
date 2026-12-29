@@ -142,3 +142,4 @@
 - 2026-12-29: quality check, fixed 0
 - 2026-12-29: new practice set 35 „Feste und Bräuche“
 - 2026-12-29: 2.0 app: rhythm speak-along table (pronouns, present tense), trick card after mistakes in verb quizzes, sets 30-35 synced.
+- 29 Dec: 2.0 has "Trick des Tages" on Heute (details in REDESIGN.md).
