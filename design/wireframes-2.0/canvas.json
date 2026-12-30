@@ -555,6 +555,13 @@
    "w": 390,
    "h": 844,
    "title": "Heute: Trick beantwortet"
+  },
+  "Tipps-Bitten-MF.dc.html": {
+   "x": 0,
+   "y": 28560,
+   "w": 390,
+   "h": 844,
+   "title": "Tipp: Sag mir, frag mich"
   }
  },
  "order": [
@@ -635,7 +642,8 @@
   "Tipps-Rhythmus-MF.dc.html",
   "Konjugation-Trick-MF.dc.html",
   "Heute-Trick-MF.dc.html",
-  "Heute-Trick-Antwort-MF.dc.html"
+  "Heute-Trick-Antwort-MF.dc.html",
+  "Tipps-Bitten-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -943,6 +951,20 @@
    "x": 940,
    "y": 27260,
    "text": "Trick des Tages\n\n• One question a day from the Tipps lessons, under the streak.\n\n• Guess first. The rule, the English sentence and the sound appear after the answer.\n\n• A new lesson every day. After the answer it stays until midnight.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row22": {
+   "x": 0,
+   "y": 28260,
+   "text": "Bitten mit mir und mich",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux22": {
+   "x": 470,
+   "y": 28560,
+   "text": "12 requests\n\n• du and Sie side by side; the beat says both.\n\n• Two groups: eight take mir, four take mich.\n\n• The reel says \"Antwort mir\"; the app teaches \"Antworte mir\".",
    "kind": "note",
    "maxW": 560
   }
