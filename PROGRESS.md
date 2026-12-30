@@ -146,3 +146,4 @@
 - 2026-12-30: quality check, fixed 0
 - 2026-12-30: new practice set 36 „Musik und Konzerte“
 - 30 Dec: 2.0 new tip: 12 requests with mir/mich (details in REDESIGN.md).
+- 30 Dec: 2.0 has the Verben library with 828 verbs and level marks; picture plan written (see REDESIGN.md).

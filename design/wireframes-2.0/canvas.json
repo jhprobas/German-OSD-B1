@@ -562,6 +562,13 @@
    "w": 390,
    "h": 844,
    "title": "Tipp: Sag mir, frag mich"
+  },
+  "Verben-MF.dc.html": {
+   "x": 0,
+   "y": 29860,
+   "w": 390,
+   "h": 844,
+   "title": "Verben A1–C1"
   }
  },
  "order": [
@@ -643,7 +650,8 @@
   "Konjugation-Trick-MF.dc.html",
   "Heute-Trick-MF.dc.html",
   "Heute-Trick-Antwort-MF.dc.html",
-  "Tipps-Bitten-MF.dc.html"
+  "Tipps-Bitten-MF.dc.html",
+  "Verben-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -965,6 +973,20 @@
    "x": 470,
    "y": 28560,
    "text": "12 requests\n\n• du and Sie side by side; the beat says both.\n\n• Two groups: eight take mir, four take mich.\n\n• The reel says \"Antwort mir\"; the app teaches \"Antworte mir\".",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row23": {
+   "x": 0,
+   "y": 29560,
+   "text": "Verben A1–C1",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux23": {
+   "x": 470,
+   "y": 29860,
+   "text": "Verb library\n\n• Level mark on every verb. B2 and C1 are outlined: above the exam level.\n\n• Tap a verb for Präsens, Präteritum, Perfekt and an example.\n\n• Perfekt quiz per level.\n\n• Pictures later: one small scene per verb, above the forms.",
    "kind": "note",
    "maxW": 560
   }
