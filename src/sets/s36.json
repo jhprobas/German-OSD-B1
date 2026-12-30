@@ -1,0 +1,598 @@
+{
+ "name": "Musik und Konzerte",
+ "L1": {
+  "head": "Lenas Blog · Mein erstes Konzert",
+  "sub": "Sonntag, 9. Oktober",
+  "body": [
+   "Vor einem Jahr bin ich in Graz in einen Chor eingetreten, und gestern hatten wir unser erstes Konzert. Ich war sehr nervös, denn vor so vielen Menschen hatte ich noch nie gesungen. Die Kirche in der Altstadt war voll, und fast 200 Menschen sind gekommen.",
+   "Wir haben zehn Lieder gesungen, drei davon auf Englisch. Meine Mutter und meine Schwester haben in der ersten Reihe gesessen und viel fotografiert. Nach dem Konzert gab es für alle Brötchen und Wein, und der Chorleiter hat mich gelobt.",
+   "Im Dezember singen wir wieder, dieses Mal auf dem Christkindlmarkt. Ich freue mich schon darauf. Eure Lena"
+  ],
+  "ex": [
+   "Lena schreibt über ein Konzert.",
+   "R"
+  ],
+  "it": [
+   [
+    "Lena singt seit einem Jahr in einem Chor.",
+    "R"
+   ],
+   [
+    "Das Konzert war in einer Schule.",
+    "F"
+   ],
+   [
+    "Lenas Mutter und Schwester haben viele Fotos gemacht.",
+    "R"
+   ],
+   [
+    "Der Chor hat nur englische Lieder gesungen.",
+    "F"
+   ],
+   [
+    "Nach dem Konzert gab es nichts zu essen.",
+    "F"
+   ],
+   [
+    "Im Dezember singt der Chor noch einmal.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Musik für Kinder im Konzerthaus",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Das Wiener Konzerthaus bietet jeden Monat ein Konzert für Kinder an. Die Konzerte dauern nur eine Stunde, denn kleine Kinder können nicht lange still sitzen. Die Musiker erklären die Instrumente und spielen kurze Stücke.",
+     "Nach dem Konzert dürfen die Kinder die Instrumente selbst ausprobieren. Besonders beliebt ist die Trommel. Die Karten kosten für Kinder sechs Euro, Erwachsene zahlen zwölf Euro.",
+     "Wichtig: Die Karten gibt es nur im Internet, an der Kasse werden keine Karten für diese Konzerte verkauft."
+    ]
+   },
+   {
+    "head": "Open-Air am See",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "Im Juli findet in Rorschach am Bodensee wieder das Open-Air-Festival statt. Drei Tage lang spielen Bands aus der ganzen Schweiz auf einer Bühne direkt am Wasser. Viele Besucher kommen mit dem Zug, denn der Bahnhof ist nur zehn Minuten vom Festival entfernt.",
+     "Man kann auf dem Gelände zelten. Ein Zeltplatz kostet für das ganze Wochenende 30 Franken. Duschen gibt es auch, aber nur mit kaltem Wasser.",
+     "Wenn es regnet, spielen die Bands trotzdem. Bitte nehmen Sie deshalb eine Regenjacke mit, denn auf dem Gelände gibt es kein Dach."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Konzert ist …",
+   [
+    "eine Veranstaltung mit Musik.",
+    "ein Sportspiel.",
+    "ein Rezept."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Die Konzerte für Kinder dauern …",
+    [
+     "eine Stunde.",
+     "drei Stunden.",
+     "einen ganzen Tag."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Nach dem Konzert dürfen die Kinder …",
+    [
+     "gleich nach Hause gehen.",
+     "die Instrumente selbst ausprobieren.",
+     "mit den Musikern essen."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Karten für diese Konzerte …",
+    [
+     "gibt es an der Kasse.",
+     "sind gratis.",
+     "gibt es nur im Internet."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Das Festival in Rorschach dauert …",
+    [
+     "einen Tag.",
+     "drei Tage.",
+     "eine Woche."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Ein Zeltplatz kostet …",
+    [
+     "30 Franken für das ganze Wochenende.",
+     "30 Franken pro Nacht.",
+     "nichts."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Wenn es regnet, …",
+    [
+     "fällt das Festival aus.",
+     "spielen die Bands in einer Halle.",
+     "spielen die Bands trotzdem."
+    ],
+    "c",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen suchen etwas rund um Musik. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Novak möchte Klavier lernen und sucht eine Schule mit einer kostenlosen Probestunde.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Musikschule Linz",
+    "Gitarre, Klavier und Geige für Kinder und Erwachsene. Probestunde gratis. Anmeldung online oder telefonisch."
+   ],
+   [
+    "b",
+    "Instrumente Weber",
+    "Gitarren, Keyboards und Trommeln neu und gebraucht. Reparatur in unserer Werkstatt. Montag bis Freitag 9 bis 18 Uhr."
+   ],
+   [
+    "c",
+    "Jazzabend im Café Central",
+    "Live-Musik jeden Freitag ab 20 Uhr. Eintritt frei. Reservierung nicht nötig."
+   ],
+   [
+    "d",
+    "Kinderkonzert im Stadtpark",
+    "Am Sonntag um 15 Uhr Lieder und Spiele für Kinder ab drei Jahren. Bei Regen im Gemeindesaal."
+   ],
+   [
+    "e",
+    "Chor sucht Stimmen",
+    "Der Kirchenchor St. Josef sucht neue Sängerinnen und Sänger. Probe jeden Dienstag um 19 Uhr. Keine Vorkenntnisse nötig."
+   ],
+   [
+    "f",
+    "Musikfestival Klagenfurt",
+    "Drei Tage Rock und Pop am See. Zelten möglich. Tickets nur im Vorverkauf."
+   ],
+   [
+    "g",
+    "Ticketpoint",
+    "Karten für Konzerte, Oper und Theater. Persönliche Beratung. Auch Geschenkgutscheine."
+   ],
+   [
+    "h",
+    "DJ Max",
+    "Musik für Hochzeiten und Partys. Anlage und Licht inklusive. Preise nach Anfrage."
+   ],
+   [
+    "i",
+    "Klassik im Schloss",
+    "Konzert mit Streichquartett im Schloss Eggenberg. Samstag, 19 Uhr. Karten ab 25 Euro."
+   ],
+   [
+    "j",
+    "Plattenbörse Wels",
+    "Alte Schallplatten und CDs kaufen und tauschen. Sonntag von 10 bis 16 Uhr in der Messehalle."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Yilmaz sucht eine gebrauchte Gitarre und jemanden, der sie später reparieren kann.",
+    "b"
+   ],
+   [
+    "Familie Ott möchte am Sonntag mit der dreijährigen Tochter zu einer Musikveranstaltung gehen.",
+    "d"
+   ],
+   [
+    "Jonas möchte im Chor singen, hat aber noch nie in einem Chor gesungen.",
+    "e"
+   ],
+   [
+    "Herr Brandl sucht eine neue Wohnung in Salzburg.",
+    "0"
+   ],
+   [
+    "Frau Lang möchte Karten für verschiedene Konzerte und Theater kaufen und lässt sich gern beraten.",
+    "g"
+   ],
+   [
+    "Lena und Max suchen für ihre Hochzeit Musik zum Tanzen.",
+    "h"
+   ],
+   [
+    "Sven sucht alte Schallplatten aus den Achtzigerjahren.",
+    "j"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Musik im Alltag“. Ist Musik für die Person wichtig?",
+  "ex": [
+   "Karin, 52, Wien",
+   "Ohne Musik könnte ich nicht leben. Ich singe im Chor, und zu Hause läuft immer das Radio. Musik macht mich glücklich.",
+   "J"
+  ],
+  "it": [
+   [
+    "Stefan, 34, Innsbruck",
+    "Ich spiele seit zehn Jahren Gitarre in einer Band. Jeden Mittwoch proben wir, und am Wochenende haben wir oft einen Auftritt. Ohne die Band wäre mein Leben langweilig.",
+    "J"
+   ],
+   [
+    "Helga, 66, Klagenfurt",
+    "Ich höre kaum Musik. Zu Hause mag ich die Ruhe, und im Auto schalte ich das Radio aus. Konzerte sind mir zu laut und zu teuer, das brauche ich nicht.",
+    "N"
+   ],
+   [
+    "Patrick, 28, Zürich",
+    "Musik ist für mich nicht wichtig. Ich habe in der Schule Flöte gelernt, aber das hat mir nie Spaß gemacht. Heute sehe ich lieber Filme oder treibe Sport.",
+    "N"
+   ],
+   [
+    "Mehmet, 41, Linz",
+    "Nach der Arbeit höre ich oft Musik, dabei kann ich gut entspannen. Meine Kinder lernen Klavier, und wir gehen auch oft zusammen ins Konzert.",
+    "J"
+   ],
+   [
+    "Eva, 19, Bregenz",
+    "Im Sommer gehe ich auf möglichst viele Festivals. Dort höre ich Bands live und treffe Freunde. Ich spare schon das ganze Jahr für die Tickets.",
+    "J"
+   ],
+   [
+    "Franz, 73, Graz",
+    "Musik interessiert mich nicht mehr. Früher bin ich oft tanzen gegangen, aber heute bleibe ich lieber im Garten. Ein Radio habe ich gar nicht mehr.",
+    "N"
+   ],
+   [
+    "Nadine, 31, Salzburg",
+    "Ich arbeite im Büro, und Musik hilft mir bei der Arbeit. Mit Kopfhörern habe ich immer meine Lieblingslieder dabei. Am Abend singe ich gern mit meiner Tochter.",
+    "J"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten mit Ihrer Familie ein Konzert besuchen und lesen die Informationen. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Sommerkonzert im Stadtpark",
+  "sub": "Informationen für Besucher",
+  "body": [
+   "Termin: Das Konzert findet am Freitag, dem 24. Juli, um 19 Uhr statt. Einlass ist ab 18 Uhr.",
+   "Karten: Erwachsene zahlen 15 Euro. Kinder unter 12 Jahren dürfen gratis hinein.",
+   "Anreise: Im Park gibt es keine Parkplätze. Bitte fahren Sie mit der Straßenbahn Linie 3 bis zur Haltestelle Stadtpark.",
+   "Wetter: Bei Regen wird das Konzert um eine Woche verschoben. Die Karten bleiben gültig.",
+   "Mitbringen: Bringen Sie bitte eine Decke oder Klappstühle mit. Getränke und Snacks gibt es vor Ort."
+  ],
+  "it": [
+   [
+    "Das Konzert …",
+    [
+     "beginnt um 18 Uhr.",
+     "beginnt um 19 Uhr.",
+     "findet am Samstag statt."
+    ],
+    "b"
+   ],
+   [
+    "Kinder unter 12 Jahren …",
+    [
+     "zahlen 15 Euro.",
+     "dürfen nicht kommen.",
+     "zahlen nichts."
+    ],
+    "c"
+   ],
+   [
+    "Zum Park kommt man am besten …",
+    [
+     "mit der Straßenbahn.",
+     "mit dem Auto.",
+     "zu Fuß vom Bahnhof."
+    ],
+    "a"
+   ],
+   [
+    "Bei Regen …",
+    [
+     "fällt das Konzert aus.",
+     "wird das Konzert um eine Woche verschoben.",
+     "spielt die Band in einer Halle."
+    ],
+    "b"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Hallo Herr Lang, hier ist Frau Reiter von der Musikschule. Ihr Sohn hat morgen um 16 Uhr Klavierunterricht, aber die Lehrerin ist krank. Die Stunde fällt leider aus. Wir holen sie am Freitag zur gleichen Zeit nach. Bitte rufen Sie mich zurück, wenn Freitag nicht geht.",
+   [
+    "Die Klavierstunde findet morgen statt.",
+    "F"
+   ],
+   [
+    "Wann wird die Stunde nachgeholt?",
+    [
+     "Am Mittwoch.",
+     "Am Freitag.",
+     "Nächste Woche."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage im Bahnhof. Achtung, liebe Fahrgäste! Der Zug nach Salzburg um 18.20 Uhr fährt heute nicht von Gleis 2, sondern von Gleis 5 ab. Er hat außerdem zehn Minuten Verspätung. Wir bitten um Ihr Verständnis.",
+   [
+    "Der Zug nach Salzburg fährt heute von Gleis 5 ab.",
+    "R"
+   ],
+   [
+    "Wie viel Verspätung hat der Zug?",
+    [
+     "Zehn Minuten.",
+     "Zwanzig Minuten.",
+     "Eine Stunde."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Mara, hier ist Paul. Ich habe zwei Karten für das Konzert der Band Nordlicht am Samstag. Das Konzert beginnt um 20 Uhr in der Stadthalle. Ich hole dich um 19 Uhr ab. Die Karten haben mich nichts gekostet, ich habe sie bei einem Preisausschreiben gewonnen. Ruf mich bitte bis morgen an.",
+   [
+    "Paul hat die Karten gekauft.",
+    "F"
+   ],
+   [
+    "Wann holt Paul Mara ab?",
+    [
+     "Um 18 Uhr.",
+     "Um 19 Uhr.",
+     "Um 20 Uhr."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Musikhaus Berger feiert Geburtstag! Nur diese Woche bekommen Sie alle Gitarren und Keyboards zum halben Preis. Außerdem schenken wir jedem Kunden ein Heft mit Liedern. Wir haben von Montag bis Samstag von 9 bis 18 Uhr geöffnet.",
+   [
+    "Gitarren und Keyboards sind diese Woche billiger.",
+    "R"
+   ],
+   [
+    "Was bekommt jeder Kunde geschenkt?",
+    [
+     "Eine Gitarre.",
+     "Eine Konzertkarte.",
+     "Ein Heft mit Liedern."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Ansage in der Stadthalle. Guten Abend, liebe Gäste, herzlich willkommen zum Konzert des Stadtorchesters. Bitte schalten Sie jetzt Ihr Handy aus. Das Konzert beginnt in fünf Minuten und dauert etwa eine Stunde. Danach gibt es im Foyer Getränke.",
+   [
+    "Das Konzert dauert etwa zwei Stunden.",
+    "F"
+   ],
+   [
+    "Was sollen die Gäste jetzt tun?",
+    [
+     "Das Handy ausschalten.",
+     "Das Foyer verlassen.",
+     "Getränke kaufen."
+    ],
+    "a"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie sind auf einem Open-Air-Konzert und hören den Veranstalter Herrn Moser. Sie hören den Text einmal.",
+  "g": "m",
+  "t": "Liebe Gäste, herzlich willkommen beim Sommerkonzert im Stadtpark! Mein Name ist Peter Moser, ich bin der Veranstalter. Heute spielen drei Bands. Die erste Band beginnt um 18 Uhr, die letzte um 21 Uhr. Das Konzert endet um 23 Uhr. Getränke und Essen bekommen Sie bei den Ständen neben der Bühne. Bitte bringen Sie keine Glasflaschen mit, weil das für die Kinder gefährlich ist. Wenn Sie ein Foto mit den Musikern machen möchten, kommen Sie nach dem Konzert zum Zelt hinter der Bühne. Die Toiletten finden Sie beim Parkplatz. Ein Teil des Geldes spenden wir der Musikschule der Stadt. Ich wünsche Ihnen einen schönen Abend!",
+  "it": [
+   [
+    "Die letzte Band beginnt …",
+    [
+     "um 18 Uhr.",
+     "um 21 Uhr.",
+     "um 23 Uhr."
+    ],
+    "b"
+   ],
+   [
+    "Getränke bekommt man …",
+    [
+     "beim Parkplatz.",
+     "im Zelt.",
+     "neben der Bühne."
+    ],
+    "c"
+   ],
+   [
+    "Nicht mitbringen soll man …",
+    [
+     "Glasflaschen.",
+     "Decken.",
+     "Fotoapparate."
+    ],
+    "a"
+   ],
+   [
+    "Fotos mit den Musikern kann man machen …",
+    [
+     "vor dem Konzert.",
+     "nach dem Konzert beim Zelt.",
+     "in der Pause."
+    ],
+    "b"
+   ],
+   [
+    "Einen Teil des Geldes bekommt …",
+    [
+     "der Sportverein.",
+     "die Feuerwehr.",
+     "die Musikschule."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Julia und Okan. Sie hören das Gespräch einmal.",
+  "t": [
+   "Julia: Hallo Okan! Hast du Lust, am Freitag mit mir ins Konzert zu gehen?",
+   "Okan: Hallo Julia! Gern. Welche Band spielt denn?",
+   "Julia: Es ist ein Konzert vom Stadtorchester in der Stadthalle. Sie spielen Musik von Mozart und Strauss.",
+   "Okan: Klassik? Eigentlich höre ich lieber Rock, aber ich war noch nie in einem klassischen Konzert. Wann beginnt es?",
+   "Julia: Um 19.30 Uhr. Die Karten kosten 18 Euro, aber ich habe schon zwei gekauft. Du musst nichts bezahlen.",
+   "Okan: Das ist nett von dir. Soll ich dich abholen? Ich habe jetzt ein Auto.",
+   "Julia: Nein danke, ich fahre lieber mit der Straßenbahn. Treffen wir uns um 19 Uhr vor der Stadthalle?",
+   "Okan: Gut. Muss ich etwas Besonderes anziehen? Ich habe keinen Anzug.",
+   "Julia: Du brauchst keinen Anzug. Eine normale Hose und ein Hemd reichen.",
+   "Okan: Prima. Und danach gehen wir noch etwas essen, ich lade dich ein.",
+   "Julia: Das machen wir. Bis Freitag!"
+  ],
+  "it": [
+   [
+    "Julia möchte am Freitag mit Okan ins Konzert gehen.",
+    "R"
+   ],
+   [
+    "Das Stadtorchester spielt Rockmusik.",
+    "F"
+   ],
+   [
+    "Okan war schon oft in klassischen Konzerten.",
+    "F"
+   ],
+   [
+    "Okan muss für die Konzertkarte nichts bezahlen.",
+    "R"
+   ],
+   [
+    "Julia fährt mit der Straßenbahn.",
+    "R"
+   ],
+   [
+    "Okan braucht für das Konzert einen Anzug.",
+    "F"
+   ],
+   [
+    "Nach dem Konzert gehen die beiden essen.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Musik im Alltag“ spricht mit Frau Winter, die in Wien Violine unterrichtet, und Herrn Demir, der in einer Band Schlagzeug spielt, über das Thema „Musik: Hobby oder Beruf?“.",
+  "who": [
+   "Moderator",
+   "Frau Winter",
+   "Herr Demir"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Musik im Alltag“. Heute geht es um die Frage: Hobby oder Beruf? Bei mir sind Frau Winter, die in Wien Violine unterrichtet, und Herr Demir, der in einer Band Schlagzeug spielt. Herr Demir, ist die Band Ihr Beruf?",
+   "Herr Demir: Nein, leider nicht. Ich arbeite tagsüber als Elektriker, und am Abend spiele ich mit meiner Band. Wir proben dreimal in der Woche und spielen am Wochenende oft auf Hochzeiten.",
+   "Moderator: Das klingt anstrengend. Ich selbst habe nur kurz Blockflöte gespielt, das war nicht schön. Frau Winter, wie sind Sie zur Musik gekommen?",
+   "Frau Winter: Meine Eltern haben mir mit fünf Jahren eine Violine geschenkt. Ich habe jeden Tag geübt, und mit 18 wusste ich: Das ist mein Beruf.",
+   "Moderator: Ist Musik als Beruf besser als ein Hobby?",
+   "Frau Winter: Nicht unbedingt. Ich glaube, wer Musik als Hobby macht, hat oft mehr Freude, weil er keinen Druck hat. Als Beruf ist es manchmal stressig.",
+   "Herr Demir: Das sehe ich anders. Mein Traum ist es, einmal nur von der Musik zu leben. Aber im Moment ist mir das Geld zu unsicher.",
+   "Moderator: Haben Sie einen Tipp für junge Leute, die ein Instrument lernen möchten?",
+   "Frau Winter: Fangen Sie früh an und üben Sie ein bisschen jeden Tag. Zehn Minuten täglich sind besser als eine Stunde einmal pro Woche.",
+   "Herr Demir: Und suchen Sie sich andere Musiker. In der Gruppe macht es mehr Spaß, und man lernt schneller.",
+   "Moderator: Ich habe zu Hause noch eine alte Gitarre. Vielleicht fange ich wieder an. Danke für die guten Tipps und danke Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Er arbeitet tagsüber als Elektriker.",
+    "c"
+   ],
+   [
+    "Er hat nur kurz Blockflöte gespielt.",
+    "a"
+   ],
+   [
+    "Sie hat mit fünf Jahren eine Violine bekommen.",
+    "b"
+   ],
+   [
+    "Sie meint, dass man als Hobby weniger Druck hat.",
+    "b"
+   ],
+   [
+    "Er möchte einmal nur von der Musik leben.",
+    "c"
+   ],
+   [
+    "Sie rät, jeden Tag ein bisschen zu üben.",
+    "b"
+   ],
+   [
+    "Er rät, mit anderen Musikern zu spielen.",
+    "c"
+   ],
+   [
+    "Er hat zu Hause noch eine alte Gitarre.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland möchte wissen, welche Musik Sie gern hören, und kommt im Sommer zu Besuch.",
+  "points": [
+   "Beschreiben Sie: Welche Musik hören Sie gern?",
+   "Begründen Sie: Warum mögen Sie diese Musik?",
+   "Machen Sie einen Vorschlag: Was können Sie im Sommer gemeinsam unternehmen?"
+  ],
+  "model": "Liebe Sara,\nvielen Dank für deine Nachricht! Du fragst, welche Musik ich gern höre. Am liebsten höre ich Pop und manchmal auch Volksmusik aus Österreich. Pop mag ich, weil die Lieder fröhlich sind und ich dabei gut entspannen kann. Hast du Lust, im Sommer mit mir auf ein Open-Air-Konzert zu gehen? Danach können wir am See grillen. Schreib mir bald, wann du Zeit hast.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Radio eine Diskussion zum Thema „Musik: Hobby oder Beruf?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Lukas",
+   "when": "12.10. · 20:15 Uhr",
+   "text": "Ich finde, dass Musik im Alltag nicht wichtig ist. Ein Instrument zu lernen kostet nur Zeit und Geld. Ich sehe abends lieber einen Film."
+  },
+  "model": "Hallo Lukas,\nich bin nicht deiner Meinung. Meiner Meinung nach ist Musik wichtig, weil sie gute Laune macht. Zum Beispiel singe ich jeden Morgen unter der Dusche, und danach bin ich gut gelaunt. Ein Instrument kostet zwar Geld, aber man kann auch mit Singen oder einer kleinen Flöte anfangen. Deshalb finde ich, dass jeder ein bisschen Musik machen sollte.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben mit Ihrer Kollegin Frau Berger Karten für ein Konzert am Samstag. Sie müssen aber am Samstag arbeiten und können nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Schlagen Sie einen neuen Termin vor."
+  ],
+  "model": "Sehr geehrte Frau Berger,\nleider kann ich am Samstag nicht zum Konzert kommen, weil ich arbeiten muss. Es tut mir sehr leid. Könnten wir vielleicht nächste Woche ein anderes Konzert besuchen?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Vor einem Jahr bin ich in Graz in einen Chor eingetreten, und gestern hatten wir unser erstes Konzert.",
+  "2": "Die Kirche in der Altstadt war voll, und fast 200 Menschen sind gekommen.",
+  "3": "Meine Mutter und meine Schwester haben in der ersten Reihe gesessen und viel fotografiert.",
+  "4": "Wir haben zehn Lieder gesungen, drei davon auf Englisch.",
+  "5": "Nach dem Konzert gab es für alle Brötchen und Wein, und der Chorleiter hat mich gelobt.",
+  "6": "Im Dezember singen wir wieder, dieses Mal auf dem Christkindlmarkt.",
+  "7": "Die Konzerte dauern nur eine Stunde, denn kleine Kinder können nicht lange still sitzen.",
+  "8": "Nach dem Konzert dürfen die Kinder die Instrumente selbst ausprobieren.",
+  "9": "Wichtig: Die Karten gibt es nur im Internet, an der Kasse werden keine Karten für diese Konzerte verkauft.",
+  "10": "Drei Tage lang spielen Bands aus der ganzen Schweiz auf einer Bühne direkt am Wasser.",
+  "11": "Ein Zeltplatz kostet für das ganze Wochenende 30 Franken.",
+  "12": "Wenn es regnet, spielen die Bands trotzdem.",
+  "27": "Termin: Das Konzert findet am Freitag, dem 24. Juli, um 19 Uhr statt.",
+  "28": "Kinder unter 12 Jahren dürfen gratis hinein.",
+  "29": "Bitte fahren Sie mit der Straßenbahn Linie 3 bis zur Haltestelle Stadtpark.",
+  "30": "Bei Regen wird das Konzert um eine Woche verschoben."
+ }
+}
