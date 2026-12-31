@@ -149,3 +149,4 @@
 - 30 Dec: 2.0 has the Verben library with 828 verbs and level marks; picture plan written (see REDESIGN.md).
 - 31 Dec: pictures pilot live in 2.0 (100 A1 words). Next: rest of A1, then A2, B1 after JH's phone check.
 - 2026-12-31: quality check, fixed 0
+- 2026-12-31: new practice set 37 „Skifahren und Winter“

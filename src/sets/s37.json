@@ -1,0 +1,598 @@
+{
+ "name": "Skifahren und Winter",
+ "L1": {
+  "head": "Tims Blog · Mein erster Skitag",
+  "sub": "Sonntag, 9. Januar",
+  "body": [
+   "Gestern war ich zum ersten Mal in meinem Leben Skifahren. Mein Kollege Daniel aus Salzburg hat mich nach Flachau eingeladen, weil er dort ein kleines Haus hat. Wir sind schon um sechs Uhr morgens mit dem Auto losgefahren, denn am Samstag sind die Straßen oft voll.",
+   "Am Vormittag habe ich einen Anfängerkurs gemacht. Die Skilehrerin hieß Maria und war sehr geduldig. Ich bin oft hingefallen, aber nach zwei Stunden konnte ich schon langsam den kleinen Hügel hinunterfahren. Die Ausrüstung habe ich im Skiverleih geliehen, das hat 35 Euro gekostet.",
+   "Mittags haben wir in einer Hütte Kaiserschmarrn gegessen. Heute tun mir die Beine weh, aber nächste Woche fahre ich wieder. Euer Tim"
+  ],
+  "ex": [
+   "Tim schreibt über einen Skitag.",
+   "R"
+  ],
+  "it": [
+   [
+    "Tim ist zum ersten Mal Ski gefahren.",
+    "R"
+   ],
+   [
+    "Tim ist mit dem Zug nach Flachau gefahren.",
+    "F"
+   ],
+   [
+    "Der Anfängerkurs war am Nachmittag.",
+    "F"
+   ],
+   [
+    "Tim hat die Ausrüstung im Skiverleih geliehen.",
+    "R"
+   ],
+   [
+    "Mittags hat Tim in einer Hütte etwas gegessen.",
+    "R"
+   ],
+   [
+    "Tim möchte nie wieder Ski fahren.",
+    "F"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Gratis-Skibus im Pongau",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Im Winter fährt im Pongau jeden Tag ein Skibus von Bischofshofen zu den Skigebieten Flachau und Wagrain. Der Bus fährt alle 30 Minuten, die erste Fahrt ist um 7.30 Uhr. Die Fahrt ist für alle Gäste mit einem Skipass gratis.",
+     "Wer keinen Skipass hat, zahlt drei Euro pro Fahrt. Die Ski kann man im Gepäckraum des Busses mitnehmen. Am Abend fährt der letzte Bus um 17 Uhr zurück.",
+     "Wichtig: Am 24. Dezember und am 1. Januar fährt der Bus nicht."
+    ]
+   },
+   {
+    "head": "Neuer Schlittelweg in Engelberg",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In Engelberg ist der neue Schlittelweg eröffnet worden. Er ist vier Kilometer lang und beginnt bei der Bergstation der Gondelbahn. Die Fahrt nach unten dauert etwa 20 Minuten.",
+     "Einen Schlitten kann man bei der Talstation mieten. Das kostet für einen halben Tag zehn Franken. Kinder unter sechs Jahren dürfen nur mit einem Erwachsenen fahren.",
+     "Am Abend ist der Weg bis 21 Uhr beleuchtet, und am Ende gibt es ein Restaurant mit Fondue."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Skilift …",
+   [
+    "bringt die Menschen auf den Berg.",
+    "ist ein Schuh.",
+    "ist ein Getränk."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Der Skibus fährt …",
+    [
+     "alle 30 Minuten.",
+     "einmal pro Stunde.",
+     "nur am Wochenende."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Gäste mit einem Skipass …",
+    [
+     "zahlen drei Euro pro Fahrt.",
+     "fahren gratis mit dem Bus.",
+     "müssen den Bus reservieren."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Am 24. Dezember …",
+    [
+     "fährt der Bus nur bis mittags.",
+     "ist die Fahrt für alle gratis.",
+     "fährt der Bus nicht."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Der Schlittelweg beginnt …",
+    [
+     "bei der Talstation.",
+     "bei der Bergstation.",
+     "im Dorf."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Einen Schlitten …",
+    [
+     "muss man selbst mitbringen.",
+     "bekommt man gratis.",
+     "kann man bei der Talstation mieten."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Kinder unter sechs Jahren …",
+    [
+     "dürfen nur mit einem Erwachsenen fahren.",
+     "dürfen nicht fahren.",
+     "fahren gratis."
+    ],
+    "a",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen suchen etwas rund um den Winter. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Herr Weiß möchte als Anfänger Skifahren lernen und sucht einen Kurs.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Skischule Zell am See",
+    "Kurse für Anfänger, Kinder und Erwachsene. Gruppen- und Privatstunden. Anmeldung im Skischulbüro."
+   ],
+   [
+    "b",
+    "Sport Hofer · Skiverleih",
+    "Ski, Snowboards und Schuhe leihen. Für einen Tag oder eine ganze Woche. Täglich von 8 bis 18 Uhr."
+   ],
+   [
+    "c",
+    "Skiservice Berger",
+    "Wir schleifen und wachsen Ihre Ski. Fertig in einem Tag. Auch kleine Reparaturen."
+   ],
+   [
+    "d",
+    "Winterwandern in Mariazell",
+    "Geführte Wanderung im Schnee, jeden Mittwoch. Schneeschuhe gratis. Treffpunkt um 10 Uhr am Hauptplatz."
+   ],
+   [
+    "e",
+    "Rodelbahn Kreuzberg",
+    "Drei Kilometer lang und abends beleuchtet. Schlitten gibt es an der Kasse. Hütte mit Glühwein am Ziel."
+   ],
+   [
+    "f",
+    "Eislaufplatz am Stadtpark",
+    "Täglich von 10 bis 21 Uhr geöffnet. Schlittschuhe zum Leihen. Kinder unter sechs Jahren gratis."
+   ],
+   [
+    "g",
+    "Skibus Tirol",
+    "Täglich ab Innsbruck zu den Skigebieten. Hotelabholung auf Anfrage. Tickets im Bus."
+   ],
+   [
+    "h",
+    "Hotel Alpenblick",
+    "Familienhotel in Saalbach. Kinderbetreuung, Hallenbad und Skiraum. Halbpension."
+   ],
+   [
+    "i",
+    "Skiflohmarkt Linz",
+    "Gebrauchte Ski, Schuhe und Helme kaufen und verkaufen. Samstag von 9 bis 14 Uhr im Messezentrum."
+   ],
+   [
+    "j",
+    "Therme Bad Gastein",
+    "Nach dem Skifahren entspannen. Warme Becken, Sauna und Massage. Täglich bis 22 Uhr."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Aigner möchte seine Ski schleifen lassen und braucht sie schon morgen wieder.",
+    "c"
+   ],
+   [
+    "Frau Nemeth möchte mit einer Gruppe im Schnee wandern und sucht jemanden, der sie führt.",
+    "d"
+   ],
+   [
+    "Familie Koch sucht für eine Woche ein Hotel mit Kinderbetreuung.",
+    "h"
+   ],
+   [
+    "Frau Gruber sucht billige gebrauchte Ski für ihren Sohn.",
+    "i"
+   ],
+   [
+    "Anna und Felix möchten am Abend mit dem Schlitten fahren und danach etwas Warmes trinken.",
+    "e"
+   ],
+   [
+    "Herr Demir sucht eine Arbeit als Kellner in Wien.",
+    "0"
+   ],
+   [
+    "Familie Maier hat kein Auto und möchte von Innsbruck zum Skigebiet fahren.",
+    "g"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Wintersport“. Macht die Person gern Wintersport?",
+  "ex": [
+   "Birgit, 47, Villach",
+   "Jeden Winter fahre ich mit meiner Familie eine Woche zum Skifahren. Im Schnee fühle ich mich frei, und die Kinder lieben es.",
+   "J"
+  ],
+  "it": [
+   [
+    "Robert, 38, Salzburg",
+    "Ich bin in den Bergen aufgewachsen, aber ich habe nie Ski fahren gelernt. Mir ist kalt im Schnee, und die Ausrüstung ist mir zu teuer. Im Winter bleibe ich lieber zu Hause.",
+    "N"
+   ],
+   [
+    "Lisa, 24, Innsbruck",
+    "Sobald der erste Schnee fällt, gehe ich am Wochenende auf die Piste. Ich fahre auch Snowboard, und im Januar mache ich einen Kurs für Fortgeschrittene.",
+    "J"
+   ],
+   [
+    "Wolfgang, 71, Bad Ischl",
+    "Früher bin ich viel Ski gefahren, aber heute ist es mir zu gefährlich. Mein Knie tut oft weh. Jetzt sitze ich im Winter lieber vor dem Kamin und lese ein Buch.",
+    "N"
+   ],
+   [
+    "Sabine, 33, St. Gallen",
+    "Ich gehe jeden Winter mit Freunden Schlittschuh laufen und langlaufen. Das ist gut für die Gesundheit, und es macht mir einfach Spaß.",
+    "J"
+   ],
+   [
+    "Hakan, 29, Graz",
+    "Ich komme aus der Türkei, und Schnee war für mich lange etwas Besonderes. Seit drei Jahren fahre ich jeden Winter mit Kollegen Ski, und ich will unbedingt noch besser werden.",
+    "J"
+   ],
+   [
+    "Gerda, 58, Linz",
+    "Ich finde den Winter schön, aber nur drinnen. Ich backe Kekse und sehe Filme, mit Sport im Schnee habe ich nichts zu tun. Meine Kinder fahren Ski, und ich warte lieber in der Hütte.",
+    "N"
+   ],
+   [
+    "Marco, 40, Chur",
+    "Ich arbeite als Skilehrer, und im Winter bin ich jeden Tag auf dem Berg. Nach der Arbeit fahre ich oft noch eine Runde mit dem Snowboard.",
+    "J"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten Ihr Kind zu einem Skikurs anmelden und lesen die Informationen. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Kinderskikurs am Kreuzberg",
+  "sub": "Informationen für Eltern",
+  "body": [
+   "Termin: Der Kurs findet vom 3. bis 7. Februar statt, jeden Tag von 9 bis 12 Uhr.",
+   "Alter: Kinder ab vier Jahren können teilnehmen. Jede Gruppe hat höchstens acht Kinder.",
+   "Preis: Der Kurs kostet 140 Euro. Skier und Helm können in der Skischule geliehen werden, das kostet 30 Euro extra.",
+   "Anmeldung: Bitte melden Sie Ihr Kind bis zum 20. Januar im Internet an. Danach ist nur noch eine Anmeldung vor Ort möglich.",
+   "Wichtig: Wenn zu wenig Schnee liegt, wird der Kurs abgesagt. Sie bekommen dann das Geld zurück."
+  ],
+  "it": [
+   [
+    "Der Kurs findet …",
+    [
+     "jeden Tag am Vormittag statt.",
+     "nur am Wochenende statt.",
+     "jeden Tag am Nachmittag statt."
+    ],
+    "a"
+   ],
+   [
+    "Am Kurs können …",
+    [
+     "nur Erwachsene teilnehmen.",
+     "Kinder ab vier Jahren teilnehmen.",
+     "alle Kinder ab zwei Jahren teilnehmen."
+    ],
+    "b"
+   ],
+   [
+    "Skier und Helm …",
+    [
+     "bringt man selbst mit.",
+     "sind im Preis von 140 Euro dabei.",
+     "kann man gegen einen Aufpreis leihen."
+    ],
+    "c"
+   ],
+   [
+    "Wenn zu wenig Schnee liegt, …",
+    [
+     "wird der Kurs abgesagt.",
+     "findet der Kurs in einer Halle statt.",
+     "wird der Kurs um eine Woche verschoben."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag Frau Berger, hier ist Herr Pichler von der Skischule. Der Skikurs für Ihre Tochter beginnt am Montag nicht um 9 Uhr, sondern erst um 10 Uhr, weil der Lift repariert wird. Treffpunkt ist wie immer bei der Talstation. Bitte denken Sie an Handschuhe und Sonnencreme.",
+   [
+    "Der Kurs beginnt am Montag um 9 Uhr.",
+    "F"
+   ],
+   [
+    "Wo ist der Treffpunkt?",
+    [
+     "Bei der Talstation.",
+     "Bei der Skischule.",
+     "Im Hotel."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage an der Bergbahn. Liebe Gäste, wegen starken Windes fährt die Gondel heute nur bis zur Mittelstation. Der Sessellift zur Bergstation ist geschlossen. Die Skihütte bei der Mittelstation ist aber geöffnet. Wir bitten um Ihr Verständnis.",
+   [
+    "Der Sessellift ist heute geschlossen.",
+    "R"
+   ],
+   [
+    "Warum fährt die Gondel nur bis zur Mittelstation?",
+    [
+     "Wegen einer Reparatur.",
+     "Wegen starken Windes.",
+     "Weil zu wenige Gäste da sind."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Nina, hier ist Tobias. Wir fahren am Samstag zum Skifahren nach Kitzbühel, und es sind noch zwei Plätze im Auto frei. Wir fahren um 6 Uhr beim Bahnhof ab. Der Skipass kostet 55 Euro, den musst du selbst bezahlen. Sag mir bitte bis Donnerstag Bescheid.",
+   [
+    "Tobias bezahlt den Skipass für Nina.",
+    "F"
+   ],
+   [
+    "Wann fährt die Gruppe ab?",
+    [
+     "Um 8 Uhr.",
+     "Um 10 Uhr.",
+     "Um 6 Uhr."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Sport Hofer sagt: Der Winter kommt! Bis Ende Januar bekommen Sie alle Skijacken und Skihosen um 30 Prozent billiger. Wer mehr als 100 Euro ausgibt, bekommt eine Mütze gratis. Wir haben von Montag bis Samstag von 9 bis 18 Uhr geöffnet.",
+   [
+    "Skijacken sind im Moment billiger.",
+    "R"
+   ],
+   [
+    "Was bekommt man bei einem Einkauf über 100 Euro?",
+    [
+     "Einen Skipass.",
+     "Eine Mütze.",
+     "Handschuhe."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören den Wetterbericht im Radio. Guten Morgen, liebe Hörerinnen und Hörer! Heute schneit es vor allem in den Bergen. In Tirol und Vorarlberg fallen bis zu 30 Zentimeter Neuschnee, im Osten von Österreich bleibt es trocken. Am Nachmittag wird es etwas wärmer, und am Abend regnet es im Tal.",
+   [
+    "Am Abend regnet es im Tal.",
+    "R"
+   ],
+   [
+    "Wo fällt besonders viel Neuschnee?",
+    [
+     "In Tirol und Vorarlberg.",
+     "Im Osten von Österreich.",
+     "Am Neusiedler See."
+    ],
+    "a"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie machen bei einem Skikurs mit und hören den Skilehrer Herrn Moser. Sie hören den Text einmal.",
+  "g": "m",
+  "t": "Guten Morgen, liebe Teilnehmer, und willkommen im Skikurs! Mein Name ist Peter Moser, ich bin Ihr Skilehrer. Wir treffen uns jeden Tag um 9 Uhr bei der Talstation. Zuerst gehen wir mit dem kleinen Lift auf den Übungshügel. Um 11 Uhr machen wir eine Pause in der Hütte. Den Skipass müssen Sie immer gut sichtbar an der Jacke tragen, sonst kommen Sie nicht durch die Kontrolle. Bitte fahren Sie nie allein auf die schwarzen Pisten, das ist zu gefährlich. Wenn jemand stürzt, bleiben Sie stehen und rufen Sie mich. Am Freitag machen wir ein kleines Rennen, und der Sieger bekommt einen Preis. Und jetzt: Ski an und los geht's!",
+  "it": [
+   [
+    "Der Kurs beginnt jeden Tag …",
+    [
+     "um 9 Uhr.",
+     "um 11 Uhr.",
+     "um 13 Uhr."
+    ],
+    "a"
+   ],
+   [
+    "Die Pause ist …",
+    [
+     "bei der Talstation.",
+     "in der Hütte.",
+     "im Hotel."
+    ],
+    "b"
+   ],
+   [
+    "Den Skipass muss man …",
+    [
+     "im Rucksack lassen.",
+     "an der Jacke tragen.",
+     "dem Skilehrer geben."
+    ],
+    "b"
+   ],
+   [
+    "Nicht allein fahren soll man …",
+    [
+     "auf dem Übungshügel.",
+     "mit dem Lift.",
+     "auf den schwarzen Pisten."
+    ],
+    "c"
+   ],
+   [
+    "Am Freitag gibt es …",
+    [
+     "ein kleines Rennen.",
+     "ein Fest.",
+     "einen Ausflug."
+    ],
+    "a"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Anna und Murat. Sie hören das Gespräch einmal.",
+  "t": [
+   "Anna: Hallo Murat! Hast du am Wochenende schon etwas vor? Ich möchte am Samstag Skifahren gehen.",
+   "Murat: Hallo Anna! Skifahren? Ich bin noch nie Ski gefahren, aber ich möchte es gern probieren.",
+   "Anna: Super! Wir fahren nach Schladming. Ein Kollege nimmt uns im Auto mit, wir treffen ihn um 7 Uhr am Bahnhof.",
+   "Murat: So früh? Na gut. Brauche ich eigene Ski?",
+   "Anna: Nein, du kannst alles im Skiverleih mieten. Ich habe schon angerufen, die Ausrüstung kostet 30 Euro am Tag.",
+   "Murat: Und der Skipass? Ist der teuer?",
+   "Anna: Ein Tagesticket kostet 62 Euro. Der Anfängerkurs kostet extra, aber für dich ist er sicher sinnvoll.",
+   "Murat: Ja, ich melde mich an. Was soll ich anziehen?",
+   "Anna: Eine warme Jacke und Handschuhe. Eine Mütze bringe ich dir mit.",
+   "Murat: Danke, das ist nett. Dann bis Samstag um sieben!",
+   "Anna: Bis Samstag!"
+  ],
+  "it": [
+   [
+    "Anna möchte am Samstag Skifahren gehen.",
+    "R"
+   ],
+   [
+    "Murat ist schon oft Ski gefahren.",
+    "F"
+   ],
+   [
+    "Die beiden fahren mit dem Zug nach Schladming.",
+    "F"
+   ],
+   [
+    "Murat muss keine eigenen Ski mitbringen.",
+    "R"
+   ],
+   [
+    "Der Skipass kostet 30 Euro am Tag.",
+    "F"
+   ],
+   [
+    "Der Anfängerkurs ist im Preis für den Skipass nicht dabei.",
+    "R"
+   ],
+   [
+    "Anna bringt Murat eine Mütze mit.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Winter in den Bergen“ spricht mit Frau Eder, die in Tirol als Skilehrerin arbeitet, und Herrn Kovač, der mit seiner Familie jeden Winter Ski fährt, über das Thema „Skifahren: Sport für alle?“.",
+  "who": [
+   "Moderator",
+   "Frau Eder",
+   "Herr Kovač"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Winter in den Bergen“. Heute fragen wir: Ist Skifahren ein Sport für alle? Bei mir sind Frau Eder, die in Tirol als Skilehrerin arbeitet, und Herr Kovač, der mit seiner Familie jeden Winter Ski fährt. Herr Kovač, wie war Ihr letzter Urlaub?",
+   "Herr Kovač: Sehr schön, aber teuer. Wir sind zu viert, und allein die Skipässe haben fast 400 Euro gekostet. Deshalb fahren wir nur einmal im Jahr.",
+   "Moderator: Das kann ich verstehen. Ich selbst mag Schnee nur im Fernsehen. Frau Eder, wie lange arbeiten Sie schon als Skilehrerin?",
+   "Frau Eder: Seit 15 Jahren. Ich habe als Kind in den Bergen gelebt, und es ist für mich der schönste Beruf. Besonders mag ich den Moment, wenn Erwachsene zum ersten Mal den Hügel hinunterfahren und strahlen.",
+   "Moderator: Ist Skifahren nicht zu gefährlich?",
+   "Frau Eder: Nicht, wenn man einen Helm trägt und nicht zu schnell fährt. Die meisten Unfälle passieren, weil die Leute müde sind. Deshalb sage ich immer: Machen Sie mittags eine Pause.",
+   "Herr Kovač: Das stimmt. Meine Tochter hatte letztes Jahr einen kleinen Unfall, zum Glück ist nichts Schlimmes passiert. Seitdem tragen alle bei uns einen Helm.",
+   "Moderator: Haben Sie noch einen Tipp, wie man billiger Ski fahren kann?",
+   "Herr Kovač: Ja, fahren Sie nicht in den Ferien, sondern im Januar. Da sind die Hotels viel billiger, und es sind weniger Leute auf der Piste.",
+   "Frau Eder: Und leihen Sie zuerst die Ausrüstung, bevor Sie viel Geld für neue Ski ausgeben.",
+   "Moderator: Ich glaube, ich probiere es doch einmal aus. Danke Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Er fährt wegen der Kosten nur einmal im Jahr Ski.",
+    "c"
+   ],
+   [
+    "Er mag Schnee nur im Fernsehen.",
+    "a"
+   ],
+   [
+    "Sie arbeitet seit 15 Jahren als Skilehrerin.",
+    "b"
+   ],
+   [
+    "Sie rät, mittags eine Pause zu machen.",
+    "b"
+   ],
+   [
+    "Seine Tochter hatte einen kleinen Unfall.",
+    "c"
+   ],
+   [
+    "Er empfiehlt, im Januar Urlaub zu machen.",
+    "c"
+   ],
+   [
+    "Sie rät, die Ausrüstung zuerst zu leihen.",
+    "b"
+   ],
+   [
+    "Er möchte es vielleicht doch einmal ausprobieren.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland möchte wissen, wie der Winter bei Ihnen ist, und kommt im Januar zu Besuch.",
+  "points": [
+   "Beschreiben Sie: Wie ist der Winter bei Ihnen?",
+   "Begründen Sie: Was mögen Sie am Winter?",
+   "Machen Sie einen Vorschlag: Was können Sie im Januar gemeinsam unternehmen?"
+  ],
+  "model": "Liebe Sara,\nvielen Dank für deine Nachricht! Du fragst, wie der Winter bei uns ist. In Österreich ist es im Januar kalt, und in den Bergen liegt viel Schnee. Ich mag den Winter, weil man Ski fahren und am Abend heißen Tee trinken kann. Hast du Lust, im Januar mit mir ein Wochenende in den Bergen zu verbringen? Wir können einen Skikurs machen oder einfach spazieren gehen. Schreib mir bald, wann du kommst.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Radio eine Diskussion zum Thema „Skifahren: Sport für alle?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Markus",
+   "when": "15.01. · 19:40 Uhr",
+   "text": "Ich finde, dass Skifahren viel zu teuer ist. Ein Skitag kostet mehr als 100 Euro, und das kann sich nicht jeder leisten. Man sollte lieber im Park spazieren gehen."
+  },
+  "model": "Hallo Markus,\nich bin nicht ganz deiner Meinung. Skifahren ist zwar teuer, aber meiner Meinung nach kann man auch billiger Ski fahren. Zum Beispiel kann man die Ausrüstung leihen und im Januar fahren, weil dann die Hotels billiger sind. Außerdem gibt es viele günstige Aktivitäten im Schnee, wie Schlittenfahren. Deshalb finde ich, dass Wintersport für fast alle möglich ist.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben sich bei Frau Berger von der Skischule für einen Skikurs am Samstag angemeldet. Sie sind aber krank und können nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Schlagen Sie einen neuen Termin vor."
+  ],
+  "model": "Sehr geehrte Frau Berger,\nleider kann ich am Samstag nicht zum Skikurs kommen, weil ich krank bin. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel nächste Woche?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Gestern war ich zum ersten Mal in meinem Leben Skifahren.",
+  "2": "Wir sind schon um sechs Uhr morgens mit dem Auto losgefahren, denn am Samstag sind die Straßen oft voll.",
+  "3": "Am Vormittag habe ich einen Anfängerkurs gemacht.",
+  "4": "Die Ausrüstung habe ich im Skiverleih geliehen, das hat 35 Euro gekostet.",
+  "5": "Mittags haben wir in einer Hütte Kaiserschmarrn gegessen.",
+  "6": "Heute tun mir die Beine weh, aber nächste Woche fahre ich wieder.",
+  "7": "Der Bus fährt alle 30 Minuten, die erste Fahrt ist um 7.30 Uhr.",
+  "8": "Die Fahrt ist für alle Gäste mit einem Skipass gratis.",
+  "9": "Wichtig: Am 24. Dezember und am 1. Januar fährt der Bus nicht.",
+  "10": "Er ist vier Kilometer lang und beginnt bei der Bergstation der Gondelbahn.",
+  "11": "Einen Schlitten kann man bei der Talstation mieten.",
+  "12": "Kinder unter sechs Jahren dürfen nur mit einem Erwachsenen fahren.",
+  "27": "Termin: Der Kurs findet vom 3. bis 7. Februar statt, jeden Tag von 9 bis 12 Uhr.",
+  "28": "Alter: Kinder ab vier Jahren können teilnehmen.",
+  "29": "Skier und Helm können in der Skischule geliehen werden, das kostet 30 Euro extra.",
+  "30": "Wenn zu wenig Schnee liegt, wird der Kurs abgesagt."
+ }
+}
