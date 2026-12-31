@@ -147,3 +147,4 @@
 - 2026-12-30: new practice set 36 „Musik und Konzerte“
 - 30 Dec: 2.0 new tip: 12 requests with mir/mich (details in REDESIGN.md).
 - 30 Dec: 2.0 has the Verben library with 828 verbs and level marks; picture plan written (see REDESIGN.md).
+- 31 Dec: pictures pilot live in 2.0 (100 A1 words). Next: rest of A1, then A2, B1 after JH's phone check.

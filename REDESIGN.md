@@ -110,12 +110,14 @@ Later: daily reminder via calendar file now, real push notifications later.
 - Wireframes: links of all current boards now lead to current screens; Lernpfad boards no longer show locks. Still missing on the canvas: phone versions of Heute v3 (daily plan, format grid) and of the module page, plus Fehlerheft and Redemittel.
 - Daily job: set 28 again reached only 1.x on 22 Dec; synced to 2.0 by hand (28 sets). So placement.json was not the only cause. Proposed fix, waiting for JH's yes: a GitHub Action in the 2.0 repo that runs scripts/sync-from-v1.sh once or twice a day.
 
-## Plan: pictures on words (30 Dec, not built)
+## Plan: pictures on words (30 Dec; pilot built 31 Dec)
 
-Source: the three Wortschatz books (A1 580, A2 781, B1 687 words), vector drawings, three scenes per word. **Open first: who made the books / may we use the art in the app.**
+Source: the three Wortschatz books (A1 580, A2 781, B1 687 words), vector drawings, three scenes per word. The books are JH's own (designed with Claude), so the art is free to use.
 
 1. Cut one scene per word (crop by page position, export SVG or WebP, about 10–20 KB each), name by word, keep in `public/pictures/`, lazy load.
 2. Pilot: 100 A1 words. Check size, readability on phone, that picture matches meaning.
 3. Show on: word detail popup, 10 Wörter cards, Karteikarten (picture as prompt), Verben details.
 4. Alt text = the example sentence. No picture = the card looks as today.
 5. Then A2, B1. Words without art get new drawings later in the same style.
+
+**Pilot, 31 Dec (live):** 100 A1 words, all three scenes, `public/pictures/*.webp` (2 MB) + `data/pictures.json`, cut with `python3 -I scripts/pictures.py <book.pdf> <total>` (v2 repo; it adds words until the number is reached). Component `WordPicture`: word popup, 10 Wörter, Karteikarten (after turning), Verben. Canvas row 24. 162 tests. Note: 10 Wörter starts with B1 words, so pilot pictures rarely appear there until A2/B1 are cut. Next: JH checks on phone, then all A1, A2, B1.

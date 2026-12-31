@@ -569,6 +569,13 @@
    "w": 390,
    "h": 844,
    "title": "Verben A1–C1"
+  },
+  "WortBild-MF.dc.html": {
+   "x": 0,
+   "y": 31160,
+   "w": 390,
+   "h": 844,
+   "title": "Wort mit Bild"
   }
  },
  "order": [
@@ -651,7 +658,8 @@
   "Heute-Trick-MF.dc.html",
   "Heute-Trick-Antwort-MF.dc.html",
   "Tipps-Bitten-MF.dc.html",
-  "Verben-MF.dc.html"
+  "Verben-MF.dc.html",
+  "WortBild-MF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -987,6 +995,20 @@
    "x": 470,
    "y": 29860,
    "text": "Verb library\n\n• Level mark on every verb. B2 and C1 are outlined: above the exam level.\n\n• Tap a verb for Präsens, Präteritum, Perfekt and an example.\n\n• Perfekt quiz per level.\n\n• Pictures later: one small scene per verb, above the forms.",
+   "kind": "note",
+   "maxW": 560
+  },
+  "row24": {
+   "x": 0,
+   "y": 30860,
+   "text": "Bilder zu Wörtern",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux24": {
+   "x": 470,
+   "y": 31160,
+   "text": "Pictures on words\n\n• Tap the picture for the next of three scenes.\n\n• Cards show it only after turning, so it does not give the answer away.\n\n• Shown in word popup, 10 Wörter, flashcards, Verben.\n\n• Pilot: 100 A1 words.",
    "kind": "note",
    "maxW": 560
   }
