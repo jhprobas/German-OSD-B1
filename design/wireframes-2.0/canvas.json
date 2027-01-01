@@ -576,6 +576,27 @@
    "w": 390,
    "h": 844,
    "title": "Wort mit Bild"
+  },
+  "Heute-A-HF.dc.html": {
+   "x": 0,
+   "y": 32460,
+   "w": 390,
+   "h": 844,
+   "title": "A Prüfungsbogen"
+  },
+  "Heute-B-HF.dc.html": {
+   "x": 430,
+   "y": 32460,
+   "w": 390,
+   "h": 844,
+   "title": "B Fahrplan"
+  },
+  "Heute-C-HF.dc.html": {
+   "x": 860,
+   "y": 32460,
+   "w": 390,
+   "h": 844,
+   "title": "C Bilderbuch"
   }
  },
  "order": [
@@ -659,7 +680,10 @@
   "Heute-Trick-Antwort-MF.dc.html",
   "Tipps-Bitten-MF.dc.html",
   "Verben-MF.dc.html",
-  "WortBild-MF.dc.html"
+  "WortBild-MF.dc.html",
+  "Heute-A-HF.dc.html",
+  "Heute-B-HF.dc.html",
+  "Heute-C-HF.dc.html"
  ],
  "notes": {
   "row0": {
@@ -1011,6 +1035,20 @@
    "text": "Pictures on words\n\n• Tap the picture for the next of three scenes.\n\n• Cards show it only after turning, so it does not give the answer away.\n\n• Shown in word popup, 10 Wörter, flashcards, Verben.\n\n• Pilot: 100 A1 words.",
    "kind": "note",
    "maxW": 560
+  },
+  "row25": {
+   "x": 0,
+   "y": 32160,
+   "text": "Heute: 3 visual directions",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux25": {
+   "x": 1290,
+   "y": 32460,
+   "text": "Same content in all three (sample data).\n\nA Prüfungsbogen: exam sheet. White, black, highlighter. Closest to today's app, easiest to build.\n\nB Fahrplan: your day as a train line to the exam. Strongest sense of progress.\n\nC Bilderbuch: your own book drawings. Warmest; needs pictures for more words.\n\nPick one letter.",
+   "kind": "note",
+   "maxW": 520
   }
  },
  "designSystems": []

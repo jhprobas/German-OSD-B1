@@ -152,3 +152,4 @@
 - 2026-12-31: new practice set 37 „Skifahren und Winter“
 - 2027-01-01: quality check, fixed 0
 - 2027-01-01: new practice set 38 „Schwimmbad und Badesee“; fixed „Prüfen“ button staying disabled on sets 2 and up in 1.x
+- 2 Jan 2027: 3 Heute visual directions on canvas row 25; waiting for JH's pick.

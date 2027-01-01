@@ -121,3 +121,12 @@ Source: the three Wortschatz books (A1 580, A2 781, B1 687 words), vector drawin
 5. Then A2, B1. Words without art get new drawings later in the same style.
 
 **Pilot, 31 Dec (live):** 100 A1 words, all three scenes, `public/pictures/*.webp` (2 MB) + `data/pictures.json`, cut with `python3 -I scripts/pictures.py <book.pdf> <total>` (v2 repo; it adds words until the number is reached). Component `WordPicture`: word popup, 10 Wörter, Karteikarten (after turning), Verben. Canvas row 24. 162 tests. Note: 10 Wörter starts with B1 words, so pilot pictures rarely appear there until A2/B1 are cut. Next: JH checks on phone, then all A1, A2, B1.
+
+## Visual direction for Heute (2 Jan 2027, waiting for JH's pick)
+
+Canvas row 25, same content and sample data in all three:
+- **A Prüfungsbogen** (`Heute-A-HF`): exam sheet, white/black/highlighter, Newsreader + Inter. Closest to the current app.
+- **B Fahrplan** (`Heute-B-HF`): the day as a train line to the exam, night blue #14235C + orange #FF6A1F, Barlow.
+- **C Bilderbuch** (`Heute-C-HF`): JH's book drawings, navy #17395C + pastels, Nunito. Needs pictures for more words.
+
+Next after the pick: design system (colour, type, components, dark mode), then Figma screens, then the app.
