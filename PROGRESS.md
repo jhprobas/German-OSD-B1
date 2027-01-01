@@ -150,3 +150,4 @@
 - 31 Dec: pictures pilot live in 2.0 (100 A1 words). Next: rest of A1, then A2, B1 after JH's phone check.
 - 2026-12-31: quality check, fixed 0
 - 2026-12-31: new practice set 37 „Skifahren und Winter“
+- 2027-01-01: quality check, fixed 0
