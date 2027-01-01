@@ -506,7 +506,7 @@ function lesen(n){const P=D.lesen[n-1];if(!P){location.hash='pruefung';return;}c
   const ac=e.target.closest('[data-act]');if(ac&&!done){A._act=+ac.dataset.act;save();lesen(n);if(innerWidth<900)$('.read',view).scrollIntoView({behavior:'smooth'});return;}
   if(e.target.id==='chk'){A._done=1;const r=partScore('lesen',n);record('lesen',n,r.c,r.max);save();lesen(n);scrollTo(0,0);}
   if(e.target.id==='again'){S.ans[key]={};delete S.hl[key];save();lesen(n);}};}
-function inPlace(b,items){const i=b.dataset.i;$$(`[data-i="${i}"]`,view).forEach(x=>x.classList.toggle('sel',x===b));const A=S.ans[(location.hash.slice(1).split('-')[0])+(location.hash.split('-')[1]||'1')]||{};const c=items.filter(it=>A[it.n]).length;const k=$('#chk');if(k){k.disabled=!c;k.textContent='Prüfen · '+c+' von '+items.length;}}
+function inPlace(b,items){const i=b.dataset.i;$$(`[data-i="${i}"]`,view).forEach(x=>x.classList.toggle('sel',x===b));const A=S.ans[AK(location.hash.slice(1).split('-')[0],location.hash.split('-')[1]||'1')]||{};const c=items.filter(it=>A[it.n]).length;const k=$('#chk');if(k){k.disabled=!c;k.textContent='Prüfen · '+c+' von '+items.length;}}
 function lab(P,a){return {R:'Richtig',F:'Falsch',J:'Ja',N:'Nein'}[a]||a;}
 /* HÖREN */
 let AUD=null;

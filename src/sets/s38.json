@@ -1,0 +1,598 @@
+{
+ "name": "Schwimmbad und Badesee",
+ "L1": {
+  "head": "Lenas Blog · Ein heißer Tag am See",
+  "sub": "Sonntag, 13. Juli",
+  "body": [
+   "Gestern war es in Graz über 35 Grad heiß. Deshalb bin ich mit meiner Schwester Mia zum Thalersee gefahren. Wir sind mit dem Fahrrad gefahren, denn der See ist nur sechs Kilometer von unserer Wohnung entfernt.",
+   "Der Eintritt war gratis, aber das Parken kostet vier Euro. Das Wasser war herrlich kühl, und ich bin fast zwei Stunden geschwommen. Mia schwimmt nicht so gern, sie hat am Ufer ein Buch gelesen. Am Kiosk haben wir später ein Eis gekauft.",
+   "Am Nachmittag ist ein Gewitter gekommen, und alle mussten das Wasser verlassen. Wir sind nass nach Hause gefahren, aber es war trotzdem ein schöner Tag. Nächstes Wochenende möchte ich wieder an den See. Eure Lena"
+  ],
+  "ex": [
+   "Lena schreibt über einen Tag am See.",
+   "R"
+  ],
+  "it": [
+   [
+    "Lena und Mia sind mit dem Fahrrad zum See gefahren.",
+    "R"
+   ],
+   [
+    "Der Eintritt zum See hat vier Euro gekostet.",
+    "F"
+   ],
+   [
+    "Mia ist fast zwei Stunden geschwommen.",
+    "F"
+   ],
+   [
+    "Die Schwestern haben am Kiosk ein Eis gekauft.",
+    "R"
+   ],
+   [
+    "Das Gewitter ist am Vormittag gekommen.",
+    "F"
+   ],
+   [
+    "Lena möchte am nächsten Wochenende wieder an den See fahren.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Neues Hallenbad in Steyr",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Am Samstag eröffnet in Steyr das neue Hallenbad. Es hat ein Sportbecken mit sechs Bahnen, ein Kinderbecken und eine Sauna. Das Bad ist von Dienstag bis Sonntag geöffnet, am Montag ist Ruhetag.",
+     "Eine Eintrittskarte für Erwachsene kostet sechs Euro, Kinder bis 14 Jahre zahlen drei Euro. Kinder unter vier Jahren zahlen nichts.",
+     "Vor dem Schwimmen muss man duschen. Eine Badekappe ist nicht nötig."
+    ]
+   },
+   {
+    "head": "Badesaison am Zürichsee",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "In Zürich beginnt am 1. Mai die Badesaison. Die Badeanstalt Tiefenbrunnen am Zürichsee ist dann täglich von 9 bis 20 Uhr geöffnet. Bei Regen bleibt sie geschlossen.",
+     "Der Eintritt kostet acht Franken, für Schüler und Studenten fünf Franken. Wer jeden Tag kommen möchte, kann eine Saisonkarte für 120 Franken kaufen.",
+     "Am Freitag ist das Bad im Juli und August bis 22 Uhr geöffnet, und um 19 Uhr gibt es ein Konzert am Wasser."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Badeanzug …",
+   [
+    "trägt man beim Schwimmen.",
+    "ist ein Getränk.",
+    "ist ein Bus."
+   ],
+   "a"
+  ],
+  "it": [
+   [
+    "Das Hallenbad in Steyr ist geschlossen …",
+    [
+     "am Sonntag.",
+     "am Dienstag.",
+     "am Montag."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Ein Kind mit zehn Jahren …",
+    [
+     "zahlt drei Euro.",
+     "zahlt sechs Euro.",
+     "zahlt nichts."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Vor dem Schwimmen muss man …",
+    [
+     "eine Badekappe tragen.",
+     "duschen.",
+     "sich an der Kasse anmelden."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Bei Regen …",
+    [
+     "ist die Badeanstalt nur bis 12 Uhr offen.",
+     "ist der Eintritt billiger.",
+     "bleibt die Badeanstalt geschlossen."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Eine Saisonkarte …",
+    [
+     "kostet 120 Franken.",
+     "kostet acht Franken.",
+     "bekommen nur Schüler."
+    ],
+    "a",
+    1
+   ],
+   [
+    "Am Freitag im Juli und August …",
+    [
+     "ist das Bad geschlossen.",
+     "gibt es um 19 Uhr ein Konzert.",
+     "ist der Eintritt gratis."
+    ],
+    "b",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen suchen etwas rund um das Schwimmen und Baden. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Frau Weiß sucht für ihre fünfjährige Tochter einen Schwimmkurs.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Schwimmschule Aqua Kids",
+    "Kurse für Kinder ab vier Jahren. Kleine Gruppen, ein Kurs dauert zehn Wochen. Anmeldung an der Kasse."
+   ],
+   [
+    "b",
+    "Hallenbad Wels",
+    "Sportbecken, Sauna und Dampfbad. Montag bis Freitag von 6 bis 21 Uhr. Frühschwimmer zahlen nur drei Euro."
+   ],
+   [
+    "c",
+    "Strandbad Velden",
+    "Direkt am Wörthersee. Liegewiese, Kiosk und Tretbootverleih. Täglich von 9 bis 19 Uhr."
+   ],
+   [
+    "d",
+    "Wassergymnastik in Linz",
+    "Bewegung im Wasser für Senioren, jeden Dienstag um 10 Uhr. Schwimmen ist nicht nötig. Anmeldung im Internet."
+   ],
+   [
+    "e",
+    "Bade-Shop Wasserfloh",
+    "Badeanzüge, Badehosen, Schwimmbrillen und Handtücher. Im Sommer 20 Prozent Rabatt."
+   ],
+   [
+    "f",
+    "Rettungsschwimmer-Kurs",
+    "Lernen Sie, Menschen im Wasser zu helfen. Wochenendkurs im Stadtbad Bern, Samstag und Sonntag von 9 bis 16 Uhr."
+   ],
+   [
+    "g",
+    "Erlebnisbad Tirol",
+    "Rutschen, Wellenbecken und Kinderland. Geburtstage feiern mit Torte und eigenem Party-Raum."
+   ],
+   [
+    "h",
+    "Tauchschule Attersee",
+    "Tauchkurse für Anfänger, Ausrüstung inklusive. Probetauchen jeden Samstag."
+   ],
+   [
+    "i",
+    "Badebus Salzkammergut",
+    "Im Sommer fährt der Bus täglich von Salzburg zu fünf Badeseen. Ticket: sechs Euro."
+   ],
+   [
+    "j",
+    "Camping am See",
+    "Zelten direkt am Wasser. Duschen, Restaurant und Spielplatz. Hunde sind erlaubt."
+   ]
+  ],
+  "it": [
+   [
+    "Herr Aigner schwimmt gern vor der Arbeit und möchte schon um sieben Uhr ins Wasser.",
+    "b"
+   ],
+   [
+    "Frau Nemeth ist 68 Jahre alt und sucht Gymnastik im Wasser.",
+    "d"
+   ],
+   [
+    "Familie Koch möchte den Geburtstag ihres Sohnes im Schwimmbad feiern.",
+    "g"
+   ],
+   [
+    "Anna und Felix möchten am Wochenende mit dem Tretboot auf dem See fahren.",
+    "c"
+   ],
+   [
+    "Frau Gruber möchte ein neues Auto kaufen.",
+    "0"
+   ],
+   [
+    "Herr Huber hat kein Auto und möchte von Salzburg zu einem Badesee fahren.",
+    "i"
+   ],
+   [
+    "Lea braucht eine Schwimmbrille und ein Handtuch.",
+    "e"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Schwimmen im Sommer“. Geht die Person gern schwimmen?",
+  "ex": [
+   "Birgit, 47, Villach",
+   "Jeden Sommer fahre ich mit meiner Familie an den Wörthersee. Im Wasser fühle ich mich wohl, und die Kinder lieben es.",
+   "J"
+  ],
+  "it": [
+   [
+    "Emma, 19, Salzburg",
+    "Ich bin seit drei Jahren im Schwimmverein und trainiere zweimal pro Woche. Am Wochenende fahre ich mit Freunden zum Badesee.",
+    "J"
+   ],
+   [
+    "Walter, 64, Wels",
+    "Ich habe als Kind nie schwimmen gelernt. Im Urlaub sitze ich lieber im Schatten und lese ein Buch, und das Wasser ist mir sowieso zu kalt.",
+    "N"
+   ],
+   [
+    "Tobias, 42, Klagenfurt",
+    "Im Sommer schwimme ich jeden Morgen vor der Arbeit im Wörthersee. Das ist besser als jeder Kaffee, und danach bin ich richtig wach.",
+    "J"
+   ],
+   [
+    "Selin, 31, Bern",
+    "Ich habe Angst vor tiefem Wasser und mag es nicht, wenn mir Wasser ins Gesicht kommt. Meine Kinder gehen mit ihrem Vater ins Schwimmbad, und ich warte draußen mit einem Kaffee.",
+    "N"
+   ],
+   [
+    "Ingrid, 70, Graz",
+    "Früher bin ich nur gewandert. Seit mein Arzt Bewegung im Wasser empfohlen hat, gehe ich zweimal pro Woche ins Hallenbad und schwimme 30 Minuten. Das macht mir richtig Spaß.",
+    "J"
+   ],
+   [
+    "Jonas, 27, Basel",
+    "Alle meine Freunde lieben das Schwimmen im Rhein, aber ich finde es wegen der Strömung zu gefährlich. Ich gehe im Sommer lieber joggen oder fahre Rad.",
+    "N"
+   ],
+   [
+    "Petra, 36, Innsbruck",
+    "Schwimmbäder sind im Sommer voll und laut, und das Wasser ist oft nicht sauber. Ich mache im Sommer lieber Bergtouren und gehe höchstens einmal im Jahr baden.",
+    "N"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten Ihr Kind zu einem Schwimmkurs anmelden und lesen die Informationen. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Kinderschwimmkurs im Stadtbad Linz",
+  "sub": "Informationen für Eltern",
+  "body": [
+   "Termin: Der Kurs findet vom 2. März bis 11. Mai statt, jeden Dienstag von 16 bis 17 Uhr.",
+   "Alter: Kinder ab fünf Jahren können teilnehmen. Jede Gruppe hat höchstens sechs Kinder.",
+   "Preis: Der Kurs kostet 120 Euro. Badekappe und Schwimmbrille bringen die Kinder selbst mit.",
+   "Anmeldung: Bitte melden Sie Ihr Kind bis zum 20. Februar an der Kasse an. Danach gibt es nur noch eine Warteliste.",
+   "Wichtig: Wenn ein Kind krank ist, kann es eine Stunde nachholen."
+  ],
+  "it": [
+   [
+    "Der Kurs findet …",
+    [
+     "nur am Wochenende statt.",
+     "jeden Dienstag am Nachmittag statt.",
+     "jeden Tag am Vormittag statt."
+    ],
+    "b"
+   ],
+   [
+    "Am Kurs können …",
+    [
+     "nur Erwachsene teilnehmen.",
+     "alle Kinder ab zwei Jahren teilnehmen.",
+     "Kinder ab fünf Jahren teilnehmen."
+    ],
+    "c"
+   ],
+   [
+    "Badekappe und Schwimmbrille …",
+    [
+     "bringen die Kinder selbst mit.",
+     "kann man im Bad leihen.",
+     "sind im Preis von 120 Euro dabei."
+    ],
+    "a"
+   ],
+   [
+    "Wenn ein Kind einmal krank ist, …",
+    [
+     "verliert man das Geld.",
+     "kann es eine Stunde nachholen.",
+     "muss es den ganzen Kurs wiederholen."
+    ],
+    "b"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag Frau Huber, hier ist Frau Lang vom Hallenbad. Der Schwimmkurs für Ihren Sohn beginnt am Dienstag nicht um 16 Uhr, sondern erst um 17 Uhr, weil das Becken noch gereinigt wird. Bitte denken Sie an die Badekappe.",
+   [
+    "Der Kurs beginnt am Dienstag um 17 Uhr.",
+    "R"
+   ],
+   [
+    "Warum beginnt der Kurs später?",
+    [
+     "Die Lehrerin ist krank.",
+     "Das Becken wird gereinigt.",
+     "Es gibt zu wenige Kinder."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage im Strandbad. Liebe Badegäste, wegen eines Gewitters bitten wir Sie, sofort das Wasser zu verlassen. Bitte gehen Sie zum Restaurant oder zum Ausgang. Das Strandbad bleibt bis 16 Uhr geschlossen. Wir bitten um Ihr Verständnis.",
+   [
+    "Die Badegäste sollen im Wasser bleiben.",
+    "F"
+   ],
+   [
+    "Bis wann bleibt das Strandbad geschlossen?",
+    [
+     "Bis 14 Uhr.",
+     "Bis 15 Uhr.",
+     "Bis 16 Uhr."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Nina, hier ist Lukas. Wir fahren am Sonntag zum Attersee baden, und im Auto ist noch ein Platz frei. Wir treffen uns um 9 Uhr bei mir. Bring bitte etwas zu essen mit, ein Getränk habe ich schon. Ruf mich bitte bis Freitag an.",
+   [
+    "Lukas hat noch einen Platz im Auto frei.",
+    "R"
+   ],
+   [
+    "Was soll Nina mitbringen?",
+    [
+     "Etwas zu essen.",
+     "Etwas zu trinken.",
+     "Einen Sonnenschirm."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Der Bade-Shop Wasserfloh sagt: Der Sommer ist da! Bis Ende Juli bekommen Sie alle Badeanzüge und Badehosen um 25 Prozent billiger. Wer mehr als 50 Euro ausgibt, bekommt ein Strandtuch gratis. Wir haben von Montag bis Samstag von 9 bis 18 Uhr geöffnet.",
+   [
+    "Die Badehosen sind im August billiger.",
+    "F"
+   ],
+   [
+    "Was bekommt man bei einem Einkauf über 50 Euro?",
+    [
+     "Eine Schwimmbrille.",
+     "Eine Eintrittskarte.",
+     "Ein Strandtuch."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören den Wetterbericht im Radio. Guten Morgen, liebe Hörerinnen und Hörer! Heute wird es in ganz Österreich heiß. In Wien und im Burgenland steigt die Temperatur auf 36 Grad, in den Bergen bleibt es mit 25 Grad angenehmer. Am Abend gibt es im Westen einzelne Gewitter.",
+   [
+    "Am Abend gibt es im Westen Gewitter.",
+    "R"
+   ],
+   [
+    "Wo steigt die Temperatur auf 36 Grad?",
+    [
+     "In den Bergen.",
+     "In Wien und im Burgenland.",
+     "In Vorarlberg."
+    ],
+    "b"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie machen bei einem Schwimmkurs mit und hören die Schwimmlehrerin Frau Steiner. Sie hören den Text einmal.",
+  "g": "f",
+  "t": "Guten Abend, liebe Teilnehmer, und willkommen im Schwimmkurs! Mein Name ist Eva Steiner, ich bin Ihre Schwimmlehrerin. Wir treffen uns jeden Mittwoch um 19 Uhr beim Eingang des Hallenbads. Zuerst duschen alle, dann machen wir zehn Minuten Gymnastik am Beckenrand. Um 20 Uhr ist der Kurs zu Ende. Bitte lassen Sie Wertsachen nicht in der Umkleidekabine, sondern geben Sie sie an der Kasse ab. Wer noch nicht gut schwimmen kann, bleibt bitte im flachen Teil des Beckens. Am letzten Abend machen wir eine kleine Prüfung, und jeder bekommt ein Abzeichen. Und jetzt: ab ins Wasser!",
+  "it": [
+   [
+    "Der Kurs beginnt jeden Mittwoch …",
+    [
+     "um 18 Uhr.",
+     "um 19 Uhr.",
+     "um 20 Uhr."
+    ],
+    "b"
+   ],
+   [
+    "Zuerst müssen alle …",
+    [
+     "duschen.",
+     "schwimmen.",
+     "etwas essen."
+    ],
+    "a"
+   ],
+   [
+    "Wertsachen soll man …",
+    [
+     "in der Umkleidekabine lassen.",
+     "mit ins Wasser nehmen.",
+     "an der Kasse abgeben."
+    ],
+    "c"
+   ],
+   [
+    "Wer noch nicht gut schwimmen kann, bleibt …",
+    [
+     "im tiefen Teil des Beckens.",
+     "im flachen Teil des Beckens.",
+     "im Restaurant."
+    ],
+    "b"
+   ],
+   [
+    "Am letzten Abend gibt es …",
+    [
+     "ein Fest.",
+     "einen Ausflug.",
+     "eine kleine Prüfung."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Lena und Ali. Sie hören das Gespräch einmal.",
+  "t": [
+   "Lena: Hallo Ali! Hast du am Samstag schon etwas vor? Ich möchte zum Badesee fahren, es soll sehr heiß werden.",
+   "Ali: Hallo Lena! Gute Idee. Ich war dieses Jahr noch nie schwimmen, aber ich habe große Lust darauf.",
+   "Lena: Super! Wir fahren zum Mondsee. Wir nehmen die Fahrräder, der See ist nur zehn Kilometer entfernt.",
+   "Ali: Zehn Kilometer? Das schaffe ich. Um wie viel Uhr treffen wir uns?",
+   "Lena: Um neun Uhr bei mir. Dann sind wir vor der Mittagshitze dort.",
+   "Ali: Gut. Muss ich Eintritt zahlen?",
+   "Lena: Nein, der Zugang zum See ist gratis. Nur wenn du mit dem Auto kommst, kostet der Parkplatz fünf Euro.",
+   "Ali: Dann nehme ich das Fahrrad. Brauche ich ein Handtuch?",
+   "Lena: Ja, und bring bitte auch Sonnencreme mit. Ich bringe einen Sonnenschirm und etwas zu trinken mit.",
+   "Ali: Danke, das ist nett. Dann bis Samstag um neun!",
+   "Lena: Bis Samstag!"
+  ],
+  "it": [
+   [
+    "Lena möchte am Samstag zum Badesee fahren.",
+    "R"
+   ],
+   [
+    "Ali war dieses Jahr schon oft schwimmen.",
+    "F"
+   ],
+   [
+    "Die beiden fahren mit dem Auto zum Mondsee.",
+    "F"
+   ],
+   [
+    "Der Zugang zum See kostet nichts.",
+    "R"
+   ],
+   [
+    "Die beiden treffen sich um zehn Uhr.",
+    "F"
+   ],
+   [
+    "Ali soll Sonnencreme mitbringen.",
+    "R"
+   ],
+   [
+    "Lena bringt das Handtuch für Ali mit.",
+    "F"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Sommer am Wasser“ spricht mit Frau Weber, die in Linz als Schwimmlehrerin arbeitet, und Herrn Yildiz, der zwei Kinder hat, über das Thema „Schwimmen lernen: Wichtig für alle?“.",
+  "who": [
+   "Moderator",
+   "Frau Weber",
+   "Herr Yildiz"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Sommer am Wasser“. Heute fragen wir: Sollen alle Kinder schwimmen lernen? Bei mir sind Frau Weber, die in Linz als Schwimmlehrerin arbeitet, und Herr Yildiz, der zwei Kinder hat. Herr Yildiz, können Ihre Kinder schon schwimmen?",
+   "Herr Yildiz: Mein Sohn ja, er ist acht. Meine Tochter ist erst fünf und hat noch Angst vor dem Wasser. Deshalb haben wir sie jetzt zu einem Kurs angemeldet.",
+   "Moderator: Das ist gut. Ich selbst bin leider Nichtschwimmer, ich habe es als Kind nie gelernt. Frau Weber, wie lange unterrichten Sie schon?",
+   "Frau Weber: Seit zwölf Jahren. Ich war früher selbst Leistungsschwimmerin, und jetzt macht es mir Freude, Kindern etwas beizubringen.",
+   "Moderator: Ab welchem Alter ist ein Kurs sinnvoll?",
+   "Frau Weber: Ab fünf Jahren, früher nicht. Wichtig ist, dass das Kind Spaß hat. Und ganz wichtig: Kinder sollen nie allein ins Wasser gehen.",
+   "Herr Yildiz: Das stimmt. Letzten Sommer war mein Sohn kurz allein am Beckenrand, und ich hatte große Angst. Seitdem bin ich beim Schwimmen immer dabei.",
+   "Moderator: Was kostet ein Schwimmkurs eigentlich?",
+   "Frau Weber: In Linz kostet ein Kurs etwa 120 Euro, aber viele Gemeinden helfen mit Geld, wenn die Familie wenig verdient. Fragen Sie am besten im Rathaus.",
+   "Herr Yildiz: Das wusste ich nicht, danke für den Tipp! Ich gehe gleich nächste Woche hin.",
+   "Moderator: Ich glaube, ich melde mich auch zu einem Kurs an. Danke Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Seine Tochter hat Angst vor dem Wasser.",
+    "c"
+   ],
+   [
+    "Er hat als Kind nicht schwimmen gelernt.",
+    "a"
+   ],
+   [
+    "Sie arbeitet seit zwölf Jahren als Schwimmlehrerin.",
+    "b"
+   ],
+   [
+    "Sie sagt, dass Kinder nie allein ins Wasser gehen sollen.",
+    "b"
+   ],
+   [
+    "Er ist beim Schwimmen seiner Kinder immer dabei.",
+    "c"
+   ],
+   [
+    "Er fragt nach den Kosten für einen Kurs.",
+    "a"
+   ],
+   [
+    "Er will nächste Woche im Rathaus nachfragen.",
+    "c"
+   ],
+   [
+    "Er möchte selbst einen Schwimmkurs machen.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland möchte wissen, wie der Sommer bei Ihnen ist, und kommt im Juli zu Besuch.",
+  "points": [
+   "Beschreiben Sie: Wie ist der Sommer bei Ihnen?",
+   "Begründen Sie: Was mögen Sie am Sommer?",
+   "Machen Sie einen Vorschlag: Was können Sie im Juli gemeinsam unternehmen?"
+  ],
+  "model": "Liebe Sara,\nvielen Dank für deine Nachricht! Du fragst, wie der Sommer bei uns ist. In Österreich ist es im Juli oft heiß, und viele Menschen gehen an die Seen. Ich mag den Sommer, weil man lange draußen sein und im See schwimmen kann. Hast du Lust, im Juli mit mir einen Tag am Attersee zu verbringen? Wir können schwimmen, ein Eis essen und am Abend grillen. Schreib mir bald, wann du kommst.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Radio eine Diskussion zum Thema „Schwimmen lernen: Wichtig für alle?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Klaus",
+   "when": "12.07. · 18:20 Uhr",
+   "text": "Ich finde, dass Schwimmkurse für Kinder viel zu teuer sind. Ein Kurs kostet über 100 Euro, und das kann sich nicht jede Familie leisten. Die Kinder sollen es lieber von den Eltern lernen."
+  },
+  "model": "Hallo Klaus,\nich bin nicht ganz deiner Meinung. Ein Schwimmkurs ist zwar nicht billig, aber meiner Meinung nach ist Schwimmen lernen sehr wichtig, weil es im Notfall Leben retten kann. Zum Beispiel helfen viele Gemeinden mit Geld, wenn die Familie wenig verdient. Außerdem lernen Kinder mit einer Lehrerin meistens schneller. Deshalb finde ich, dass jedes Kind einen Kurs machen sollte.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben sich bei Frau Lang vom Hallenbad für einen Schwimmkurs am Dienstag angemeldet. Sie haben aber einen wichtigen Termin und können nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Schlagen Sie einen neuen Termin vor."
+  ],
+  "model": "Sehr geehrte Frau Lang,\nleider kann ich am Dienstag nicht zum Schwimmkurs kommen, weil ich einen wichtigen Termin bei der Arbeit habe. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel am Donnerstag?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Wir sind mit dem Fahrrad gefahren, denn der See ist nur sechs Kilometer von unserer Wohnung entfernt.",
+  "2": "Der Eintritt war gratis, aber das Parken kostet vier Euro.",
+  "3": "Mia schwimmt nicht so gern, sie hat am Ufer ein Buch gelesen.",
+  "4": "Am Kiosk haben wir später ein Eis gekauft.",
+  "5": "Am Nachmittag ist ein Gewitter gekommen, und alle mussten das Wasser verlassen.",
+  "6": "Nächstes Wochenende möchte ich wieder an den See.",
+  "7": "Das Bad ist von Dienstag bis Sonntag geöffnet, am Montag ist Ruhetag.",
+  "8": "Eine Eintrittskarte für Erwachsene kostet sechs Euro, Kinder bis 14 Jahre zahlen drei Euro.",
+  "9": "Vor dem Schwimmen muss man duschen.",
+  "10": "Bei Regen bleibt sie geschlossen.",
+  "11": "Wer jeden Tag kommen möchte, kann eine Saisonkarte für 120 Franken kaufen.",
+  "12": "Am Freitag ist das Bad im Juli und August bis 22 Uhr geöffnet, und um 19 Uhr gibt es ein Konzert am Wasser.",
+  "27": "Termin: Der Kurs findet vom 2. März bis 11. Mai statt, jeden Dienstag von 16 bis 17 Uhr.",
+  "28": "Alter: Kinder ab fünf Jahren können teilnehmen.",
+  "29": "Badekappe und Schwimmbrille bringen die Kinder selbst mit.",
+  "30": "Wenn ein Kind krank ist, kann es eine Stunde nachholen."
+ }
+}
