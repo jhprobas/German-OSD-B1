@@ -130,3 +130,15 @@ Canvas row 25, same content and sample data in all three:
 - **C Bilderbuch** (`Heute-C-HF`): JH's book drawings, navy #17395C + pastels, Nunito. Needs pictures for more words.
 
 Next after the pick: design system (colour, type, components, dark mode), then Figma screens, then the app.
+
+## Final UI, direction B "one line to the exam" (2 Jan 2027, designed, not built)
+
+JH asked for a rethink with user-friendliness first. Canvas row 26, files `UI-1-Heute` … `UI-6-Warum` (generator kept outside the repo). Replaces the A/B/C pick unless JH says otherwise.
+- **Rules:** yellow #FFD84A = "look here" only (current stop, marked text). Navy #14235C for text and actions. One colour + letter per module: L #2459C4, H #0B7A5E, Sch #B8430B, Sp #9B2387. Barlow / Barlow Semi Condensed. One main button per screen. English under German.
+- **Heute:** time choice 5/15/30 min changes the stops (uses the minutes setting, unused so far); the day is a line that ends at the exam.
+- **Lernpfad:** net of four lines (Stufen: Tricks, Teile, Mit Uhr, Probe) meeting at B1.
+- **Lesen:** question docked under the text, which scrolls behind it; numbers are tappable stops.
+- **Worthilfe:** bottom sheet with word building, example, "Merken" (adds to flashcards).
+- **Ergebnis / Warum:** what the score means, strength by question type, then text and answer side by side.
+- **New content needed:** word parts for compounds, a "why" per question, question type (topic/detail). Evidence text exists for most Lesen items.
+- **Plan:** live app stays as is until JH's exam (15–25 Jan); then user test, design system in code, rollout by section, Figma last. Open: desktop, dark mode, Hören, Schreiben, Sprechen screens.

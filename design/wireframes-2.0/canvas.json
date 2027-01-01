@@ -597,6 +597,48 @@
    "w": 390,
    "h": 844,
    "title": "C Bilderbuch"
+  },
+  "UI-1-Heute.dc.html": {
+   "x": 0,
+   "y": 33760,
+   "w": 390,
+   "h": 844,
+   "title": "1 Heute"
+  },
+  "UI-2-Lernpfad.dc.html": {
+   "x": 430,
+   "y": 33760,
+   "w": 390,
+   "h": 844,
+   "title": "2 Lernpfad"
+  },
+  "UI-3-Lesen.dc.html": {
+   "x": 860,
+   "y": 33760,
+   "w": 390,
+   "h": 844,
+   "title": "3 Lesen"
+  },
+  "UI-4-Worthilfe.dc.html": {
+   "x": 1290,
+   "y": 33760,
+   "w": 390,
+   "h": 844,
+   "title": "4 Worthilfe"
+  },
+  "UI-5-Ergebnis.dc.html": {
+   "x": 1720,
+   "y": 33760,
+   "w": 390,
+   "h": 844,
+   "title": "5 Ergebnis"
+  },
+  "UI-6-Warum.dc.html": {
+   "x": 2150,
+   "y": 33760,
+   "w": 390,
+   "h": 844,
+   "title": "6 Fehler verstehen"
   }
  },
  "order": [
@@ -683,7 +725,13 @@
   "WortBild-MF.dc.html",
   "Heute-A-HF.dc.html",
   "Heute-B-HF.dc.html",
-  "Heute-C-HF.dc.html"
+  "Heute-C-HF.dc.html",
+  "UI-1-Heute.dc.html",
+  "UI-2-Lernpfad.dc.html",
+  "UI-3-Lesen.dc.html",
+  "UI-4-Worthilfe.dc.html",
+  "UI-5-Ergebnis.dc.html",
+  "UI-6-Warum.dc.html"
  ],
  "notes": {
   "row0": {
@@ -1049,6 +1097,20 @@
    "text": "Same content in all three (sample data).\n\nA Prüfungsbogen: exam sheet. White, black, highlighter. Closest to today's app, easiest to build.\n\nB Fahrplan: your day as a train line to the exam. Strongest sense of progress.\n\nC Bilderbuch: your own book drawings. Warmest; needs pictures for more words.\n\nPick one letter.",
    "kind": "note",
    "maxW": 520
+  },
+  "row26": {
+   "x": 0,
+   "y": 33460,
+   "text": "Final UI, direction B: the learner's journey",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "ux26": {
+   "x": 2600,
+   "y": 33760,
+   "text": "What each screen solves\n\n1 Heute: \"What do I do now?\" One line from now to the exam, one yellow stop, one button. The time choice fits busy days.\n\n2 Lernpfad: \"Where am I?\" Four modules as four lines that meet at the exam.\n\n3 Lesen: \"I lose the text.\" Question stays docked under the text.\n\n4 Worthilfe: \"I don't know this word.\" Meaning, how the word is built, save for later.\n\n5 Ergebnis: \"Was that good?\" What it means and the next step.\n\n6 Warum: \"Why was I wrong?\" Text and answer side by side.\n\nYellow always means: look here. Sample data.",
+   "kind": "note",
+   "maxW": 560
   }
  },
  "designSystems": []
