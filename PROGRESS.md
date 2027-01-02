@@ -155,3 +155,4 @@
 - 2 Jan 2027: 3 Heute visual directions on canvas row 25; waiting for JH's pick.
 - 2 Jan 2027: final UI direction B, six phone screens on canvas row 26 (not built).
 - 2027-01-02: quality check, fixed 0
+- 2027-01-02: new practice set 39 „Kino und Theater“

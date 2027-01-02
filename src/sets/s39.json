@@ -1,0 +1,596 @@
+{
+ "name": "Kino und Theater",
+ "L1": {
+  "head": "Jonas' Blog · Ein Abend im Theater",
+  "sub": "Sonntag, 10. November",
+  "body": [
+   "Gestern war ich zum ersten Mal im Wiener Volkstheater. Meine Freundin Ayla hatte zwei Karten gewonnen, und sie hat mich eingeladen. Die Vorstellung hat um 19.30 Uhr begonnen, deshalb haben wir uns schon um 18.45 Uhr vor dem Eingang getroffen.",
+   "Das Stück war eine Komödie über eine Familie, die in den Urlaub fahren will. Ich habe viel gelacht, aber Ayla fand es nur ein bisschen lustig. In der Pause haben wir an der Bar zwei Gläser Saft getrunken. Die Karten waren gratis, aber die Getränke waren ziemlich teuer.",
+   "Nach der Vorstellung sind wir mit der U-Bahn nach Hause gefahren, weil es draußen stark geregnet hat. Mir hat der Abend sehr gut gefallen. Im Dezember möchte ich mit meinem Bruder wieder ins Theater gehen. Euer Jonas"
+  ],
+  "ex": [
+   "Jonas schreibt über einen Abend im Theater.",
+   "R"
+  ],
+  "it": [
+   [
+    "Ayla hat Jonas ins Theater eingeladen.",
+    "R"
+   ],
+   [
+    "Die Vorstellung hat um 18.45 Uhr begonnen.",
+    "F"
+   ],
+   [
+    "Ayla hat das Stück sehr lustig gefunden.",
+    "F"
+   ],
+   [
+    "Jonas und Ayla haben in der Pause etwas getrunken.",
+    "R"
+   ],
+   [
+    "Nach dem Theater sind die beiden zu Fuß nach Hause gegangen.",
+    "F"
+   ],
+   [
+    "Jonas möchte im Dezember wieder ins Theater gehen.",
+    "R"
+   ]
+  ]
+ },
+ "L2": {
+  "texts": [
+   {
+    "head": "Österreichische Filme im Stadtkino Graz",
+    "sub": "aus einer österreichischen Zeitung",
+    "body": [
+     "Ab Donnerstag zeigt das Stadtkino Graz einen Monat lang österreichische Filme. Die Vorstellungen beginnen täglich um 17 Uhr und um 20 Uhr. Am Mittwoch ist Kinotag, dann kostet die Karte nur sieben Euro statt zehn Euro.",
+     "Karten gibt es an der Kasse und im Internet. Im Internet kostet jede Karte 50 Cent mehr.",
+     "Popcorn und Getränke gibt es an der Bar im Foyer. Essen von zu Hause darf man nicht mitbringen."
+    ]
+   },
+   {
+    "head": "Neue Saison im Theater Basel",
+    "sub": "aus einer Schweizer Zeitung",
+    "body": [
+     "Das Theater Basel startet am 1. September in die neue Saison. Auf dem Programm stehen zehn Stücke, darunter zwei für Kinder. Die Vorstellungen beginnen um 19.30 Uhr, am Sonntag schon um 17 Uhr.",
+     "Eine Karte kostet zwischen 30 und 80 Franken. Wer unter 26 Jahre alt ist, bekommt eine Stunde vor der Vorstellung eine Karte für zehn Franken.",
+     "Wer ein Abonnement für die ganze Saison kauft, spart 20 Prozent. Die Garderobe kostet zwei Franken."
+    ]
+   }
+  ],
+  "ex": [
+   "Ein Schauspieler …",
+   [
+    "verkauft Popcorn.",
+    "spielt in einem Stück oder Film.",
+    "schreibt die Eintrittskarten."
+   ],
+   "b"
+  ],
+  "it": [
+   [
+    "Die Vorstellungen im Stadtkino Graz beginnen …",
+    [
+     "nur um 20 Uhr.",
+     "um 17 Uhr und um 20 Uhr.",
+     "jeden Tag um 19 Uhr."
+    ],
+    "b",
+    0
+   ],
+   [
+    "Am Mittwoch …",
+    [
+     "ist das Kino geschlossen.",
+     "kostet die Karte zehn Euro.",
+     "ist die Karte billiger als an anderen Tagen."
+    ],
+    "c",
+    0
+   ],
+   [
+    "Wer die Karte im Internet kauft, …",
+    [
+     "zahlt 50 Cent mehr.",
+     "zahlt weniger.",
+     "bekommt Popcorn gratis."
+    ],
+    "a",
+    0
+   ],
+   [
+    "Die Vorstellungen am Sonntag beginnen …",
+    [
+     "um 19.30 Uhr.",
+     "um 20 Uhr.",
+     "schon um 17 Uhr."
+    ],
+    "c",
+    1
+   ],
+   [
+    "Junge Leute unter 26 Jahren …",
+    [
+     "zahlen immer den normalen Preis.",
+     "können kurz vor der Vorstellung eine billige Karte kaufen.",
+     "dürfen nicht ins Theater."
+    ],
+    "b",
+    1
+   ],
+   [
+    "Mit einem Abonnement …",
+    [
+     "zahlt man 20 Prozent weniger.",
+     "darf man nur Kinderstücke sehen.",
+     "ist die Garderobe gratis."
+    ],
+    "a",
+    1
+   ]
+  ]
+ },
+ "L3": {
+  "intro": "Einige Bekannte von Ihnen suchen etwas rund um Kino und Theater. Welche Anzeige passt zu welcher Situation? Jede Anzeige nur einmal. Für eine Situation gibt es keine Anzeige: dann 0.",
+  "ex": [
+   "Herr Bauer möchte einen Theaterkurs machen, aber er hat noch nie auf einer Bühne gestanden.",
+   "a"
+  ],
+  "ads": [
+   [
+    "a",
+    "Schauspielkurs für Anfänger",
+    "Spielen Sie selbst Theater! Kurs für Erwachsene, jeden Montag von 18 bis 20 Uhr. Keine Erfahrung nötig."
+   ],
+   [
+    "b",
+    "Kinderkino Sonnenschein",
+    "Jeden Sonntag um 14 Uhr ein Film für Kinder ab vier Jahren. Eintritt: drei Euro."
+   ],
+   [
+    "c",
+    "Open-Air-Kino an der Donau",
+    "Filme unter freiem Himmel, von Juni bis August, jeden Freitag um 21 Uhr. Bei Regen fällt der Film aus."
+   ],
+   [
+    "d",
+    "Kartenbüro Wien Ticket",
+    "Karten für Theater, Konzerte und Shows. Bestellung per Telefon oder im Internet, wir schicken die Karten nach Hause."
+   ],
+   [
+    "e",
+    "Theaterführung Salzburg",
+    "Sehen Sie Bühne, Kostüme und Maske von hinten. Führung jeden ersten Samstag im Monat um 11 Uhr."
+   ],
+   [
+    "f",
+    "Programmkino Bern",
+    "Filme in Originalsprache mit deutschen Untertiteln. Jeden Dienstag ein anderes Land."
+   ],
+   [
+    "g",
+    "Kabarett im Keller",
+    "Komische Abende mit jungen Künstlern. Donnerstag bis Samstag, 20 Uhr. Getränke und Snacks an der Bar."
+   ],
+   [
+    "h",
+    "Nachmittagstheater für Senioren",
+    "Vorstellungen um 15 Uhr mit Kaffee und Kuchen. Rabatt für Gruppen ab zehn Personen."
+   ],
+   [
+    "i",
+    "Kostümverleih Maskerade",
+    "Kostüme für Fasching und Partys zum Leihen. Täglich von 10 bis 18 Uhr."
+   ],
+   [
+    "j",
+    "Musical-Bus Tirol",
+    "Busfahrt zum Musical in München: Abfahrt Innsbruck um 15 Uhr, Rückfahrt nach der Vorstellung. Ticket inklusive, 89 Euro."
+   ]
+  ],
+  "it": [
+   [
+    "Familie Mayer möchte am Sonntag mit den Kindern (vier und sechs Jahre) einen Film sehen.",
+    "b"
+   ],
+   [
+    "Herr Steiner möchte wissen, wie es in einem Theater hinter der Bühne aussieht.",
+    "e"
+   ],
+   [
+    "Die Studentin Nora möchte im Sommer am Abend Filme im Freien sehen.",
+    "c"
+   ],
+   [
+    "Frau Bergmann ist 72 und geht gern am Nachmittag ins Theater. Sie möchte mit ihrer Gruppe von zwölf Personen kommen.",
+    "h"
+   ],
+   [
+    "Herr Wagner sucht eine neue Waschmaschine.",
+    "0"
+   ],
+   [
+    "Kemal geht am Samstag auf eine Faschingsparty und braucht ein lustiges Kostüm.",
+    "i"
+   ],
+   [
+    "Familie Brandl möchte am Abend ein Musical in München sehen, hat aber kein Auto.",
+    "j"
+   ]
+  ]
+ },
+ "L4": {
+  "intro": "In einer Zeitung lesen Sie Kommentare zu einem Artikel über das Thema „Kino oder Theater?“. Geht die Person gern ins Kino oder ins Theater?",
+  "ex": [
+   "Karin, 52, Linz",
+   "Ich gehe einmal im Monat mit meinem Mann ins Theater. Danach essen wir immer noch etwas, das ist unser schöner Abend.",
+   "J"
+  ],
+  "it": [
+   [
+    "Lukas, 24, Wien",
+    "Ich gehe jede Woche ins Kino, am liebsten mit meinen Freunden. Eine Karte kostet nicht viel, und danach reden wir stundenlang über den Film.",
+    "J"
+   ],
+   [
+    "Herta, 69, Steyr",
+    "Das Kino ist mir zu laut und zu groß. Ich sehe lieber zu Hause fern, da kann ich eine Tasse Tee trinken. Ins Theater gehe ich auch nicht, das ist mir zu teuer.",
+    "N"
+   ],
+   [
+    "Marco, 35, Zürich",
+    "Ich habe zwei kleine Kinder und kaum Zeit. Aber einmal im Monat passt eine Babysitterin auf sie auf, und dann gehen meine Frau und ich ins Kino. Das ist für uns sehr wichtig.",
+    "J"
+   ],
+   [
+    "Sibel, 29, Graz",
+    "Im Kino muss man zwei Stunden still sitzen, und viele Leute spielen mit dem Handy. Das nervt mich. Ich schaue Filme lieber allein auf dem Sofa.",
+    "N"
+   ],
+   [
+    "Dieter, 58, Salzburg",
+    "Früher bin ich nie ins Theater gegangen. Seit mein Sohn Schauspieler ist, besuche ich jede seiner Vorstellungen. Jetzt liebe ich es!",
+    "J"
+   ],
+   [
+    "Anja, 41, Bern",
+    "Meine Kollegen gehen oft ins Kino, aber ich habe keine Lust. Die Filme sind mir zu lang, und ich schlafe nach zehn Minuten ein. Abends lese ich lieber ein Buch.",
+    "N"
+   ],
+   [
+    "Mehmet, 33, Innsbruck",
+    "Für mich ist ein Film auf der großen Leinwand etwas ganz anderes als zu Hause. Zweimal im Monat gehe ich mit meiner Freundin ins Kino, und im Sommer besuchen wir auch das Freilichtkino.",
+    "J"
+   ]
+  ]
+ },
+ "L5": {
+  "intro": "Sie möchten mit einer Freundin eine Theaterfahrt machen und lesen die Informationen. Lesen Sie die Aufgaben 27 bis 30 und den Text dazu.",
+  "head": "Theaterfahrt nach Wien",
+  "sub": "Informationen für Teilnehmer",
+  "body": [
+   "Termin: Die Fahrt ist am Samstag, 15. März. Der Bus fährt um 12 Uhr in Villach ab und kommt gegen 1 Uhr nachts zurück.",
+   "Programm: Um 19 Uhr sehen wir im Theater in der Josefstadt eine Komödie. Vorher haben Sie zweieinhalb Stunden Zeit für einen Spaziergang oder einen Kaffee in der Stadt.",
+   "Preis: Die Fahrt kostet 85 Euro. Im Preis sind die Busfahrt und die Theaterkarte dabei. Essen und Getränke bezahlt jeder selbst.",
+   "Anmeldung: Bitte melden Sie sich bis zum 1. März im Büro oder im Internet an. Wenn man bis eine Woche vor der Fahrt absagt, bekommt man das Geld zurück."
+  ],
+  "it": [
+   [
+    "Der Bus fährt in Villach …",
+    [
+     "um 10 Uhr ab.",
+     "um 12 Uhr ab.",
+     "um 19 Uhr ab."
+    ],
+    "b"
+   ],
+   [
+    "Vor der Vorstellung haben die Teilnehmer …",
+    [
+     "Zeit für einen Spaziergang oder einen Kaffee.",
+     "eine Führung durch das Theater.",
+     "keine freie Zeit."
+    ],
+    "a"
+   ],
+   [
+    "Im Preis von 85 Euro …",
+    [
+     "sind auch das Abendessen und die Getränke dabei.",
+     "ist nur die Theaterkarte dabei.",
+     "sind die Busfahrt und die Theaterkarte dabei."
+    ],
+    "c"
+   ],
+   [
+    "Wer die Fahrt absagt, …",
+    [
+     "bekommt nie Geld zurück.",
+     "bekommt bis eine Woche vorher das Geld zurück.",
+     "muss bis zum 1. März warten."
+    ],
+    "b"
+   ]
+  ]
+ },
+ "H1": [
+  [
+   "Sie hören eine Nachricht auf dem Anrufbeantworter. Guten Tag Herr Novak, hier ist das Kino Central. Sie haben für Freitag zwei Karten bestellt. Leider fällt die Vorstellung um 20 Uhr aus, weil die Technik kaputt ist. Sie können stattdessen um 22 Uhr kommen oder Ihr Geld zurückbekommen. Bitte rufen Sie uns bis morgen zurück.",
+   [
+    "Herr Novak soll um 20 Uhr ins Kino kommen.",
+    "F"
+   ],
+   [
+    "Warum fällt die Vorstellung um 20 Uhr aus?",
+    [
+     "Die Technik ist kaputt.",
+     "Es gibt zu wenige Gäste.",
+     "Der Schauspieler ist krank."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Durchsage im Theater. Meine Damen und Herren, die Vorstellung beginnt in fünf Minuten. Bitte nehmen Sie Ihre Plätze ein und schalten Sie Ihr Handy aus. Fotografieren und Filmen sind nicht erlaubt. Nach dem ersten Akt gibt es eine Pause von zwanzig Minuten. Wir wünschen Ihnen einen schönen Abend.",
+   [
+    "Die Vorstellung beginnt in fünf Minuten.",
+    "R"
+   ],
+   [
+    "Wie lange dauert die Pause?",
+    [
+     "Zehn Minuten.",
+     "Fünfzehn Minuten.",
+     "Zwanzig Minuten."
+    ],
+    "c"
+   ]
+  ],
+  [
+   "Sie hören eine Nachricht auf der Mailbox. Hallo Sofie, hier ist Tim. Ich habe für Samstag zwei Karten fürs Kabarett, aber meine Freundin ist krank. Hast du Lust mitzukommen? Die Vorstellung beginnt um 20 Uhr, wir treffen uns um halb acht vor dem Eingang. Die Karte musst du nicht bezahlen, du bist eingeladen. Schreib mir bitte eine SMS.",
+   [
+    "Tim lädt Sofie zum Kabarett ein.",
+    "R"
+   ],
+   [
+    "Wo treffen sich die beiden?",
+    [
+     "Vor dem Eingang.",
+     "In einem Café.",
+     "Bei Sofie zu Hause."
+    ],
+    "a"
+   ]
+  ],
+  [
+   "Sie hören eine Radiowerbung. Das Theater am Fluss lädt Sie ein: Ab nächster Woche spielen wir die Komödie „Urlaub im Regen“. Schüler und Studenten zahlen nur zwölf Euro, alle anderen 25 Euro. Kinder unter sechs Jahren dürfen leider nicht ins Theater. Kartenverkauf täglich von 10 bis 18 Uhr, auch im Internet.",
+   [
+    "Kinder unter sechs Jahren dürfen ins Theater.",
+    "F"
+   ],
+   [
+    "Wie viel zahlen Studenten?",
+    [
+     "25 Euro.",
+     "Zwölf Euro.",
+     "Sechs Euro."
+    ],
+    "b"
+   ]
+  ],
+  [
+   "Sie hören die Veranstaltungstipps im Radio. Und jetzt unsere Tipps fürs Wochenende! Am Samstag zeigt das Open-Air-Kino in Salzburg um 21 Uhr eine Komödie. Bei Regen findet der Film im Kulturhaus statt. Am Sonntag gibt es im Stadttheater ein Kindertheater, Beginn ist um 15 Uhr. Der Eintritt für Kinder ist frei.",
+   [
+    "Bei Regen findet der Film im Kulturhaus statt.",
+    "R"
+   ],
+   [
+    "Wann beginnt das Kindertheater am Sonntag?",
+    [
+     "Um 13 Uhr.",
+     "Um 14 Uhr.",
+     "Um 15 Uhr."
+    ],
+    "c"
+   ]
+  ]
+ ],
+ "H2": {
+  "intro": "Sie machen bei einer Führung im Theater mit und hören den Führer Herrn Berger. Sie hören den Text einmal.",
+  "g": "m",
+  "t": "Guten Tag, meine Damen und Herren, und herzlich willkommen im Stadttheater! Mein Name ist Peter Berger, ich führe Sie heute durch das Haus. Die Führung dauert ungefähr eine Stunde. Zuerst sehen wir den großen Saal, er hat 600 Plätze. Danach gehen wir hinter die Bühne und besuchen die Werkstatt, wo die Kostüme genäht werden. Fotografieren ist erlaubt, aber bitte ohne Blitz. Am Ende können Sie im Café einen Kaffee trinken, der ist im Preis der Führung dabei. Und jetzt folgen Sie mir bitte!",
+  "it": [
+   [
+    "Die Führung dauert …",
+    [
+     "eine halbe Stunde.",
+     "ungefähr eine Stunde.",
+     "zwei Stunden."
+    ],
+    "b"
+   ],
+   [
+    "Der große Saal hat …",
+    [
+     "600 Plätze.",
+     "300 Plätze.",
+     "100 Plätze."
+    ],
+    "a"
+   ],
+   [
+    "In der Werkstatt …",
+    [
+     "werden Bühnen gebaut.",
+     "wird das Licht gemacht.",
+     "werden Kostüme genäht."
+    ],
+    "c"
+   ],
+   [
+    "Fotografieren ist …",
+    [
+     "verboten.",
+     "ohne Blitz erlaubt.",
+     "nur in der Werkstatt erlaubt."
+    ],
+    "b"
+   ],
+   [
+    "Am Ende der Führung …",
+    [
+     "gibt es ein Konzert.",
+     "bekommt man ein Geschenk.",
+     "kann man im Café einen Kaffee trinken."
+    ],
+    "c"
+   ]
+  ]
+ },
+ "H3": {
+  "intro": "Sie hören ein Gespräch zwischen zwei Freunden, Sophie und Emre. Sie hören das Gespräch einmal.",
+  "t": [
+   "Sophie: Hallo Emre! Hast du am Freitagabend schon etwas vor? Ich habe zwei Karten für das Kino, aber meine Schwester kann leider nicht mitkommen.",
+   "Emre: Hallo Sophie! Ich habe noch nichts vor. Welcher Film läuft denn?",
+   "Sophie: Es ist eine italienische Komödie mit deutschen Untertiteln. Sie beginnt um 20.15 Uhr im Kino am Markt.",
+   "Emre: Klingt gut. Wie viel kostet die Karte? Ich zahle dir das Geld.",
+   "Sophie: Das musst du nicht, ich habe die Karten zum Geburtstag bekommen. Aber wir können vorher zusammen etwas essen.",
+   "Emre: Gern! Ich kenne ein kleines Restaurant neben dem Kino. Soll ich einen Tisch für 18.30 Uhr reservieren?",
+   "Sophie: Ja, bitte, das ist perfekt. Dann haben wir genug Zeit.",
+   "Emre: Und wie fahren wir hin? Mit dem Auto?",
+   "Sophie: Nein, in der Stadt ist Parken schwierig. Wir nehmen die Straßenbahn, die Haltestelle ist direkt vor dem Kino.",
+   "Emre: Gut, dann treffen wir uns um 18 Uhr bei der Haltestelle. Bis Freitag!",
+   "Sophie: Bis Freitag!"
+  ],
+  "it": [
+   [
+    "Sophie hat zwei Karten für das Kino.",
+    "R"
+   ],
+   [
+    "Sophies Schwester geht mit ins Kino.",
+    "F"
+   ],
+   [
+    "Der Film beginnt um 20.15 Uhr.",
+    "R"
+   ],
+   [
+    "Emre muss die Karte bezahlen.",
+    "F"
+   ],
+   [
+    "Die beiden reservieren einen Tisch für 19.30 Uhr.",
+    "F"
+   ],
+   [
+    "Die beiden fahren mit dem Auto zum Kino.",
+    "F"
+   ],
+   [
+    "Sie treffen sich um 18 Uhr bei der Haltestelle.",
+    "R"
+   ]
+  ]
+ },
+ "H4": {
+  "intro": "Der Moderator der Radiosendung „Bühne und Leinwand“ spricht mit Frau Maier, die in Graz als Schauspielerin arbeitet, und Herrn Keller, der in Bern ein kleines Kino hat, über das Thema „Kino oder Theater: Was gefällt den Menschen mehr?“.",
+  "who": [
+   "Moderator",
+   "Frau Maier",
+   "Herr Keller"
+  ],
+  "t": [
+   "Moderator: Willkommen bei „Bühne und Leinwand“. Heute fragen wir: Kino oder Theater, was gefällt den Menschen mehr? Bei mir sind Frau Maier, die seit 15 Jahren als Schauspielerin in Graz arbeitet, und Herr Keller, der in Bern ein kleines Kino hat. Frau Maier, spielen Sie heute Abend?",
+   "Frau Maier: Ja, heute Abend um 19.30 Uhr. Ich bin schon ein bisschen nervös. Das bin ich vor jeder Vorstellung, auch nach so vielen Jahren.",
+   "Moderator: Herr Keller, Sie haben ein kleines Kino. Wie läuft das Geschäft?",
+   "Herr Keller: Nicht schlecht, aber es ist nicht leicht. Viele Leute sehen Filme lieber zu Hause. Deshalb zeigen wir nicht nur Filme, sondern machen auch Kinderprogramme und Gespräche mit Regisseuren.",
+   "Moderator: Ich gehe selbst selten ins Kino, ehrlich gesagt, ich habe nie Zeit. Frau Maier, was ist das Besondere am Theater?",
+   "Frau Maier: Im Theater ist alles live. Jeder Abend ist anders, und das Publikum spürt das. Im Kino läuft immer derselbe Film.",
+   "Herr Keller: Das stimmt, aber im Kino kann man Filme aus der ganzen Welt sehen, und die Karte ist viel billiger als im Theater. Bei uns kostet sie nur neun Franken.",
+   "Moderator: Frau Maier, wie teuer ist eine Karte im Schauspielhaus?",
+   "Frau Maier: Zwischen 15 und 40 Euro. Aber für Jugendliche unter 19 Jahren haben wir ein Angebot: Sie zahlen nur sieben Euro.",
+   "Moderator: Vielen Dank! Ich glaube, ich gehe nächste Woche auch wieder ins Kino. Danke Ihnen beiden!"
+  ],
+  "it": [
+   [
+    "Sie ist vor jeder Vorstellung nervös.",
+    "b"
+   ],
+   [
+    "Er hat ein Kino in Bern.",
+    "c"
+   ],
+   [
+    "Er hat selten Zeit für das Kino.",
+    "a"
+   ],
+   [
+    "Sie sagt, dass im Theater jeder Abend anders ist.",
+    "b"
+   ],
+   [
+    "Er sagt, dass Kinokarten billiger sind als Theaterkarten.",
+    "c"
+   ],
+   [
+    "Er fragt nach dem Preis einer Theaterkarte.",
+    "a"
+   ],
+   [
+    "Sie sagt, dass junge Leute weniger zahlen.",
+    "b"
+   ],
+   [
+    "Er will nächste Woche ins Kino gehen.",
+    "a"
+   ]
+  ]
+ },
+ "S1": {
+  "task": "Eine Freundin / Ein Freund aus dem Ausland kommt im Herbst zu Besuch und möchte am Samstag mit Ihnen ausgehen. Sie / Er fragt, ob Sie lieber ins Kino oder ins Theater gehen.",
+  "points": [
+   "Beschreiben Sie: Was sehen Sie lieber, Filme oder Theaterstücke?",
+   "Begründen Sie: Warum gefällt Ihnen das besser?",
+   "Machen Sie einen Vorschlag: Was können Sie am Samstag gemeinsam unternehmen?"
+  ],
+  "model": "Liebe Sara,\nvielen Dank für deine Nachricht! Du fragst, ob ich lieber ins Kino oder ins Theater gehe. Ich sehe lieber Filme, weil die Karten billiger sind und man im Kino viele Länder kennenlernt. Hast du Lust, am Samstag mit mir ins Kino zu gehen? Vorher können wir in einem Café etwas trinken und danach noch einen Spaziergang machen. Schreib mir bitte, ob das für dich passt.\nLiebe Grüße\nJahid"
+ },
+ "S2": {
+  "task": "Sie haben im Radio eine Diskussion zum Thema „Kino oder Theater: Was gefällt den Menschen mehr?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+  "post": {
+   "who": "Klara",
+   "when": "14.11. · 19:05 Uhr",
+   "text": "Ich finde, dass Kinokarten heute viel zu teuer sind. Zehn Euro für einen Film, dazu kommen noch Popcorn und Getränke, und schon zahlt man 25 Euro. Ich sehe Filme lieber zu Hause."
+  },
+  "model": "Hallo Klara,\nich bin nicht ganz deiner Meinung. Ein Kinobesuch ist zwar nicht billig, aber meiner Meinung nach ist ein Film auf der großen Leinwand etwas Besonderes. Zum Beispiel gibt es in vielen Kinos einen Kinotag, an dem die Karte billiger ist. Außerdem muss man kein Popcorn kaufen. Deshalb finde ich, dass sich ein Kinoabend mit Freunden lohnt.\nViele Grüße\nJahid"
+ },
+ "S3": {
+  "task": "Sie haben an der Kasse des Stadttheaters bei Frau Roth zwei Karten für Samstag reserviert. Sie sind aber krank und können nicht kommen.",
+  "points": [
+   "Entschuldigen Sie sich und nennen Sie den Grund.",
+   "Schlagen Sie einen neuen Termin vor."
+  ],
+  "model": "Sehr geehrte Frau Roth,\nleider kann ich am Samstag nicht ins Theater kommen, weil ich seit zwei Tagen krank bin. Es tut mir sehr leid. Könnten wir vielleicht einen anderen Termin finden, zum Beispiel am nächsten Freitag?\nMit freundlichen Grüßen\nJahid Hasan"
+ },
+ "EV": {
+  "1": "Meine Freundin Ayla hatte zwei Karten gewonnen, und sie hat mich eingeladen.",
+  "2": "Die Vorstellung hat um 19.30 Uhr begonnen, deshalb haben wir uns schon um 18.45 Uhr vor dem Eingang getroffen.",
+  "3": "Ich habe viel gelacht, aber Ayla fand es nur ein bisschen lustig.",
+  "4": "In der Pause haben wir an der Bar zwei Gläser Saft getrunken.",
+  "5": "Nach der Vorstellung sind wir mit der U-Bahn nach Hause gefahren, weil es draußen stark geregnet hat.",
+  "6": "Im Dezember möchte ich mit meinem Bruder wieder ins Theater gehen.",
+  "7": "Die Vorstellungen beginnen täglich um 17 Uhr und um 20 Uhr.",
+  "8": "Am Mittwoch ist Kinotag, dann kostet die Karte nur sieben Euro statt zehn Euro.",
+  "9": "Im Internet kostet jede Karte 50 Cent mehr.",
+  "10": "Die Vorstellungen beginnen um 19.30 Uhr, am Sonntag schon um 17 Uhr.",
+  "11": "Wer unter 26 Jahre alt ist, bekommt eine Stunde vor der Vorstellung eine Karte für zehn Franken.",
+  "12": "Wer ein Abonnement für die ganze Saison kauft, spart 20 Prozent.",
+  "27": "Der Bus fährt um 12 Uhr in Villach ab und kommt gegen 1 Uhr nachts zurück.",
+  "28": "Vorher haben Sie zweieinhalb Stunden Zeit für einen Spaziergang oder einen Kaffee in der Stadt.",
+  "29": "Im Preis sind die Busfahrt und die Theaterkarte dabei.",
+  "30": "Wenn man bis eine Woche vor der Fahrt absagt, bekommt man das Geld zurück."
+ }
+}
